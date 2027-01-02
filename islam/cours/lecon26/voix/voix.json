@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-cinquième leçon.",
+  "texte": "Bienvenue dans cette vingt-sixième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.464,
+    "t": 0.523,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.624,
+    "t": 0.703,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.874,
+    "t": 0.953,
     "d": 0.2
    },
    {
-    "mot": "cinquième",
-    "t": 1.124,
+    "mot": "sixième",
+    "t": 1.203,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.444,
+    "t": 1.643,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    45695
+    49520
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.904,
-  "entendu": "Bienvenue dans cette 25e leçon."
+  "duree": 2.063,
+  "entendu": "Bienvenue dans cette 26e leçon."
  },
  {
   "id": "t01p0",
@@ -602,443 +602,8 @@
   "entendu": "On mange tout de suite."
  },
  {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. Qui peut ne pas jeûner ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.463,
-    "d": 0.2
-   },
-   {
-    "mot": "Qui",
-    "t": 1.483,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 1.563,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.803,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.883,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner",
-    "t": 2.063,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    59101
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.463,
-  "entendu": "Deuxième partie, qui peut ne pas jeûner ?"
- },
- {
   "id": "t03p1",
   "scene": 3,
-  "texte": "D'abord, le malade. Il se soigne, et il refera ses jours quand il ira mieux.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "D'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "abord,",
-    "t": 0.144,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.924,
-    "d": 0.2
-   },
-   {
-    "mot": "malade.",
-    "t": 1.004,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.184,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 2.364,
-    "d": 0.2
-   },
-   {
-    "mot": "soigne,",
-    "t": 2.564,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.984,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.324,
-    "d": 0.2
-   },
-   {
-    "mot": "refera",
-    "t": 3.424,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 3.844,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 4.044,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 4.284,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 4.524,
-    "d": 0.2
-   },
-   {
-    "mot": "ira",
-    "t": 4.704,
-    "d": 0.2
-   },
-   {
-    "mot": "mieux.",
-    "t": 4.924,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    126331
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.264,
-  "entendu": "D'abord, le malade. Il se soigne et il refera ses jours quand il ira mieux."
- },
- {
-  "id": "t03p2",
-  "scene": 3,
-  "texte": "Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Ensuite,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.845,
-    "d": 0.2
-   },
-   {
-    "mot": "voyageur,",
-    "t": 0.985,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 1.745,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.025,
-    "d": 0.2
-   },
-   {
-    "mot": "voyage",
-    "t": 2.165,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.465,
-    "d": 0.2
-   },
-   {
-    "mot": "assez",
-    "t": 2.725,
-    "d": 0.2
-   },
-   {
-    "mot": "long",
-    "t": 2.925,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.185,
-    "d": 0.2
-   },
-   {
-    "mot": "raccourcir",
-    "t": 3.405,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.905,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 4.045,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    111957
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.665,
-  "entendu": "Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière."
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "S'il a la force de jeûner, c'est mieux. Sinon, il mange, et il refera ses jours.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "S'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.167,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.247,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.327,
-    "d": 0.2
-   },
-   {
-    "mot": "force",
-    "t": 0.447,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.707,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner,",
-    "t": 1.007,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.747,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.787,
-    "d": 0.2
-   },
-   {
-    "mot": "mieux.",
-    "t": 1.887,
-    "d": 0.2
-   },
-   {
-    "mot": "Sinon,",
-    "t": 2.747,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.047,
-    "d": 0.2
-   },
-   {
-    "mot": "mange,",
-    "t": 3.427,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.827,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 4.227,
-    "d": 0.2
-   },
-   {
-    "mot": "refera",
-    "t": 4.327,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 4.747,
-    "d": 0.2
-   },
-   {
-    "mot": "jours.",
-    "t": 4.927,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    129490
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.395,
-  "entendu": "S'il a la force de jeûner, c'est mieux, sinon il mange et il refera ses jours."
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Une femme qui a ses règles ne jeûne pas. Elle refera ces jours plus tard.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Une",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.173,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.413,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.633,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 0.773,
-    "d": 0.2
-   },
-   {
-    "mot": "règles",
-    "t": 0.893,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.273,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne",
-    "t": 1.413,
-    "d": 0.2
-   },
-   {
-    "mot": "pas.",
-    "t": 1.693,
-    "d": 0.2
-   },
-   {
-    "mot": "Elle",
-    "t": 2.493,
-    "d": 0.2
-   },
-   {
-    "mot": "refera",
-    "t": 2.713,
-    "d": 0.2
-   },
-   {
-    "mot": "ces",
-    "t": 2.963,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 3.373,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 3.573,
-    "d": 0.2
-   },
-   {
-    "mot": "tard.",
-    "t": 3.753,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    103454
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.311,
-  "entendu": "Une femme qui a ses règles ne jeûne pas, elle refera ses jours plus tard."
- },
- {
-  "id": "t04p1",
-  "scene": 4,
   "texte": "Une femme enceinte, si elle a peur pour son bébé, ne jeûne pas.",
   "silence": 0.6,
   "mots": [
@@ -1120,8 +685,8 @@
   "entendu": "une femme enceinte, si elle a peur pour son bébé, ne jeune pas."
  },
  {
-  "id": "t04p2",
-  "scene": 4,
+  "id": "t03p2",
+  "scene": 3,
   "texte": "Une femme qui allaite non plus, si elle a peur pour son enfant, et que personne ne peut la remplacer. Elle donne alors aussi à manger à un pauvre.",
   "silence": 0.9,
   "mots": [
@@ -1283,8 +848,8 @@
   "entendu": "une femme qui a l'aide non plus si elle a peur pour son enfant et que personne ne peut la remplacer. Elle donne alors aussi à manger à un pauvre."
  },
  {
-  "id": "t05p0",
-  "scene": 5,
+  "id": "t04p0",
+  "scene": 4,
   "texte": "Une personne très âgée, qui n'a plus la force de jeûner, mange.",
   "silence": 0.6,
   "mots": [
@@ -1366,8 +931,8 @@
   "entendu": "une personne très âgée qui n'a plus la force de jeûner, mange."
  },
  {
-  "id": "t05p1",
-  "scene": 5,
+  "id": "t04p1",
+  "scene": 4,
   "texte": "Il lui est recommandé de nourrir un pauvre pour chaque jour. La mesure du livre s'appelle le moudd : c'est à peu près ce que contiennent deux mains réunies.",
   "silence": 0.9,
   "mots": [
@@ -1534,8 +1099,8 @@
   "entendu": "Il lui est recommandé de nourrir un pauvre pour chaque jour. La mesure du livre s'appelle le mood. C'est à peu près ce que contiennent deux mains réunies."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
+  "id": "t05p0",
+  "scene": 5,
   "texte": "Troisième partie. Comment rattraper ?",
   "silence": 0.6,
   "mots": [
@@ -1572,8 +1137,8 @@
   "entendu": "Troisième partie. Comment rattraper ?"
  },
  {
-  "id": "t06p1",
-  "scene": 6,
+  "id": "t05p1",
+  "scene": 5,
   "texte": "Refaire un jour manqué, en arabe, c'est القَضَاء.",
   "silence": 0.7,
   "mots": [
@@ -1640,8 +1205,8 @@
   "entendu": "Refaire un jour manqué en Arabes, c'est Al Qadr."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
+  "id": "t05p2",
+  "scene": 5,
   "texte": "Un jour manqué, un jour refait, après le Ramadan.",
   "silence": 0.6,
   "mots": [
@@ -1703,8 +1268,8 @@
   "entendu": "Un jour manqué, un jour refait, après le ramadan."
  },
  {
-  "id": "t06p3",
-  "scene": 6,
+  "id": "t05p3",
+  "scene": 5,
   "texte": "Fais-le avant le Ramadan suivant. Si tu as trop attendu, par négligence, tu refais ces jours, et tu nourris aussi un pauvre pour chacun.",
   "silence": 0.6,
   "mots": [
@@ -1846,8 +1411,8 @@
   "entendu": "Fais-le avant le ramadan suivant. Si tu as trop attendu par négligence, tu refais ses jours et tu nourris aussi un pauvre pour chacun."
  },
  {
-  "id": "t06p4",
-  "scene": 6,
+  "id": "t05p4",
+  "scene": 5,
   "texte": "Répète : القَضَاء.",
   "silence": 3.0,
   "mots": [
@@ -1877,503 +1442,6 @@
   "liaisons_absentes": [],
   "duree": 1.618,
   "entendu": "Répète. AL-QADRA"
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Et celui qui casse son jeûne exprès, sans aucune raison ? C'est une faute grave.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "celui",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.358,
-    "d": 0.2
-   },
-   {
-    "mot": "casse",
-    "t": 0.618,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 0.958,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne",
-    "t": 1.118,
-    "d": 0.2
-   },
-   {
-    "mot": "exprès,",
-    "t": 1.398,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 1.998,
-    "d": 0.2
-   },
-   {
-    "mot": "aucune",
-    "t": 2.418,
-    "d": 0.2
-   },
-   {
-    "mot": "raison",
-    "t": 2.758,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 3.498,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.578,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.638,
-    "d": 0.2
-   },
-   {
-    "mot": "faute",
-    "t": 3.778,
-    "d": 0.2
-   },
-   {
-    "mot": "grave.",
-    "t": 3.978,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    106501
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.438,
-  "entendu": "Et celui qui casse son jeune exprès sans aucune raison, c'est une faute grave."
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Il refait ce jour, et il doit aussi réparer : nourrir soixante pauvres.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "refait",
-    "t": 0.167,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 0.547,
-    "d": 0.2
-   },
-   {
-    "mot": "jour,",
-    "t": 0.667,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.067,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.667,
-    "d": 0.2
-   },
-   {
-    "mot": "doit",
-    "t": 1.807,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 2.007,
-    "d": 0.2
-   },
-   {
-    "mot": "réparer",
-    "t": 2.367,
-    "d": 0.2
-   },
-   {
-    "mot": "nourrir",
-    "t": 3.507,
-    "d": 0.2
-   },
-   {
-    "mot": "soixante",
-    "t": 4.107,
-    "d": 0.2
-   },
-   {
-    "mot": "pauvres.",
-    "t": 4.587,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    122088
-   ]
-  ],
-  "liaisons_absentes": [
-   "doit‿aussi"
-  ],
-  "duree": 5.087,
-  "entendu": "Il refait ce jour et il doit aussi réparer, nourrir soixante pauvres."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "C'est la réparation préférée dans l'école malikite. Celui qui le veut peut jeûner deux mois de suite à la place.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.148,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.208,
-    "d": 0.2
-   },
-   {
-    "mot": "réparation",
-    "t": 0.308,
-    "d": 0.2
-   },
-   {
-    "mot": "préférée",
-    "t": 0.908,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.548,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.668,
-    "d": 0.2
-   },
-   {
-    "mot": "école",
-    "t": 1.768,
-    "d": 0.2
-   },
-   {
-    "mot": "malikite.",
-    "t": 2.018,
-    "d": 0.2
-   },
-   {
-    "mot": "Celui",
-    "t": 3.148,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 3.528,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.628,
-    "d": 0.2
-   },
-   {
-    "mot": "veut",
-    "t": 3.748,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 3.888,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner",
-    "t": 4.048,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 4.408,
-    "d": 0.2
-   },
-   {
-    "mot": "mois",
-    "t": 4.648,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.868,
-    "d": 0.2
-   },
-   {
-    "mot": "suite",
-    "t": 4.968,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.188,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.328,
-    "d": 0.2
-   },
-   {
-    "mot": "place.",
-    "t": 5.408,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    141782
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.908,
-  "entendu": "C'est la réparation préférée dans l'école Maliquite. Celui qui le veut peut jeûner deux mois de suite à la place."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Et il demande pardon à Dieu. Tu te souviens de la leçon quatre ? La porte du pardon reste ouverte.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.25,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 0.5,
-    "d": 0.2
-   },
-   {
-    "mot": "pardon",
-    "t": 0.754,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.074,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 1.334,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.374,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 2.494,
-    "d": 0.2
-   },
-   {
-    "mot": "souviens",
-    "t": 2.654,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.054,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.154,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 3.294,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre",
-    "t": 3.544,
-    "d": 0.2
-   },
-   {
-    "mot": "La",
-    "t": 4.574,
-    "d": 0.2
-   },
-   {
-    "mot": "porte",
-    "t": 4.654,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 4.954,
-    "d": 0.2
-   },
-   {
-    "mot": "pardon",
-    "t": 5.214,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 5.574,
-    "d": 0.2
-   },
-   {
-    "mot": "ouverte.",
-    "t": 5.894,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    157305
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.554,
-  "entendu": "et ils demandent pardon à Dieu. Tu te souviens de la leçon 4 ? La porte du pardon reste ouverte."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Quatrième partie. Il y a des jours où il est interdit de jeûner.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.337,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.697,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 1.497,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 1.677,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.797,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 1.837,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 1.977,
-    "d": 0.2
-   },
-   {
-    "mot": "où",
-    "t": 2.197,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.477,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.577,
-    "d": 0.2
-   },
-   {
-    "mot": "interdit",
-    "t": 2.677,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.077,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner.",
-    "t": 3.217,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    86811
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.617,
-  "entendu": "4e partie. Il y a des jours où il est interdit de jeûner."
  },
  {
   "id": "t08p1",
@@ -2617,212 +1685,89 @@
   "entendu": "Après la fête du sacrifice, on ne jeûne pas non plus les deux jours suivants et le troisième, on ne choisit pas de le jeûner."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "On peut aussi jeûner d'autres jours dans l'année, par amour. Ce n'est pas obligatoire.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 0.301,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûner",
-    "t": 0.641,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 1.041,
-    "d": 0.2
-   },
-   {
-    "mot": "autres",
-    "t": 1.181,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 1.321,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.641,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.821,
-    "d": 0.2
-   },
-   {
-    "mot": "année,",
-    "t": 1.921,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 2.621,
-    "d": 0.2
-   },
-   {
-    "mot": "amour.",
-    "t": 2.841,
-    "d": 0.2
-   },
-   {
-    "mot": "Ce",
-    "t": 3.861,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 4.061,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.101,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 4.181,
-    "d": 0.2
-   },
-   {
-    "mot": "obligatoire.",
-    "t": 4.321,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    124355
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.181,
-  "entendu": "On peut aussi jeûner d'autres jours dans l'année, par amour. Ce n'est pas obligatoire."
- },
- {
   "id": "t09p1",
   "scene": 9,
-  "texte": "Si tu manges par oubli un de ces jours, tu continues ton jeûne, et tu n'as rien à refaire.",
+  "texte": "D'abord, le malade. Il se soigne, et il refera ses jours quand il ira mieux.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Si",
+    "mot": "D'",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 0.194,
+    "mot": "abord,",
+    "t": 0.144,
     "d": 0.2
    },
    {
-    "mot": "manges",
-    "t": 0.314,
+    "mot": "le",
+    "t": 0.924,
     "d": 0.2
    },
    {
-    "mot": "par",
-    "t": 0.675,
+    "mot": "malade.",
+    "t": 1.004,
     "d": 0.2
    },
    {
-    "mot": "oubli",
-    "t": 0.925,
+    "mot": "Il",
+    "t": 2.184,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 1.174,
+    "mot": "se",
+    "t": 2.364,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 1.274,
-    "d": 0.2
-   },
-   {
-    "mot": "ces",
-    "t": 1.374,
-    "d": 0.2
-   },
-   {
-    "mot": "jours,",
-    "t": 1.554,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.354,
-    "d": 0.2
-   },
-   {
-    "mot": "continues",
-    "t": 2.414,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 2.814,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne,",
-    "t": 3.034,
+    "mot": "soigne,",
+    "t": 2.564,
     "d": 0.2
    },
    {
     "mot": "et",
-    "t": 3.614,
+    "t": 2.984,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 3.875,
+    "mot": "il",
+    "t": 3.324,
     "d": 0.2
    },
    {
-    "mot": "n'",
-    "t": 4.014,
+    "mot": "refera",
+    "t": 3.424,
     "d": 0.2
    },
    {
-    "mot": "as",
-    "t": 4.094,
+    "mot": "ses",
+    "t": 3.844,
     "d": 0.2
    },
    {
-    "mot": "rien",
-    "t": 4.154,
+    "mot": "jours",
+    "t": 4.044,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 4.374,
+    "mot": "quand",
+    "t": 4.284,
     "d": 0.2
    },
    {
-    "mot": "refaire.",
-    "t": 4.534,
+    "mot": "il",
+    "t": 4.524,
+    "d": 0.2
+   },
+   {
+    "mot": "ira",
+    "t": 4.704,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux.",
+    "t": 4.924,
     "d": 0.2
    }
   ],
@@ -2830,67 +1775,82 @@
    [
     false,
     0,
-    122748
+    126331
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.114,
-  "entendu": "Si tu manges par oublié un de ces jours, tu continues ton jeûne et tu n'as rien à refaire."
+  "duree": 5.264,
+  "entendu": "D'abord, le malade. Il se soigne et il refera ses jours quand il ira mieux."
  },
  {
   "id": "t09p2",
   "scene": 9,
-  "texte": "Mais si tu l'arrêtes exprès, tu refais ce jour.",
-  "silence": 0.9,
+  "texte": "Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière.",
+  "silence": 0.6,
   "mots": [
    {
-    "mot": "Mais",
+    "mot": "Ensuite,",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "si",
-    "t": 0.19,
+    "mot": "le",
+    "t": 0.845,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 0.37,
+    "mot": "voyageur,",
+    "t": 0.985,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 0.49,
+    "mot": "quand",
+    "t": 1.745,
     "d": 0.2
    },
    {
-    "mot": "arrêtes",
-    "t": 0.61,
+    "mot": "le",
+    "t": 2.025,
     "d": 0.2
    },
    {
-    "mot": "exprès,",
-    "t": 0.79,
+    "mot": "voyage",
+    "t": 2.165,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 1.91,
+    "mot": "est",
+    "t": 2.465,
     "d": 0.2
    },
    {
-    "mot": "refais",
-    "t": 1.99,
+    "mot": "assez",
+    "t": 2.725,
     "d": 0.2
    },
    {
-    "mot": "ce",
-    "t": 2.41,
+    "mot": "long",
+    "t": 2.925,
     "d": 0.2
    },
    {
-    "mot": "jour.",
-    "t": 2.57,
+    "mot": "pour",
+    "t": 3.185,
+    "d": 0.2
+   },
+   {
+    "mot": "raccourcir",
+    "t": 3.405,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.905,
+    "d": 0.2
+   },
+   {
+    "mot": "prière.",
+    "t": 4.045,
     "d": 0.2
    }
   ],
@@ -2898,16 +1858,722 @@
    [
     false,
     0,
-    75014
+    111957
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.126,
-  "entendu": "Mais si tu l'arrêtes exprès, tu refais ce jour."
+  "duree": 4.665,
+  "entendu": "Ensuite, le voyageur, quand le voyage est assez long pour raccourcir la prière."
  },
  {
-  "id": "t10p0",
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "S'il a la force de jeûner, c'est mieux. Sinon, il mange, et il refera ses jours.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "S'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.327,
+    "d": 0.2
+   },
+   {
+    "mot": "force",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.707,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner,",
+    "t": 1.007,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.747,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.787,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux.",
+    "t": 1.887,
+    "d": 0.2
+   },
+   {
+    "mot": "Sinon,",
+    "t": 2.747,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.047,
+    "d": 0.2
+   },
+   {
+    "mot": "mange,",
+    "t": 3.427,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.827,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.227,
+    "d": 0.2
+   },
+   {
+    "mot": "refera",
+    "t": 4.327,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 4.747,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 4.927,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129490
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.395,
+  "entendu": "S'il a la force de jeûner, c'est mieux, sinon il mange et il refera ses jours."
+ },
+ {
+  "id": "t10p1",
   "scene": 10,
+  "texte": "Il refait ce jour, et il doit aussi réparer : nourrir soixante pauvres.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 0.167,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.547,
+    "d": 0.2
+   },
+   {
+    "mot": "jour,",
+    "t": 0.667,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.067,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.667,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 1.807,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.007,
+    "d": 0.2
+   },
+   {
+    "mot": "réparer",
+    "t": 2.367,
+    "d": 0.2
+   },
+   {
+    "mot": "nourrir",
+    "t": 3.507,
+    "d": 0.2
+   },
+   {
+    "mot": "soixante",
+    "t": 4.107,
+    "d": 0.2
+   },
+   {
+    "mot": "pauvres.",
+    "t": 4.587,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    122088
+   ]
+  ],
+  "liaisons_absentes": [
+   "doit‿aussi"
+  ],
+  "duree": 5.087,
+  "entendu": "Il refait ce jour et il doit aussi réparer, nourrir soixante pauvres."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "C'est la réparation préférée dans l'école malikite. Celui qui le veut peut jeûner deux mois de suite à la place.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.208,
+    "d": 0.2
+   },
+   {
+    "mot": "réparation",
+    "t": 0.308,
+    "d": 0.2
+   },
+   {
+    "mot": "préférée",
+    "t": 0.908,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.548,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.668,
+    "d": 0.2
+   },
+   {
+    "mot": "école",
+    "t": 1.768,
+    "d": 0.2
+   },
+   {
+    "mot": "malikite.",
+    "t": 2.018,
+    "d": 0.2
+   },
+   {
+    "mot": "Celui",
+    "t": 3.148,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.528,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.628,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 3.748,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.888,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûner",
+    "t": 4.048,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 4.408,
+    "d": 0.2
+   },
+   {
+    "mot": "mois",
+    "t": 4.648,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.868,
+    "d": 0.2
+   },
+   {
+    "mot": "suite",
+    "t": 4.968,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.188,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.328,
+    "d": 0.2
+   },
+   {
+    "mot": "place.",
+    "t": 5.408,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141782
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.908,
+  "entendu": "C'est la réparation préférée dans l'école Maliquite. Celui qui le veut peut jeûner deux mois de suite à la place."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Le jeûne, ce n'est pas seulement le ventre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne,",
+    "t": 0.17,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.85,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.11,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.17,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.25,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 1.39,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.65,
+    "d": 0.2
+   },
+   {
+    "mot": "ventre.",
+    "t": 1.89,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57365
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.39,
+  "entendu": "Le jeûne, ce n'est pas seulement le ventre."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Celui qui jeûne fait attention à sa langue : pas de mensonge, pas d'insulte, pas de moquerie.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.4,
+    "d": 0.2
+   },
+   {
+    "mot": "jeûne",
+    "t": 0.54,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.0,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 1.2,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.64,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 1.86,
+    "d": 0.2
+   },
+   {
+    "mot": "langue",
+    "t": 1.98,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.88,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.06,
+    "d": 0.2
+   },
+   {
+    "mot": "mensonge,",
+    "t": 3.31,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.26,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 4.42,
+    "d": 0.2
+   },
+   {
+    "mot": "insulte,",
+    "t": 4.67,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 5.54,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.66,
+    "d": 0.2
+   },
+   {
+    "mot": "moquerie.",
+    "t": 5.91,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    167039
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.96,
+  "entendu": "Celui qui jeûne fait attention à sa langue, pas de mensonges, pas d'insultes, pas de moqueries."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Il fait aussi attention à ses gestes, et il respecte ce mois.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "attention",
+    "t": 0.498,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "gestes,",
+    "t": 1.158,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.058,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.198,
+    "d": 0.2
+   },
+   {
+    "mot": "respecte",
+    "t": 2.318,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.958,
+    "d": 0.2
+   },
+   {
+    "mot": "mois.",
+    "t": 3.078,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    83480
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.478,
+  "entendu": "Il fait aussi attention à ses gestes et il respecte ce mois."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Pendant la journée, les époux s'abstiennent aussi des rapports, et de ce qui y mène.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Pendant",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.304,
+    "d": 0.2
+   },
+   {
+    "mot": "journée,",
+    "t": 0.404,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.224,
+    "d": 0.2
+   },
+   {
+    "mot": "époux",
+    "t": 1.474,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "abstiennent",
+    "t": 1.724,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.204,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.444,
+    "d": 0.2
+   },
+   {
+    "mot": "rapports,",
+    "t": 2.624,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.224,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.584,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.834,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.864,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 4.024,
+    "d": 0.2
+   },
+   {
+    "mot": "mène.",
+    "t": 4.274,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111456
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.644,
+  "entendu": "Pendant la journée, les épouses abstiennent aussi des rapports et de ce qui y mène."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "La nuit, tout cela est permis.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit,",
+    "t": 0.156,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 0.836,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 0.996,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.296,
+    "d": 0.2
+   },
+   {
+    "mot": "permis.",
+    "t": 1.496,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    46950
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.956,
+  "entendu": "La nuit, tout cela est permis."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Cinquième partie. Le Ramadan, c'est aussi la nuit.",
   "silence": 0.6,
   "mots": [
@@ -2969,8 +2635,8 @@
   "entendu": "Cinquième partie. Le ramadan, c'est aussi la nuit."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Après la prière de la nuit, on fait des prières en plus. Aujourd'hui, on les appelle souvent les tarawih.",
   "silence": 0.6,
   "mots": [
@@ -3087,8 +2753,8 @@
   "entendu": "Après la prière de la nuit, on fait des prières en plus. Aujourd'hui, on les appelle souvent les Taraouis."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "Celui qui prie ces nuits avec foi, en espérant la récompense de Dieu, ses fautes passées lui sont pardonnées.",
   "silence": 0.9,
   "mots": [
@@ -3200,8 +2866,8 @@
   "entendu": "Celui qui prit ses nuits avec foi, en espérant la récompense de Dieu, ses fautes passées lui sont pardonnées."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "On prie à la mosquée, avec un imam. On peut aussi prier chez soi, et c'est mieux pour celui qui a la volonté de le faire seul.",
   "silence": 0.6,
   "mots": [
@@ -3358,8 +3024,8 @@
   "entendu": "on prie à la mosquée avec un imam, on peut aussi prier chez soi et c'est mieux pour celui qui a la volonté de le faire seul."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Combien de tours ? Certains en font douze, d'autres vingt, d'autres trente-six. Tout cela est permis.",
   "silence": 0.6,
   "mots": [
@@ -3466,141 +3132,8 @@
   "entendu": "Combien de tours ? Certains en fond 12, d'autres 20, d'autres 36. Tout cela est permis."
  },
  {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "On les fait deux par deux, avec le salut. Et on finit par la paire et l'impair, comme dans la leçon quinze.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.13,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.25,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 0.43,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 0.65,
-    "d": 0.2
-   },
-   {
-    "mot": "deux,",
-    "t": 0.83,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 1.05,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.59,
-    "d": 0.2
-   },
-   {
-    "mot": "salut.",
-    "t": 1.79,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 2.09,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.81,
-    "d": 0.2
-   },
-   {
-    "mot": "finit",
-    "t": 2.93,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 3.25,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.35,
-    "d": 0.2
-   },
-   {
-    "mot": "paire",
-    "t": 3.51,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.83,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.91,
-    "d": 0.2
-   },
-   {
-    "mot": "impair,",
-    "t": 4.16,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 4.49,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 4.97,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.13,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 5.27,
-    "d": 0.2
-   },
-   {
-    "mot": "quinze.",
-    "t": 5.52,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    149689
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.237,
-  "entendu": "On les fait deux par deux avec le salut et on finit par la paire et l'impaire comme dans la leçon 15."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Avec cette leçon, tu arrives à la moitié du livre.",
   "silence": 0.6,
   "mots": [
@@ -3667,8 +3200,8 @@
   "entendu": "Avec cette leçon, tu arrives à la moitié du livre."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "Tu as appris ce que croit un musulman. Tu sais te laver, prier, et jeûner.",
   "silence": 0.6,
   "mots": [
@@ -3760,8 +3293,8 @@
   "entendu": "tu as appris ce que croit une musulman, tu sais te laver, prier et jeûner."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Sois fier de ce chemin, et remercie Dieu. La suite t'attend.",
   "silence": 0.9,
   "mots": [
@@ -3838,8 +3371,8 @@
   "entendu": "Sois fière de ce chemin et remercie Dieu. La suite t'attend."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t17p0",
+  "scene": 17,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3876,8 +3409,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t17p1",
+  "scene": 17,
   "texte": "Première question. Le voyageur est-il obligé de jeûner ?",
   "silence": 4.0,
   "mots": [
@@ -3939,8 +3472,8 @@
   "entendu": "Première question. Le voyageur est-il obligé de jeûner ?"
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t17p2",
+  "scene": 17,
   "texte": "Non. Il peut manger, et refaire ses jours.",
   "silence": 0.8,
   "mots": [
@@ -3997,8 +3530,8 @@
   "entendu": "Non, il peut manger et refaire ses jours."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
+  "id": "t17p3",
+  "scene": 17,
   "texte": "Deuxième question. Pour un jour manqué, combien de jours faut-il refaire ?",
   "silence": 4.0,
   "mots": [
@@ -4075,8 +3608,8 @@
   "entendu": "Deuxième question, pour un jour manquer, combien de jours faut-il refaire ?"
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t17p4",
+  "scene": 17,
   "texte": "Un seul.",
   "silence": 0.8,
   "mots": [
@@ -4103,8 +3636,8 @@
   "entendu": "un seul."
  },
  {
-  "id": "t13p5",
-  "scene": 13,
+  "id": "t17p5",
+  "scene": 17,
   "texte": "Troisième question. Peut-on jeûner le jour de la fête ?",
   "silence": 4.0,
   "mots": [
@@ -4171,8 +3704,8 @@
   "entendu": "Troisième question, peut-on jeûner le jour de la fête ?"
  },
  {
-  "id": "t13p6",
-  "scene": 13,
+  "id": "t17p6",
+  "scene": 17,
   "texte": "Non, c'est interdit.",
   "silence": 0.8,
   "mots": [
@@ -4209,8 +3742,8 @@
   "entendu": "Non, c'est interdit."
  },
  {
-  "id": "t14p0",
-  "scene": 14,
+  "id": "t18p0",
+  "scene": 18,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -4262,8 +3795,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t14p1",
-  "scene": 14,
+  "id": "t18p1",
+  "scene": 18,
   "texte": "Si tu as des jours à rattraper, compte-les, et écris-les.",
   "silence": 0.6,
   "mots": [
@@ -4340,8 +3873,8 @@
   "entendu": "Si tu as des jours à rattraper, compte-les et écris-les."
  },
  {
-  "id": "t14p2",
-  "scene": 14,
+  "id": "t18p2",
+  "scene": 18,
   "texte": "Puis choisis un premier jour, et commence.",
   "silence": 0.6,
   "mots": [
@@ -4393,116 +3926,8 @@
   "entendu": "puis choisie un premier jour et commence."
  },
  {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "Dans la leçon vingt-six, nous parlerons de ceux qui restent plusieurs jours à la mosquée, pour prier.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.215,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.395,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.645,
-    "d": 0.2
-   },
-   {
-    "mot": "six,",
-    "t": 0.895,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.995,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 2.055,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.615,
-    "d": 0.2
-   },
-   {
-    "mot": "ceux",
-    "t": 2.755,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.995,
-    "d": 0.2
-   },
-   {
-    "mot": "restent",
-    "t": 3.195,
-    "d": 0.2
-   },
-   {
-    "mot": "plusieurs",
-    "t": 3.615,
-    "d": 0.2
-   },
-   {
-    "mot": "jours",
-    "t": 3.875,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.235,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.415,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée,",
-    "t": 4.535,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 4.995,
-    "d": 0.2
-   },
-   {
-    "mot": "prier.",
-    "t": 5.215,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    139082
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.795,
-  "entendu": "Dans la leçon 26, nous parlerons de ceux qui restent plusieurs jours à la mosquée pour prier."
- },
- {
-  "id": "t14p4",
-  "scene": 14,
+  "id": "t18p4",
+  "scene": 18,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

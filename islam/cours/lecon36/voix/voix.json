@@ -45,37 +45,37 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-cinquième leçon.",
+  "texte": "Bienvenue dans cette trente-sixième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.154,
+    "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.594,
+    "t": 0.574,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.734,
+    "t": 0.754,
     "d": 0.2
    },
    {
     "mot": "trente",
-    "t": 0.984,
+    "t": 1.004,
     "d": 0.2
    },
    {
-    "mot": "cinquième",
-    "t": 1.234,
+    "mot": "sixième",
+    "t": 1.254,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.554,
+    "t": 1.674,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    46904
+    48823
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.954,
-  "entendu": "Bienvenue dans cette 35ème leçon."
+  "duree": 2.034,
+  "entendu": "Bienvenue dans cette 36ème leçon."
  },
  {
   "id": "t01p0",
@@ -1055,976 +1055,8 @@
   "entendu": "Répète. Arriba."
  },
  {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Quand tu prêtes, tu ne demandes rien en plus. Ni argent, ni service.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.12,
-    "d": 0.2
-   },
-   {
-    "mot": "prêtes,",
-    "t": 0.28,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.1,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.34,
-    "d": 0.2
-   },
-   {
-    "mot": "demandes",
-    "t": 1.46,
-    "d": 0.2
-   },
-   {
-    "mot": "rien",
-    "t": 1.84,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 2.1,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 2.26,
-    "d": 0.2
-   },
-   {
-    "mot": "Ni",
-    "t": 3.14,
-    "d": 0.2
-   },
-   {
-    "mot": "argent,",
-    "t": 3.46,
-    "d": 0.2
-   },
-   {
-    "mot": "ni",
-    "t": 4.22,
-    "d": 0.2
-   },
-   {
-    "mot": "service.",
-    "t": 4.3,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    120229
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.01,
-  "entendu": "Quand tu prêtes, tu ne demandes rien en plus, ni argent, ni service."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "Tu prêtes cent, on te rend cent.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "prêtes",
-    "t": 0.122,
-    "d": 0.2
-   },
-   {
-    "mot": "cent,",
-    "t": 0.372,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.302,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 1.362,
-    "d": 0.2
-   },
-   {
-    "mot": "rend",
-    "t": 1.502,
-    "d": 0.2
-   },
-   {
-    "mot": "cent.",
-    "t": 1.752,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    53087
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.212,
-  "entendu": "Tu prêtes sang, on te rend sang."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Un prêt, c'est une aide. Ce n'est pas un commerce.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Un",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "prêt,",
-    "t": 0.162,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.622,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.842,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.902,
-    "d": 0.2
-   },
-   {
-    "mot": "aide.",
-    "t": 1.102,
-    "d": 0.2
-   },
-   {
-    "mot": "Ce",
-    "t": 2.002,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 2.182,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.262,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.362,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.482,
-    "d": 0.2
-   },
-   {
-    "mot": "commerce.",
-    "t": 2.662,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    78770
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.282,
-  "entendu": "Un prêt, c'est une aide. Ce n'est pas un commerce."
- },
- {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Troisième partie. Tu vends ton vélo, et le frein ne marche plus très bien. Est-ce que tu le dis ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.021,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.321,
-    "d": 0.2
-   },
-   {
-    "mot": "vends",
-    "t": 1.321,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 1.541,
-    "d": 0.2
-   },
-   {
-    "mot": "vélo,",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.021,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.421,
-    "d": 0.2
-   },
-   {
-    "mot": "frein",
-    "t": 2.521,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.821,
-    "d": 0.2
-   },
-   {
-    "mot": "marche",
-    "t": 2.921,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 3.121,
-    "d": 0.2
-   },
-   {
-    "mot": "très",
-    "t": 3.321,
-    "d": 0.2
-   },
-   {
-    "mot": "bien.",
-    "t": 3.481,
-    "d": 0.2
-   },
-   {
-    "mot": "Est",
-    "t": 4.421,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 4.681,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 4.781,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.841,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.961,
-    "d": 0.2
-   },
-   {
-    "mot": "dis",
-    "t": 5.101,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    129495
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.396,
-  "entendu": "Troisième partie, tu vends ton vélo et le frein ne marche plus très bien. Est-ce que tu le dis ?"
- },
- {
   "id": "t06p1",
   "scene": 6,
-  "texte": "Oui, tu le dis. On ne trompe pas l'acheteur.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Oui,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.527,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.567,
-    "d": 0.2
-   },
-   {
-    "mot": "dis.",
-    "t": 0.707,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.347,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.487,
-    "d": 0.2
-   },
-   {
-    "mot": "trompe",
-    "t": 1.627,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.907,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.127,
-    "d": 0.2
-   },
-   {
-    "mot": "acheteur.",
-    "t": 2.247,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66888
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.787,
-  "entendu": "Oui, tu le dis, on ne trompe pas l'acheteur."
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "On ne cache pas un défaut, et on ne mélange pas le bon avec le mauvais.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.14,
-    "d": 0.2
-   },
-   {
-    "mot": "cache",
-    "t": 0.26,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.52,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.78,
-    "d": 0.2
-   },
-   {
-    "mot": "défaut,",
-    "t": 0.9,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.36,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.98,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.12,
-    "d": 0.2
-   },
-   {
-    "mot": "mélange",
-    "t": 2.22,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.6,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.84,
-    "d": 0.2
-   },
-   {
-    "mot": "bon",
-    "t": 3.02,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 3.3,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.58,
-    "d": 0.2
-   },
-   {
-    "mot": "mauvais.",
-    "t": 3.98,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    106554
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.44,
-  "entendu": "On ne cache pas un défaut et on ne mélange pas le bon avec le mauvais."
- },
- {
-  "id": "t06p3",
-  "scene": 6,
-  "texte": "Même si tu le vends moins cher, ton argent sera propre.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Même",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.236,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.476,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.596,
-    "d": 0.2
-   },
-   {
-    "mot": "vends",
-    "t": 0.756,
-    "d": 0.2
-   },
-   {
-    "mot": "moins",
-    "t": 0.896,
-    "d": 0.2
-   },
-   {
-    "mot": "cher,",
-    "t": 1.096,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 1.936,
-    "d": 0.2
-   },
-   {
-    "mot": "argent",
-    "t": 2.076,
-    "d": 0.2
-   },
-   {
-    "mot": "sera",
-    "t": 2.436,
-    "d": 0.2
-   },
-   {
-    "mot": "propre.",
-    "t": 2.776,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    80059
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.336,
-  "entendu": "Même si tu le vends moins cher, ton argent sera propre."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Et si c'est toi qui achètes, et que tu trouves un défaut caché ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.278,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.318,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 0.478,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.678,
-    "d": 0.2
-   },
-   {
-    "mot": "achètes,",
-    "t": 0.928,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.418,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.698,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.798,
-    "d": 0.2
-   },
-   {
-    "mot": "trouves",
-    "t": 1.938,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.278,
-    "d": 0.2
-   },
-   {
-    "mot": "défaut",
-    "t": 2.338,
-    "d": 0.2
-   },
-   {
-    "mot": "caché",
-    "t": 2.638,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    73870
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.078,
-  "entendu": "Et si c'est toi qui achète et que tu trouves un défaut caché..."
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Tu as le choix : tu gardes l'objet, ou tu le rends, et on te rend ton argent.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.143,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.263,
-    "d": 0.2
-   },
-   {
-    "mot": "choix",
-    "t": 0.363,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.263,
-    "d": 0.2
-   },
-   {
-    "mot": "gardes",
-    "t": 1.323,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.683,
-    "d": 0.2
-   },
-   {
-    "mot": "objet,",
-    "t": 1.783,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 2.103,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.503,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.643,
-    "d": 0.2
-   },
-   {
-    "mot": "rends,",
-    "t": 2.823,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.603,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.683,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 3.803,
-    "d": 0.2
-   },
-   {
-    "mot": "rend",
-    "t": 3.943,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 4.143,
-    "d": 0.2
-   },
-   {
-    "mot": "argent.",
-    "t": 4.323,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    116709
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.863,
-  "entendu": "tu as le choix, tu gardes l'objet ou tu le rends et on te rend ton argent."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "On peut aussi se mettre d'accord avant : je l'essaie deux jours, puis je décide.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi",
-    "t": 0.321,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.641,
-    "d": 0.2
-   },
-   {
-    "mot": "mettre",
-    "t": 0.841,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 1.001,
-    "d": 0.2
-   },
-   {
-    "mot": "accord",
-    "t": 1.201,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 1.421,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 2.221,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.471,
-    "d": 0.2
-   },
-   {
-    "mot": "essaie",
-    "t": 2.721,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.721,
-    "d": 0.2
-   },
-   {
-    "mot": "jours,",
-    "t": 2.861,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 3.621,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 3.881,
-    "d": 0.2
-   },
-   {
-    "mot": "décide.",
-    "t": 4.061,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    114755
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.781,
-  "entendu": "On peut aussi se mettre d'accord avant, je laissais deux jours, puis je décide."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Quatrième partie. On ne vend pas au hasard. L'objet, le prix et la date sont clairs.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.474,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.514,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.614,
-    "d": 0.2
-   },
-   {
-    "mot": "vend",
-    "t": 1.774,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.854,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 2.054,
-    "d": 0.2
-   },
-   {
-    "mot": "hasard.",
-    "t": 2.154,
-    "d": 0.2
-   },
-   {
-    "mot": "L'",
-    "t": 3.074,
-    "d": 0.2
-   },
-   {
-    "mot": "objet,",
-    "t": 3.314,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.074,
-    "d": 0.2
-   },
-   {
-    "mot": "prix",
-    "t": 4.214,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.454,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.874,
-    "d": 0.2
-   },
-   {
-    "mot": "date",
-    "t": 4.994,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 5.194,
-    "d": 0.2
-   },
-   {
-    "mot": "clairs.",
-    "t": 5.444,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    143725
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.989,
-  "entendu": "Quatrième partie. On ne vend pas au hasard. L'objet, le prix et la date sont claires."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
   "texte": "On ne vend pas une boîte fermée, sans dire ce qu'il y a dedans.",
   "silence": 0.6,
   "mots": [
@@ -2116,8 +1148,8 @@
   "entendu": "On ne vend pas une boîte fermée sans dire ce qu'il y a dedans."
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t06p2",
+  "scene": 6,
   "texte": "On ne vend pas non plus les poissons qui nagent encore dans la rivière, ni des fruits qui n'ont pas commencé à mûrir.",
   "silence": 0.6,
   "mots": [
@@ -2254,8 +1286,8 @@
   "entendu": "On ne vend pas non plus les poissons qui nagent encore dans la rivière ni des fruits qui n'ont pas commencé à murir."
  },
  {
-  "id": "t08p3",
-  "scene": 8,
+  "id": "t06p3",
+  "scene": 6,
   "texte": "Pourquoi ? Parce que personne ne sait ce qu'il aura. Et après, on se dispute.",
   "silence": 0.9,
   "mots": [
@@ -2347,8 +1379,672 @@
   "entendu": "Pourquoi ? Parce que personne ne sait ce qu'il aura, et après, on se dispute."
  },
  {
-  "id": "t09p0",
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Oui, tu le dis. On ne trompe pas l'acheteur.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Oui,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.527,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.567,
+    "d": 0.2
+   },
+   {
+    "mot": "dis.",
+    "t": 0.707,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.347,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.487,
+    "d": 0.2
+   },
+   {
+    "mot": "trompe",
+    "t": 1.627,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.907,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.127,
+    "d": 0.2
+   },
+   {
+    "mot": "acheteur.",
+    "t": 2.247,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66888
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.787,
+  "entendu": "Oui, tu le dis, on ne trompe pas l'acheteur."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "On ne cache pas un défaut, et on ne mélange pas le bon avec le mauvais.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.14,
+    "d": 0.2
+   },
+   {
+    "mot": "cache",
+    "t": 0.26,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.52,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.78,
+    "d": 0.2
+   },
+   {
+    "mot": "défaut,",
+    "t": 0.9,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.36,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.98,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.12,
+    "d": 0.2
+   },
+   {
+    "mot": "mélange",
+    "t": 2.22,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.6,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.84,
+    "d": 0.2
+   },
+   {
+    "mot": "bon",
+    "t": 3.02,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.3,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.58,
+    "d": 0.2
+   },
+   {
+    "mot": "mauvais.",
+    "t": 3.98,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    106554
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.44,
+  "entendu": "On ne cache pas un défaut et on ne mélange pas le bon avec le mauvais."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Même si tu le vends moins cher, ton argent sera propre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Même",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.236,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.476,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.596,
+    "d": 0.2
+   },
+   {
+    "mot": "vends",
+    "t": 0.756,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 0.896,
+    "d": 0.2
+   },
+   {
+    "mot": "cher,",
+    "t": 1.096,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 1.936,
+    "d": 0.2
+   },
+   {
+    "mot": "argent",
+    "t": 2.076,
+    "d": 0.2
+   },
+   {
+    "mot": "sera",
+    "t": 2.436,
+    "d": 0.2
+   },
+   {
+    "mot": "propre.",
+    "t": 2.776,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    80059
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.336,
+  "entendu": "Même si tu le vends moins cher, ton argent sera propre."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Et si c'est toi qui achètes, et que tu trouves un défaut caché ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 0.478,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.678,
+    "d": 0.2
+   },
+   {
+    "mot": "achètes,",
+    "t": 0.928,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.418,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.698,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.798,
+    "d": 0.2
+   },
+   {
+    "mot": "trouves",
+    "t": 1.938,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.278,
+    "d": 0.2
+   },
+   {
+    "mot": "défaut",
+    "t": 2.338,
+    "d": 0.2
+   },
+   {
+    "mot": "caché",
+    "t": 2.638,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    73870
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.078,
+  "entendu": "Et si c'est toi qui achète et que tu trouves un défaut caché..."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Tu as le choix : tu gardes l'objet, ou tu le rends, et on te rend ton argent.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.263,
+    "d": 0.2
+   },
+   {
+    "mot": "choix",
+    "t": 0.363,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.263,
+    "d": 0.2
+   },
+   {
+    "mot": "gardes",
+    "t": 1.323,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.683,
+    "d": 0.2
+   },
+   {
+    "mot": "objet,",
+    "t": 1.783,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.103,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.503,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.643,
+    "d": 0.2
+   },
+   {
+    "mot": "rends,",
+    "t": 2.823,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.603,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.683,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 3.803,
+    "d": 0.2
+   },
+   {
+    "mot": "rend",
+    "t": 3.943,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 4.143,
+    "d": 0.2
+   },
+   {
+    "mot": "argent.",
+    "t": 4.323,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116709
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.863,
+  "entendu": "tu as le choix, tu gardes l'objet ou tu le rends et on te rend ton argent."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "On peut aussi se mettre d'accord avant : je l'essaie deux jours, puis je décide.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.321,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.641,
+    "d": 0.2
+   },
+   {
+    "mot": "mettre",
+    "t": 0.841,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.001,
+    "d": 0.2
+   },
+   {
+    "mot": "accord",
+    "t": 1.201,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 1.421,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 2.221,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.471,
+    "d": 0.2
+   },
+   {
+    "mot": "essaie",
+    "t": 2.721,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.721,
+    "d": 0.2
+   },
+   {
+    "mot": "jours,",
+    "t": 2.861,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 3.621,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 3.881,
+    "d": 0.2
+   },
+   {
+    "mot": "décide.",
+    "t": 4.061,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114755
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.781,
+  "entendu": "On peut aussi se mettre d'accord avant, je laissais deux jours, puis je décide."
+ },
+ {
+  "id": "t09p1",
   "scene": 9,
+  "texte": "Tu prêtes cent, on te rend cent.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "prêtes",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "cent,",
+    "t": 0.372,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.302,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "rend",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "cent.",
+    "t": 1.752,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    53087
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.212,
+  "entendu": "Tu prêtes sang, on te rend sang."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Un prêt, c'est une aide. Ce n'est pas un commerce.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "prêt,",
+    "t": 0.162,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.622,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.842,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "aide.",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 2.002,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.182,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.262,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.482,
+    "d": 0.2
+   },
+   {
+    "mot": "commerce.",
+    "t": 2.662,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    78770
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.282,
+  "entendu": "Un prêt, c'est une aide. Ce n'est pas un commerce."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Deux personnes discutent un prix, et elles sont presque d'accord.",
   "silence": 0.6,
   "mots": [
@@ -2420,8 +2116,8 @@
   "entendu": "deux personnes discutent un prix et elles sont presque d'accord."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "Alors, un troisième ne vient pas prendre l'affaire.",
   "silence": 0.6,
   "mots": [
@@ -2483,8 +2179,8 @@
   "entendu": "Alors, un troisième ne vient pas prendre l'affaire."
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "Tu te rappelles ? C'était pareil pour une demande en mariage.",
   "silence": 0.9,
   "mots": [
@@ -2556,8 +2252,8 @@
   "entendu": "Tu te rappelles, c'était pareil pour une demande en mariage."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Cinquième partie. Tu fais travailler quelqu'un ?",
   "silence": 0.6,
   "mots": [
@@ -2609,8 +2305,8 @@
   "entendu": "Cinquième partie. Tu fais travailler quelqu'un ?"
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Avant de commencer, vous fixez deux choses : la durée, et le prix.",
   "silence": 0.6,
   "mots": [
@@ -2687,8 +2383,8 @@
   "entendu": "Avant de commencer, vous fixez deux choses, la durée et le prix."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "Comme cela, à la fin, personne n'est déçu.",
   "silence": 0.9,
   "mots": [
@@ -2750,8 +2446,8 @@
   "entendu": "Comme cela, à la fin, personne n'est déçu."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "On peut aussi ouvrir un commerce à deux.",
   "silence": 0.6,
   "mots": [
@@ -2808,8 +2504,8 @@
   "entendu": "On peut aussi ouvrir un commerce à deux."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "Chacun met de l'argent. Les gains se partagent selon ce que chacun a mis.",
   "silence": 0.6,
   "mots": [
@@ -2901,8 +2597,8 @@
   "entendu": "Chacun met de l'âge de l'argent. Les gains se partagent selon ce que chacun a mis."
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Si tu as mis la moitié, tu prends la moitié. C'est clair, et c'est juste.",
   "silence": 0.9,
   "mots": [
@@ -3004,8 +2700,8 @@
   "entendu": "Si tu as mis la moitié, tu prends la moitié. C'est clair et c'est juste."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t18p0",
+  "scene": 18,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3042,8 +2738,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t18p1",
+  "scene": 18,
   "texte": "Première question. Je prête cent euros. Combien doit-on me rendre ?",
   "silence": 4.0,
   "mots": [
@@ -3115,8 +2811,8 @@
   "entendu": "Première question. Je prête 100 euros. Combien doit-on me rendre ?"
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t18p2",
+  "scene": 18,
   "texte": "Cent euros, pas plus.",
   "silence": 0.8,
   "mots": [
@@ -3153,8 +2849,8 @@
   "entendu": "100 euros, pas plus."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
+  "id": "t18p3",
+  "scene": 18,
   "texte": "Deuxième question. Tu vends un objet qui a un défaut. Que fais-tu ?",
   "silence": 4.0,
   "mots": [
@@ -3236,8 +2932,8 @@
   "entendu": "Deuxième question. Tu vends un objet qui a un défaut. Que fais-tu ?"
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t18p4",
+  "scene": 18,
   "texte": "Je le dis à l'acheteur.",
   "silence": 0.8,
   "mots": [
@@ -3284,8 +2980,8 @@
   "entendu": "Je le dis à l'acheteur."
  },
  {
-  "id": "t12p5",
-  "scene": 12,
+  "id": "t18p5",
+  "scene": 18,
   "texte": "Troisième question. Avant un travail payé, quelles sont les deux choses que l'on fixe ?",
   "silence": 4.0,
   "mots": [
@@ -3377,8 +3073,8 @@
   "entendu": "Troisième question, avant un travail payé, quels sont les deux choses que l'on fixe ?"
  },
  {
-  "id": "t12p6",
-  "scene": 12,
+  "id": "t18p6",
+  "scene": 18,
   "texte": "La durée et le prix.",
   "silence": 0.8,
   "mots": [
@@ -3420,8 +3116,8 @@
   "entendu": "la durée et le prix."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t19p0",
+  "scene": 19,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3473,8 +3169,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t19p1",
+  "scene": 19,
   "texte": "As-tu emprunté quelque chose ? Rends-le cette semaine.",
   "silence": 0.6,
   "mots": [
@@ -3536,8 +3232,8 @@
   "entendu": "as-tu emprunté quelque chose ? Rends-le cette semaine."
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t19p2",
+  "scene": 19,
   "texte": "Et si tu vends un objet, dis ses défauts en premier.",
   "silence": 0.6,
   "mots": [
@@ -3609,101 +3305,8 @@
   "entendu": "Et si tu vends un objet, dis ses défauts en premier."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon trente-six, nous parlerons du testament, des dons, et des objets trouvés.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.361,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 0.611,
-    "d": 0.2
-   },
-   {
-    "mot": "six,",
-    "t": 0.861,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.961,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 2.021,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.501,
-    "d": 0.2
-   },
-   {
-    "mot": "testament,",
-    "t": 2.621,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 3.441,
-    "d": 0.2
-   },
-   {
-    "mot": "dons,",
-    "t": 3.661,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.221,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 4.281,
-    "d": 0.2
-   },
-   {
-    "mot": "objets",
-    "t": 4.481,
-    "d": 0.2
-   },
-   {
-    "mot": "trouvés.",
-    "t": 4.761,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    128619
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.359,
-  "entendu": "Dans la leçon 36, nous parlerons du testament, des dons et des objets trouvés."
- },
- {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t19p4",
+  "scene": 19,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

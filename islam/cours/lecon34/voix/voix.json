@@ -45,37 +45,37 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-troisième leçon.",
+  "texte": "Bienvenue dans cette trente-quatrième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.134,
+    "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.574,
+    "t": 0.594,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.734,
+    "t": 0.754,
     "d": 0.2
    },
    {
     "mot": "trente",
-    "t": 0.914,
+    "t": 1.004,
     "d": 0.2
    },
    {
-    "mot": "troisième",
-    "t": 1.164,
+    "mot": "quatrième",
+    "t": 1.254,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.574,
+    "t": 1.694,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    46903
+    53531
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.954,
-  "entendu": "Bienvenue dans cette 33e leçon."
+  "duree": 2.23,
+  "entendu": "Bienvenue dans cette 34ème leçon."
  },
  {
   "id": "t01p0",
@@ -1078,59 +1078,6 @@
   "entendu": "2. Le mari fait un don à sa femme. Ce don est à elle, à personne d'autre."
  },
  {
-  "id": "t04p3",
-  "scene": 4,
-  "texte": "Trois : il y a deux témoins honnêtes.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Trois",
-    "t": 0.081,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.861,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.941,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.041,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.101,
-    "d": 0.2
-   },
-   {
-    "mot": "témoins",
-    "t": 1.321,
-    "d": 0.2
-   },
-   {
-    "mot": "honnêtes.",
-    "t": 1.821,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    58579
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.441,
-  "entendu": "Trois, il y a deux témoins honnêtes."
- },
- {
   "id": "t05p0",
   "scene": 5,
   "texte": "Arrêtons-nous sur l'accord de la femme. On ne marie personne de force.",
@@ -1478,79 +1425,64 @@
   "entendu": "et rappelle-toi, dans ton pays, la loi fixe un âge et elle demande l'accord des deux. On respecte cette loi."
  },
  {
-  "id": "t06p0",
+  "id": "t06p1",
   "scene": 6,
-  "texte": "Troisième partie. Il y a des personnes que l'on ne peut jamais épouser.",
+  "texte": "Alors, un autre ne vient pas faire sa demande par-dessus.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Troisième",
-    "t": 0.181,
+    "mot": "Alors,",
+    "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "partie.",
-    "t": 0.521,
+    "mot": "un",
+    "t": 0.753,
     "d": 0.2
    },
    {
-    "mot": "Il",
-    "t": 1.861,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 2.041,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.141,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 2.181,
-    "d": 0.2
-   },
-   {
-    "mot": "personnes",
-    "t": 2.281,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.661,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.941,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.041,
+    "mot": "autre",
+    "t": 1.053,
     "d": 0.2
    },
    {
     "mot": "ne",
-    "t": 3.081,
+    "t": 1.273,
     "d": 0.2
    },
    {
-    "mot": "peut",
-    "t": 3.241,
+    "mot": "vient",
+    "t": 1.473,
     "d": 0.2
    },
    {
-    "mot": "jamais",
-    "t": 3.381,
+    "mot": "pas",
+    "t": 1.633,
     "d": 0.2
    },
    {
-    "mot": "épouser.",
-    "t": 3.661,
+    "mot": "faire",
+    "t": 1.853,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.113,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 2.233,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 2.553,
+    "d": 0.2
+   },
+   {
+    "mot": "dessus.",
+    "t": 2.733,
     "d": 0.2
    }
   ],
@@ -1558,16 +1490,343 @@
    [
     false,
     0,
-    108499
+    77775
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.521,
-  "entendu": "Troisième partie, il y a des personnes que l'on ne peut jamais épouser."
+  "duree": 3.241,
+  "entendu": "Alors, un autre ne vient pas faire sa demande par-dessus."
  },
  {
-  "id": "t06p1",
+  "id": "t06p2",
   "scene": 6,
+  "texte": "C'est une question de respect.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.252,
+    "d": 0.2
+   },
+   {
+    "mot": "question",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.752,
+    "d": 0.2
+   },
+   {
+    "mot": "respect.",
+    "t": 0.952,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    34372
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.432,
+  "entendu": "C'est une question de respect."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Le mariage pour une durée fixée, par exemple un mois, est interdit. On se marie pour rester ensemble.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mariage",
+    "t": 0.116,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.596,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.776,
+    "d": 0.2
+   },
+   {
+    "mot": "durée",
+    "t": 0.916,
+    "d": 0.2
+   },
+   {
+    "mot": "fixée,",
+    "t": 1.236,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.716,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple",
+    "t": 1.876,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.126,
+    "d": 0.2
+   },
+   {
+    "mot": "mois,",
+    "t": 2.376,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.556,
+    "d": 0.2
+   },
+   {
+    "mot": "interdit.",
+    "t": 3.296,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 4.416,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 4.696,
+    "d": 0.2
+   },
+   {
+    "mot": "marie",
+    "t": 4.856,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.156,
+    "d": 0.2
+   },
+   {
+    "mot": "rester",
+    "t": 5.296,
+    "d": 0.2
+   },
+   {
+    "mot": "ensemble.",
+    "t": 5.496,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    146782
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.116,
+  "entendu": "Le mariage pour une durée fixée, par exemple à moi, est interdit. On se marie pour rester ensemble."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "On ne prive pas la femme de son don.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "prive",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.561,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.701,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.201,
+    "d": 0.2
+   },
+   {
+    "mot": "don.",
+    "t": 1.361,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    39875
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.661,
+  "entendu": "On ne prife pas la femme de son don."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Et deux hommes ne s'échangent pas leurs filles, sans don. Une femme n'est pas une marchandise.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "hommes",
+    "t": 0.377,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.597,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.777,
+    "d": 0.2
+   },
+   {
+    "mot": "échangent",
+    "t": 0.857,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.157,
+    "d": 0.2
+   },
+   {
+    "mot": "leurs",
+    "t": 1.317,
+    "d": 0.2
+   },
+   {
+    "mot": "filles,",
+    "t": 1.477,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.117,
+    "d": 0.2
+   },
+   {
+    "mot": "don.",
+    "t": 2.377,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 3.297,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 3.557,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 3.837,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.997,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 4.057,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.177,
+    "d": 0.2
+   },
+   {
+    "mot": "marchandise.",
+    "t": 4.357,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    121857
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.077,
+  "entendu": "Et deux hommes ne s'échangent pas leurs filles, sans dons. Une femme n'est pas une marchandise."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
   "texte": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces.",
   "silence": 0.6,
   "mots": [
@@ -1676,93 +1935,8 @@
   "entendu": "Un homme ne se marie pas avec sa mère, sa fille, sa sœur, ses tantes, ni ses nièces."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Il ne se marie pas non plus avec la mère de sa femme.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.123,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.283,
-    "d": 0.2
-   },
-   {
-    "mot": "marie",
-    "t": 0.403,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.663,
-    "d": 0.2
-   },
-   {
-    "mot": "non",
-    "t": 0.783,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 0.883,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 1.083,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.263,
-    "d": 0.2
-   },
-   {
-    "mot": "mère",
-    "t": 1.463,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.623,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 1.743,
-    "d": 0.2
-   },
-   {
-    "mot": "femme.",
-    "t": 1.903,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    56712
-   ]
-  ],
-  "liaisons_absentes": [
-   "plus‿avec"
-  ],
-  "duree": 2.363,
-  "entendu": "Il ne se marie pas non plus avec la mère de sa femme."
- },
- {
-  "id": "t06p3",
-  "scene": 6,
+  "id": "t08p3",
+  "scene": 8,
   "texte": "Pour une femme, c'est pareil : ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux.",
   "silence": 0.9,
   "mots": [
@@ -1882,1123 +2056,6 @@
   "liaisons_absentes": [],
   "duree": 6.192,
   "entendu": "Pour une femme c'est pareil, ni son père, ni son fils, ni son frère, ni ses oncles, ni ses neveux."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Voici une règle que l'on connaît peu.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Voici",
-    "t": 0.012,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.332,
-    "d": 0.2
-   },
-   {
-    "mot": "règle",
-    "t": 0.432,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.732,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.892,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.952,
-    "d": 0.2
-   },
-   {
-    "mot": "connaît",
-    "t": 1.032,
-    "d": 0.2
-   },
-   {
-    "mot": "peu.",
-    "t": 1.392,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    40617
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.692,
-  "entendu": "Voici une règle que l'on connaît peu."
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Une femme donne son lait au bébé d'une autre, même une seule fois. Ce bébé devient comme son enfant.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Une",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.194,
-    "d": 0.2
-   },
-   {
-    "mot": "donne",
-    "t": 0.494,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 0.834,
-    "d": 0.2
-   },
-   {
-    "mot": "lait",
-    "t": 1.154,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 1.474,
-    "d": 0.2
-   },
-   {
-    "mot": "bébé",
-    "t": 1.574,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 1.934,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.054,
-    "d": 0.2
-   },
-   {
-    "mot": "autre,",
-    "t": 2.174,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 2.774,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.094,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 3.394,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 3.654,
-    "d": 0.2
-   },
-   {
-    "mot": "Ce",
-    "t": 4.794,
-    "d": 0.2
-   },
-   {
-    "mot": "bébé",
-    "t": 4.894,
-    "d": 0.2
-   },
-   {
-    "mot": "devient",
-    "t": 5.214,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 5.474,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 5.714,
-    "d": 0.2
-   },
-   {
-    "mot": "enfant.",
-    "t": 5.914,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153445
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.394,
-  "entendu": "Une femme donne son lait au bébé d'une autre, même une seule fois. Ce bébé devient comme son enfant."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "Cela compte pendant les deux premières années.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cela",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "compte",
-    "t": 0.232,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 0.612,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.012,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.172,
-    "d": 0.2
-   },
-   {
-    "mot": "premières",
-    "t": 1.452,
-    "d": 0.2
-   },
-   {
-    "mot": "années.",
-    "t": 1.912,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    57409
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.392,
-  "entendu": "Cela compte pendant les deux premières années."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Plus tard, il ne pourra pas épouser les enfants de cette femme. Ils sont ses frères et sœurs de lait.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Plus",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tard,",
-    "t": 0.148,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.068,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.188,
-    "d": 0.2
-   },
-   {
-    "mot": "pourra",
-    "t": 1.308,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.468,
-    "d": 0.2
-   },
-   {
-    "mot": "épouser",
-    "t": 1.688,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.068,
-    "d": 0.2
-   },
-   {
-    "mot": "enfants",
-    "t": 2.168,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.468,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 2.608,
-    "d": 0.2
-   },
-   {
-    "mot": "femme.",
-    "t": 2.788,
-    "d": 0.2
-   },
-   {
-    "mot": "Ils",
-    "t": 3.828,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 3.988,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 4.148,
-    "d": 0.2
-   },
-   {
-    "mot": "frères",
-    "t": 4.328,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.708,
-    "d": 0.2
-   },
-   {
-    "mot": "sœurs",
-    "t": 4.888,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 5.128,
-    "d": 0.2
-   },
-   {
-    "mot": "lait.",
-    "t": 5.228,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    131238
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.468,
-  "entendu": "Plus tard, il ne pourra pas épouser les enfants de cette femme. Ils sont ses frères et sœurs de lait."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Quatrième partie. Certains mariages ne sont pas permis.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.474,
-    "d": 0.2
-   },
-   {
-    "mot": "Certains",
-    "t": 1.214,
-    "d": 0.2
-   },
-   {
-    "mot": "mariages",
-    "t": 1.614,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.034,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 2.194,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.314,
-    "d": 0.2
-   },
-   {
-    "mot": "permis.",
-    "t": 2.474,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    71389
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.975,
-  "entendu": "Quatrième partie. Certains mariages ne sont pas permis."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "Le mariage pour une durée fixée, par exemple un mois, est interdit. On se marie pour rester ensemble.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "mariage",
-    "t": 0.116,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.596,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.776,
-    "d": 0.2
-   },
-   {
-    "mot": "durée",
-    "t": 0.916,
-    "d": 0.2
-   },
-   {
-    "mot": "fixée,",
-    "t": 1.236,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 1.716,
-    "d": 0.2
-   },
-   {
-    "mot": "exemple",
-    "t": 1.876,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.126,
-    "d": 0.2
-   },
-   {
-    "mot": "mois,",
-    "t": 2.376,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.556,
-    "d": 0.2
-   },
-   {
-    "mot": "interdit.",
-    "t": 3.296,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 4.416,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 4.696,
-    "d": 0.2
-   },
-   {
-    "mot": "marie",
-    "t": 4.856,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 5.156,
-    "d": 0.2
-   },
-   {
-    "mot": "rester",
-    "t": 5.296,
-    "d": 0.2
-   },
-   {
-    "mot": "ensemble.",
-    "t": 5.496,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    146782
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.116,
-  "entendu": "Le mariage pour une durée fixée, par exemple à moi, est interdit. On se marie pour rester ensemble."
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "On ne prive pas la femme de son don.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "prive",
-    "t": 0.241,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.561,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.701,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.821,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.041,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 1.201,
-    "d": 0.2
-   },
-   {
-    "mot": "don.",
-    "t": 1.361,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    39875
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.661,
-  "entendu": "On ne prife pas la femme de son don."
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Et deux hommes ne s'échangent pas leurs filles, sans don. Une femme n'est pas une marchandise.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 0.137,
-    "d": 0.2
-   },
-   {
-    "mot": "hommes",
-    "t": 0.377,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.597,
-    "d": 0.2
-   },
-   {
-    "mot": "s'",
-    "t": 0.777,
-    "d": 0.2
-   },
-   {
-    "mot": "échangent",
-    "t": 0.857,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.157,
-    "d": 0.2
-   },
-   {
-    "mot": "leurs",
-    "t": 1.317,
-    "d": 0.2
-   },
-   {
-    "mot": "filles,",
-    "t": 1.477,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 2.117,
-    "d": 0.2
-   },
-   {
-    "mot": "don.",
-    "t": 2.377,
-    "d": 0.2
-   },
-   {
-    "mot": "Une",
-    "t": 3.297,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 3.557,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 3.837,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.997,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 4.057,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 4.177,
-    "d": 0.2
-   },
-   {
-    "mot": "marchandise.",
-    "t": 4.357,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    121857
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.077,
-  "entendu": "Et deux hommes ne s'échangent pas leurs filles, sans dons. Une femme n'est pas une marchandise."
- },
- {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Quelqu'un a demandé une femme en mariage, et les deux familles sont presque d'accord.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quelqu'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.306,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.406,
-    "d": 0.2
-   },
-   {
-    "mot": "demandé",
-    "t": 0.466,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.766,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.966,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 1.126,
-    "d": 0.2
-   },
-   {
-    "mot": "mariage,",
-    "t": 1.246,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.726,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.126,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.226,
-    "d": 0.2
-   },
-   {
-    "mot": "familles",
-    "t": 2.386,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 2.766,
-    "d": 0.2
-   },
-   {
-    "mot": "presque",
-    "t": 2.906,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.106,
-    "d": 0.2
-   },
-   {
-    "mot": "accord.",
-    "t": 3.346,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    92310
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.846,
-  "entendu": "quelqu'un a demandé une femme en mariage et les deux familles sont presque d'accord."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "Alors, un autre ne vient pas faire sa demande par-dessus.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Alors,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.753,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 1.053,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.273,
-    "d": 0.2
-   },
-   {
-    "mot": "vient",
-    "t": 1.473,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.633,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 1.853,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 2.113,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 2.233,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 2.553,
-    "d": 0.2
-   },
-   {
-    "mot": "dessus.",
-    "t": 2.733,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    77775
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.241,
-  "entendu": "Alors, un autre ne vient pas faire sa demande par-dessus."
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "C'est une question de respect.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "C'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.132,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.252,
-    "d": 0.2
-   },
-   {
-    "mot": "question",
-    "t": 0.412,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.752,
-    "d": 0.2
-   },
-   {
-    "mot": "respect.",
-    "t": 0.952,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    34372
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.432,
-  "entendu": "C'est une question de respect."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Cinquième partie. Vous voilà mariés. Et maintenant ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "Vous",
-    "t": 1.398,
-    "d": 0.2
-   },
-   {
-    "mot": "voilà",
-    "t": 1.478,
-    "d": 0.2
-   },
-   {
-    "mot": "mariés.",
-    "t": 1.728,
-    "d": 0.2
-   },
-   {
-    "mot": "Et",
-    "t": 2.618,
-    "d": 0.2
-   },
-   {
-    "mot": "maintenant",
-    "t": 2.698,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    76640
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.193,
-  "entendu": "Cinquième partie. Vous voilà marié. Et maintenant..."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "mari",
-    "t": 0.116,
-    "d": 0.2
-   },
-   {
-    "mot": "donne",
-    "t": 0.276,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.476,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 0.616,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.736,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.956,
-    "d": 0.2
-   },
-   {
-    "mot": "toit",
-    "t": 1.076,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.496,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.616,
-    "d": 0.2
-   },
-   {
-    "mot": "quoi",
-    "t": 1.736,
-    "d": 0.2
-   },
-   {
-    "mot": "vivre,",
-    "t": 1.916,
-    "d": 0.2
-   },
-   {
-    "mot": "selon",
-    "t": 2.296,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 2.636,
-    "d": 0.2
-   },
-   {
-    "mot": "moyens.",
-    "t": 2.856,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    79589
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.316,
-  "entendu": "Le mari donne à sa femme un toit et de quoi vivre selon ses moyens."
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Même si elle est riche. Son argent reste à elle.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Même",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 0.256,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 0.536,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.676,
-    "d": 0.2
-   },
-   {
-    "mot": "riche.",
-    "t": 0.776,
-    "d": 0.2
-   },
-   {
-    "mot": "Son",
-    "t": 1.496,
-    "d": 0.2
-   },
-   {
-    "mot": "argent",
-    "t": 1.636,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 1.976,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.256,
-    "d": 0.2
-   },
-   {
-    "mot": "elle.",
-    "t": 2.496,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66619
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.776,
-  "entendu": "Même si elle est riche, son argent reste à elle."
  },
  {
   "id": "t11p0",
@@ -3285,8 +2342,169 @@
   "entendu": "Dans beaucoup de pays, la loi n'autorise qu'un seul mariage. Là aussi, on respecte la loi."
  },
  {
-  "id": "t12p0",
+  "id": "t12p1",
   "scene": 12,
+  "texte": "Le mari donne à sa femme un toit et de quoi vivre, selon ses moyens.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mari",
+    "t": 0.116,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 0.276,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.476,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 0.616,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.736,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.956,
+    "d": 0.2
+   },
+   {
+    "mot": "toit",
+    "t": 1.076,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.496,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.616,
+    "d": 0.2
+   },
+   {
+    "mot": "quoi",
+    "t": 1.736,
+    "d": 0.2
+   },
+   {
+    "mot": "vivre,",
+    "t": 1.916,
+    "d": 0.2
+   },
+   {
+    "mot": "selon",
+    "t": 2.296,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.636,
+    "d": 0.2
+   },
+   {
+    "mot": "moyens.",
+    "t": 2.856,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    79589
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.316,
+  "entendu": "Le mari donne à sa femme un toit et de quoi vivre selon ses moyens."
+ },
+ {
+  "id": "t12p2",
+  "scene": 12,
+  "texte": "Même si elle est riche. Son argent reste à elle.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Même",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.256,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 0.536,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.676,
+    "d": 0.2
+   },
+   {
+    "mot": "riche.",
+    "t": 0.776,
+    "d": 0.2
+   },
+   {
+    "mot": "Son",
+    "t": 1.496,
+    "d": 0.2
+   },
+   {
+    "mot": "argent",
+    "t": 1.636,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 1.976,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.256,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 2.496,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66619
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.776,
+  "entendu": "Même si elle est riche, son argent reste à elle."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3323,8 +2541,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Première question. Pour un mariage, combien de témoins faut-il ?",
   "silence": 4.0,
   "mots": [
@@ -3391,8 +2609,8 @@
   "entendu": "Première question, pour un mariage, combien de témoins faut-il ?"
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "Deux témoins honnêtes.",
   "silence": 0.8,
   "mots": [
@@ -3424,8 +2642,8 @@
   "entendu": "Deux témoins honnêtes."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
+  "id": "t14p3",
+  "scene": 14,
   "texte": "Deuxième question. Le don du mari, à qui est-il ?",
   "silence": 4.0,
   "mots": [
@@ -3492,8 +2710,8 @@
   "entendu": "Deuxième question, le don du mari, à qui est-il ?"
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t14p4",
+  "scene": 14,
   "texte": "À la femme, et à elle seule.",
   "silence": 0.8,
   "mots": [
@@ -3545,8 +2763,8 @@
   "entendu": "à la femme et à elle seule."
  },
  {
-  "id": "t12p5",
-  "scene": 12,
+  "id": "t14p5",
+  "scene": 14,
   "texte": "Troisième question. Peut-on se marier juste pour un mois ?",
   "silence": 4.0,
   "mots": [
@@ -3613,8 +2831,8 @@
   "entendu": "Troisième question, peut-on se marier juste pour un mois ?"
  },
  {
-  "id": "t12p6",
-  "scene": 12,
+  "id": "t14p6",
+  "scene": 14,
   "texte": "Non, c'est interdit.",
   "silence": 0.8,
   "mots": [
@@ -3651,8 +2869,8 @@
   "entendu": "Non, c'est interdit."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3704,8 +2922,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Redis les trois choses nécessaires, sans regarder l'écran.",
   "silence": 0.6,
   "mots": [
@@ -3767,8 +2985,8 @@
   "entendu": "redissent les trois choses nécessaires sans regarder l'écran."
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Et si tu as un vrai projet de mariage, parle avec un imam, et avec ta mairie.",
   "silence": 0.6,
   "mots": [
@@ -3870,96 +3088,8 @@
   "entendu": "Et si tu as un vrai projet de mariage, parle avec un imam et avec ta mairie."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon trente-quatre, nous parlerons d'un sujet plus triste : la séparation.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.201,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.361,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 0.611,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre,",
-    "t": 0.861,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.721,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 1.781,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.301,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.421,
-    "d": 0.2
-   },
-   {
-    "mot": "sujet",
-    "t": 2.501,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 2.781,
-    "d": 0.2
-   },
-   {
-    "mot": "triste",
-    "t": 3.081,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.161,
-    "d": 0.2
-   },
-   {
-    "mot": "séparation.",
-    "t": 4.261,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    121474
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.061,
-  "entendu": "Dans la leçon 34, nous parlerons d'un sujet plus triste, la séparation."
- },
- {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

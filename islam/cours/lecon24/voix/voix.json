@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-troisième leçon.",
+  "texte": "Bienvenue dans cette vingt-quatrième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.541,
+    "t": 0.484,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.721,
+    "t": 0.624,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.971,
+    "t": 0.874,
     "d": 0.2
    },
    {
-    "mot": "troisième",
-    "t": 1.221,
+    "mot": "quatrième",
+    "t": 1.124,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.641,
+    "t": 1.684,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    51379
+    51447
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.141,
-  "entendu": "Bienvenue dans cette 23ème leçon."
+  "duree": 2.144,
+  "entendu": "Bienvenue dans cette 24e leçon."
  },
  {
   "id": "t01p0",
@@ -837,320 +837,8 @@
   "entendu": "Répète. Al-Janaza."
  },
  {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Le défunt est posé devant l'imam, et les gens se mettent en rangs derrière lui.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "défunt",
-    "t": 0.139,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.579,
-    "d": 0.2
-   },
-   {
-    "mot": "posé",
-    "t": 0.679,
-    "d": 0.2
-   },
-   {
-    "mot": "devant",
-    "t": 1.059,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.239,
-    "d": 0.2
-   },
-   {
-    "mot": "imam,",
-    "t": 1.419,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.659,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.019,
-    "d": 0.2
-   },
-   {
-    "mot": "gens",
-    "t": 2.519,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 2.759,
-    "d": 0.2
-   },
-   {
-    "mot": "mettent",
-    "t": 2.979,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 3.299,
-    "d": 0.2
-   },
-   {
-    "mot": "rangs",
-    "t": 3.549,
-    "d": 0.2
-   },
-   {
-    "mot": "derrière",
-    "t": 3.639,
-    "d": 0.2
-   },
-   {
-    "mot": "lui.",
-    "t": 3.879,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    106526
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.439,
-  "entendu": "Le défunt est posé devant l'Imam et les gens se mettent en rang derrière lui."
- },
- {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Si c'est un homme, l'imam se place devant le milieu du corps.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.163,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.243,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.383,
-    "d": 0.2
-   },
-   {
-    "mot": "homme,",
-    "t": 0.543,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.163,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 1.243,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.423,
-    "d": 0.2
-   },
-   {
-    "mot": "place",
-    "t": 1.623,
-    "d": 0.2
-   },
-   {
-    "mot": "devant",
-    "t": 1.883,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.143,
-    "d": 0.2
-   },
-   {
-    "mot": "milieu",
-    "t": 2.303,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.563,
-    "d": 0.2
-   },
-   {
-    "mot": "corps.",
-    "t": 2.743,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    76879
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.203,
-  "entendu": "Si c'est un homme, l'Imam se place devant le milieu du corps."
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "Si c'est une femme, il se place devant les épaules.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 0.166,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.246,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.386,
-    "d": 0.2
-   },
-   {
-    "mot": "femme,",
-    "t": 0.526,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.326,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.406,
-    "d": 0.2
-   },
-   {
-    "mot": "place",
-    "t": 1.566,
-    "d": 0.2
-   },
-   {
-    "mot": "devant",
-    "t": 1.766,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.006,
-    "d": 0.2
-   },
-   {
-    "mot": "épaules.",
-    "t": 2.206,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    67162
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.798,
-  "entendu": "Si c'est une femme, il se place devant les épaules."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Comment se passe cette prière ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.521,
-    "d": 0.2
-   },
-   {
-    "mot": "Comment",
-    "t": 1.681,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.901,
-    "d": 0.2
-   },
-   {
-    "mot": "passe",
-    "t": 2.161,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 2.401,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 2.661,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    81307
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.388,
-  "entendu": "Troisième partie, comment se passe cette prière ?"
- },
- {
-  "id": "t05p1",
-  "scene": 5,
   "texte": "On dit quatre fois اللَّهُ أَكْبَرُ. C'est tout son plan.",
   "silence": 0.6,
   "mots": [
@@ -1232,8 +920,8 @@
   "entendu": "On dit quatre fois, c'est tout son plan."
  },
  {
-  "id": "t05p2",
-  "scene": 5,
+  "id": "t04p2",
+  "scene": 4,
   "texte": "La première fois, on lève les mains. Pour les autres, on peut les lever ou non.",
   "silence": 0.6,
   "mots": [
@@ -1330,8 +1018,8 @@
   "entendu": "La première fois, on lève les mains, pour les autres, on peut les lever ou non."
  },
  {
-  "id": "t05p3",
-  "scene": 5,
+  "id": "t04p3",
+  "scene": 4,
   "texte": "Après chaque fois, on demande du bien pour le défunt.",
   "silence": 0.9,
   "mots": [
@@ -1396,6 +1084,167 @@
   "liaisons_absentes": [],
   "duree": 3.301,
   "entendu": "Après chaque fois, on demande du bien pour le défunt."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Si c'est un homme, l'imam se place devant le milieu du corps.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.163,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.243,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.383,
+    "d": 0.2
+   },
+   {
+    "mot": "homme,",
+    "t": 0.543,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.163,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 1.243,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.423,
+    "d": 0.2
+   },
+   {
+    "mot": "place",
+    "t": 1.623,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 1.883,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.143,
+    "d": 0.2
+   },
+   {
+    "mot": "milieu",
+    "t": 2.303,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.563,
+    "d": 0.2
+   },
+   {
+    "mot": "corps.",
+    "t": 2.743,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76879
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.203,
+  "entendu": "Si c'est un homme, l'Imam se place devant le milieu du corps."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Si c'est une femme, il se place devant les épaules.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.246,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.386,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 0.526,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.326,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.406,
+    "d": 0.2
+   },
+   {
+    "mot": "place",
+    "t": 1.566,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 1.766,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.006,
+    "d": 0.2
+   },
+   {
+    "mot": "épaules.",
+    "t": 2.206,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67162
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.798,
+  "entendu": "Si c'est une femme, il se place devant les épaules."
  },
  {
   "id": "t06p0",
@@ -1652,1373 +1501,6 @@
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Quatrième partie. Que dire pour le défunt ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.474,
-    "d": 0.2
-   },
-   {
-    "mot": "Que",
-    "t": 1.414,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 1.534,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 1.814,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.014,
-    "d": 0.2
-   },
-   {
-    "mot": "défunt",
-    "t": 2.114,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    62246
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.594,
-  "entendu": "Quatrième partie. Que dire pour le défunt ?"
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Il n'y a pas de phrase obligatoire. Tu peux demander du bien pour lui avec tes mots.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.164,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.224,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.264,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.304,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.444,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 0.624,
-    "d": 0.2
-   },
-   {
-    "mot": "obligatoire.",
-    "t": 0.824,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.144,
-    "d": 0.2
-   },
-   {
-    "mot": "peux",
-    "t": 2.384,
-    "d": 0.2
-   },
-   {
-    "mot": "demander",
-    "t": 2.544,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.904,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 3.124,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.384,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 3.604,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 3.824,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 4.144,
-    "d": 0.2
-   },
-   {
-    "mot": "mots.",
-    "t": 4.384,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    112413
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.684,
-  "entendu": "Il n'y a pas de phrases obligatoires. Tu peux demander du bien pour lui avec tes mots."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "On commence par louer Dieu, et par demander du bien pour le Prophète. Puis on parle du défunt.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "commence",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 0.561,
-    "d": 0.2
-   },
-   {
-    "mot": "louer",
-    "t": 0.801,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu,",
-    "t": 1.121,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.341,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 1.881,
-    "d": 0.2
-   },
-   {
-    "mot": "demander",
-    "t": 2.021,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.381,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 2.601,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 2.861,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.041,
-    "d": 0.2
-   },
-   {
-    "mot": "Prophète.",
-    "t": 3.181,
-    "d": 0.2
-   },
-   {
-    "mot": "Puis",
-    "t": 4.401,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 4.421,
-    "d": 0.2
-   },
-   {
-    "mot": "parle",
-    "t": 4.961,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 5.261,
-    "d": 0.2
-   },
-   {
-    "mot": "défunt.",
-    "t": 5.481,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    143546
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.981,
-  "entendu": "On commence par louer Dieu et par demander du bien pour le prophète. Puis, on parle du défunt."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "Voici de belles phrases, que l'on dit souvent.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Voici",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.467,
-    "d": 0.2
-   },
-   {
-    "mot": "belles",
-    "t": 0.607,
-    "d": 0.2
-   },
-   {
-    "mot": "phrases,",
-    "t": 0.927,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.207,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.947,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.087,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 2.127,
-    "d": 0.2
-   },
-   {
-    "mot": "souvent.",
-    "t": 2.307,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    68370
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.849,
-  "entendu": "Voici de belles phrases que l'on dit souvent."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Première phrase. Écoute.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Première",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase.",
-    "t": 0.331,
-    "d": 0.2
-   },
-   {
-    "mot": "Écoute.",
-    "t": 1.191,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    38666
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.611,
-  "entendu": "Première phrase, écoute."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ.",
-  "silence": 1.0,
-  "mots": [
-   {
-    "mot": "اللَّهُمَّ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "اغْفِرْ",
-    "t": 0.42,
-    "d": 0.2
-   },
-   {
-    "mot": "لَهُ",
-    "t": 0.841,
-    "d": 0.2
-   },
-   {
-    "mot": "وَارْحَمْهُ",
-    "t": 1.261,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    40362
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.682,
-  "entendu": "اللهم اغفر له ورحم"
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "Ô mon Dieu, pardonne-lui, et fais-lui miséricorde. Répète après lui : اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ.",
-  "silence": 6.0,
-  "mots": [
-   {
-    "mot": "Ô",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "mon",
-    "t": 0.206,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu,",
-    "t": 0.366,
-    "d": 0.2
-   },
-   {
-    "mot": "pardonne",
-    "t": 0.846,
-    "d": 0.2
-   },
-   {
-    "mot": "lui,",
-    "t": 1.246,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.686,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 1.966,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 2.146,
-    "d": 0.2
-   },
-   {
-    "mot": "miséricorde.",
-    "t": 2.426,
-    "d": 0.2
-   },
-   {
-    "mot": "Répète",
-    "t": 3.566,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 4.066,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 4.246,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُمَّ",
-    "t": 4.926,
-    "d": 0.2
-   },
-   {
-    "mot": "اغْفِرْ",
-    "t": 5.346,
-    "d": 0.2
-   },
-   {
-    "mot": "لَهُ",
-    "t": 5.767,
-    "d": 0.2
-   },
-   {
-    "mot": "وَارْحَمْهُ",
-    "t": 6.187,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    111021
-   ],
-   [
-    true,
-    118221,
-    158583
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.608,
-  "entendu": "Oh mon Dieu, pardonne-lui et fais-lui miséricorde. Répète après-lui."
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Pour une femme, on change la fin des mots, car on parle d'elle.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.147,
-    "d": 0.2
-   },
-   {
-    "mot": "femme,",
-    "t": 0.347,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.047,
-    "d": 0.2
-   },
-   {
-    "mot": "change",
-    "t": 1.307,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.607,
-    "d": 0.2
-   },
-   {
-    "mot": "fin",
-    "t": 1.787,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 1.987,
-    "d": 0.2
-   },
-   {
-    "mot": "mots,",
-    "t": 2.167,
-    "d": 0.2
-   },
-   {
-    "mot": "car",
-    "t": 2.427,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.907,
-    "d": 0.2
-   },
-   {
-    "mot": "parle",
-    "t": 3.067,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.307,
-    "d": 0.2
-   },
-   {
-    "mot": "elle.",
-    "t": 3.527,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    91362
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.807,
-  "entendu": "Pour une femme, on change la fin des mots car on parle d'elle."
- },
- {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Deuxième phrase.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase.",
-    "t": 0.506,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    24619
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.026,
-  "entendu": "Deuxième phrase."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ.",
-  "silence": 1.2,
-  "mots": [
-   {
-    "mot": "وَأَبْدِلْهُ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "دَارًا",
-    "t": 0.438,
-    "d": 0.2
-   },
-   {
-    "mot": "خَيْرًا",
-    "t": 0.877,
-    "d": 0.2
-   },
-   {
-    "mot": "مِنْ",
-    "t": 1.315,
-    "d": 0.2
-   },
-   {
-    "mot": "دَارِهِ",
-    "t": 1.753,
-    "d": 0.2
-   },
-   {
-    "mot": "وَأَهْلًا",
-    "t": 2.192,
-    "d": 0.2
-   },
-   {
-    "mot": "خَيْرًا",
-    "t": 2.63,
-    "d": 0.2
-   },
-   {
-    "mot": "مِنْ",
-    "t": 3.068,
-    "d": 0.2
-   },
-   {
-    "mot": "أَهْلِهِ",
-    "t": 3.507,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    94680
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.945,
-  "entendu": "وأبدله دارا خيرا من داره وأهلا خيرا من أهله"
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Donne-lui une maison meilleure que la sienne, et une famille meilleure que la sienne.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Donne",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 0.253,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.553,
-    "d": 0.2
-   },
-   {
-    "mot": "maison",
-    "t": 0.773,
-    "d": 0.2
-   },
-   {
-    "mot": "meilleure",
-    "t": 1.053,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 1.613,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.693,
-    "d": 0.2
-   },
-   {
-    "mot": "sienne,",
-    "t": 1.853,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.253,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.773,
-    "d": 0.2
-   },
-   {
-    "mot": "famille",
-    "t": 2.953,
-    "d": 0.2
-   },
-   {
-    "mot": "meilleure",
-    "t": 3.273,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 3.893,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.013,
-    "d": 0.2
-   },
-   {
-    "mot": "sienne.",
-    "t": 4.173,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    110710
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.613,
-  "entendu": "donne lui une maison meilleure que la sienne et une famille meilleure que la sienne."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Et après la quatrième fois, on prie pour tout le monde.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 0.175,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.495,
-    "d": 0.2
-   },
-   {
-    "mot": "quatrième",
-    "t": 0.715,
-    "d": 0.2
-   },
-   {
-    "mot": "fois,",
-    "t": 1.215,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.975,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 2.275,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 2.555,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 2.775,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.995,
-    "d": 0.2
-   },
-   {
-    "mot": "monde.",
-    "t": 3.115,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    86289
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.595,
-  "entendu": "Et après la quatrième fois, on prie pour tout le monde."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا.",
-  "silence": 1.0,
-  "mots": [
-   {
-    "mot": "اللَّهُمَّ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "اغْفِرْ",
-    "t": 0.583,
-    "d": 0.2
-   },
-   {
-    "mot": "لِحَيِّنَا",
-    "t": 1.166,
-    "d": 0.2
-   },
-   {
-    "mot": "وَمَيِّتِنَا",
-    "t": 1.749,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    55977
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.332,
-  "entendu": "اللهم اغفر لحينا وميتنا"
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Ô mon Dieu, pardonne à nos vivants et à nos morts.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Ô",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "mon",
-    "t": 0.206,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu,",
-    "t": 0.386,
-    "d": 0.2
-   },
-   {
-    "mot": "pardonne",
-    "t": 1.426,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.106,
-    "d": 0.2
-   },
-   {
-    "mot": "nos",
-    "t": 2.106,
-    "d": 0.2
-   },
-   {
-    "mot": "vivants",
-    "t": 2.246,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.846,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.006,
-    "d": 0.2
-   },
-   {
-    "mot": "nos",
-    "t": 3.126,
-    "d": 0.2
-   },
-   {
-    "mot": "morts.",
-    "t": 3.266,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    89901
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.746,
-  "entendu": "Oh mon Dieu, pardonne à nos vivants et à nos morts."
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا.",
-  "silence": 1.0,
-  "mots": [
-   {
-    "mot": "وَصَغِيرِنَا",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "وَكَبِيرِنَا",
-    "t": 0.817,
-    "d": 0.2
-   },
-   {
-    "mot": "وَذَكَرِنَا",
-    "t": 1.635,
-    "d": 0.2
-   },
-   {
-    "mot": "وَأُنْثَانَا",
-    "t": 2.452,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    78473
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.27,
-  "entendu": "وصغيرنا وكبيرنا وذكرنا وانثانا"
- },
- {
-  "id": "t10p4",
-  "scene": 10,
-  "texte": "Aux jeunes et aux âgés, aux hommes et aux femmes.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Aux",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "jeunes",
-    "t": 0.188,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.468,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 0.709,
-    "d": 0.2
-   },
-   {
-    "mot": "âgés,",
-    "t": 0.868,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 1.548,
-    "d": 0.2
-   },
-   {
-    "mot": "hommes",
-    "t": 1.648,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.948,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 2.149,
-    "d": 0.2
-   },
-   {
-    "mot": "femmes.",
-    "t": 2.288,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65004
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.708,
-  "entendu": "aux jeunes et aux âgés, aux hommes et aux femmes."
- },
- {
-  "id": "t11p0",
-  "scene": 11,
-  "texte": "Cinquième partie. Quand c'est un petit enfant, la prière est la même, mais les mots sont pour lui, et pour ses parents.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.062,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "Quand",
-    "t": 1.442,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.542,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.682,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.742,
-    "d": 0.2
-   },
-   {
-    "mot": "petit",
-    "t": 1.862,
-    "d": 0.2
-   },
-   {
-    "mot": "enfant,",
-    "t": 2.082,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.882,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 2.982,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 3.402,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.502,
-    "d": 0.2
-   },
-   {
-    "mot": "même,",
-    "t": 3.602,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 4.242,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.442,
-    "d": 0.2
-   },
-   {
-    "mot": "mots",
-    "t": 4.562,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 4.722,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 4.942,
-    "d": 0.2
-   },
-   {
-    "mot": "lui,",
-    "t": 5.162,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.362,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 5.822,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 5.982,
-    "d": 0.2
-   },
-   {
-    "mot": "parents.",
-    "t": 6.102,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    156043
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.502,
-  "entendu": "Cinquième partie. Quand c'est un petit enfant, la prière est la même, mais les mots sont pour lui et pour ses parents."
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "On demande que cet enfant soit un trésor, qui attend ses parents auprès de Dieu.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.481,
-    "d": 0.2
-   },
-   {
-    "mot": "cet",
-    "t": 0.661,
-    "d": 0.2
-   },
-   {
-    "mot": "enfant",
-    "t": 0.821,
-    "d": 0.2
-   },
-   {
-    "mot": "soit",
-    "t": 1.141,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.361,
-    "d": 0.2
-   },
-   {
-    "mot": "trésor,",
-    "t": 1.581,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.261,
-    "d": 0.2
-   },
-   {
-    "mot": "attend",
-    "t": 2.701,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 2.961,
-    "d": 0.2
-   },
-   {
-    "mot": "parents",
-    "t": 3.201,
-    "d": 0.2
-   },
-   {
-    "mot": "auprès",
-    "t": 3.521,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.021,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 4.161,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    108995
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.541,
-  "entendu": "On demande que cet enfant soit un trésor qui attend ses parents auprès de Dieu."
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Et on demande pour lui une maison meilleure que la sienne.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.169,
-    "d": 0.2
-   },
-   {
-    "mot": "demande",
-    "t": 0.289,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.689,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 0.849,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.109,
-    "d": 0.2
-   },
-   {
-    "mot": "maison",
-    "t": 1.529,
-    "d": 0.2
-   },
-   {
-    "mot": "meilleure",
-    "t": 1.829,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.429,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.529,
-    "d": 0.2
-   },
-   {
-    "mot": "sienne.",
-    "t": 2.649,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    74125
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.089,
-  "entendu": "et on demande pour lui une maison meilleure que la sienne."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
   "texte": "Celui qui fait cette prière a une grande récompense. Et celui qui reste jusqu'à la mise en terre en a une seconde.",
   "silence": 0.6,
   "mots": [
@@ -3150,8 +1632,8 @@
   "entendu": "Celui qui fait cette prière a une grande récompense et celui qui reste jusqu'à la mise en terre en a une seconde."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t07p1",
+  "scene": 7,
   "texte": "Chacune est comparée à une montagne entière.",
   "silence": 0.6,
   "mots": [
@@ -3203,8 +1685,8 @@
   "entendu": "Chacune est comparée à une montagne entière."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t07p2",
+  "scene": 7,
   "texte": "Alors, si tu entends que quelqu'un est mort, et que tu peux y aller, vas-y. Même si tu ne le connaissais pas.",
   "silence": 0.9,
   "mots": [
@@ -3341,8 +1823,1375 @@
   "entendu": "Alors, si tu entends que quelqu'un est mort et que tu peux y aller, vas-y, même si tu ne le connaissais pas."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie. Que dire pour le défunt ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.414,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.534,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.814,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.014,
+    "d": 0.2
+   },
+   {
+    "mot": "défunt",
+    "t": 2.114,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    62246
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.594,
+  "entendu": "Quatrième partie. Que dire pour le défunt ?"
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Il n'y a pas de phrase obligatoire. Tu peux demander du bien pour lui avec tes mots.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.164,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.224,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.264,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.304,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.444,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 0.624,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 0.824,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 2.144,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 2.384,
+    "d": 0.2
+   },
+   {
+    "mot": "demander",
+    "t": 2.544,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.904,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 3.124,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.384,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 3.604,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 3.824,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 4.144,
+    "d": 0.2
+   },
+   {
+    "mot": "mots.",
+    "t": 4.384,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    112413
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.684,
+  "entendu": "Il n'y a pas de phrases obligatoires. Tu peux demander du bien pour lui avec tes mots."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "On commence par louer Dieu, et par demander du bien pour le Prophète. Puis on parle du défunt.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.561,
+    "d": 0.2
+   },
+   {
+    "mot": "louer",
+    "t": 0.801,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 1.121,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.341,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.881,
+    "d": 0.2
+   },
+   {
+    "mot": "demander",
+    "t": 2.021,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.381,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 2.601,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.861,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.041,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète.",
+    "t": 3.181,
+    "d": 0.2
+   },
+   {
+    "mot": "Puis",
+    "t": 4.401,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.421,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 4.961,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 5.261,
+    "d": 0.2
+   },
+   {
+    "mot": "défunt.",
+    "t": 5.481,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143546
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.981,
+  "entendu": "On commence par louer Dieu et par demander du bien pour le prophète. Puis, on parle du défunt."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "Voici de belles phrases, que l'on dit souvent.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "belles",
+    "t": 0.607,
+    "d": 0.2
+   },
+   {
+    "mot": "phrases,",
+    "t": 0.927,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.207,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.947,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.087,
+    "d": 0.2
+   },
+   {
+    "mot": "dit",
+    "t": 2.127,
+    "d": 0.2
+   },
+   {
+    "mot": "souvent.",
+    "t": 2.307,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68370
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.849,
+  "entendu": "Voici de belles phrases que l'on dit souvent."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Première phrase. Écoute.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase.",
+    "t": 0.331,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute.",
+    "t": 1.191,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    38666
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.611,
+  "entendu": "Première phrase, écoute."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ.",
+  "silence": 1.0,
+  "mots": [
+   {
+    "mot": "اللَّهُمَّ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "اغْفِرْ",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 0.841,
+    "d": 0.2
+   },
+   {
+    "mot": "وَارْحَمْهُ",
+    "t": 1.261,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    40362
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.682,
+  "entendu": "اللهم اغفر له ورحم"
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Ô mon Dieu, pardonne-lui, et fais-lui miséricorde. Répète après lui : اللَّهُمَّ اغْفِرْ لَهُ وَارْحَمْهُ.",
+  "silence": 6.0,
+  "mots": [
+   {
+    "mot": "Ô",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mon",
+    "t": 0.206,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "pardonne",
+    "t": 0.846,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 1.246,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.686,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 1.966,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.146,
+    "d": 0.2
+   },
+   {
+    "mot": "miséricorde.",
+    "t": 2.426,
+    "d": 0.2
+   },
+   {
+    "mot": "Répète",
+    "t": 3.566,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 4.066,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 4.246,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُمَّ",
+    "t": 4.926,
+    "d": 0.2
+   },
+   {
+    "mot": "اغْفِرْ",
+    "t": 5.346,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 5.767,
+    "d": 0.2
+   },
+   {
+    "mot": "وَارْحَمْهُ",
+    "t": 6.187,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111021
+   ],
+   [
+    true,
+    118221,
+    158583
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.608,
+  "entendu": "Oh mon Dieu, pardonne-lui et fais-lui miséricorde. Répète après-lui."
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Pour une femme, on change la fin des mots, car on parle d'elle.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "femme,",
+    "t": 0.347,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.047,
+    "d": 0.2
+   },
+   {
+    "mot": "change",
+    "t": 1.307,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.607,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 1.787,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.987,
+    "d": 0.2
+   },
+   {
+    "mot": "mots,",
+    "t": 2.167,
+    "d": 0.2
+   },
+   {
+    "mot": "car",
+    "t": 2.427,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.907,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 3.067,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.307,
+    "d": 0.2
+   },
+   {
+    "mot": "elle.",
+    "t": 3.527,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91362
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.807,
+  "entendu": "Pour une femme, on change la fin des mots car on parle d'elle."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Deuxième phrase.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase.",
+    "t": 0.506,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    24619
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.026,
+  "entendu": "Deuxième phrase."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "وَأَبْدِلْهُ دَارًا خَيْرًا مِنْ دَارِهِ وَأَهْلًا خَيْرًا مِنْ أَهْلِهِ.",
+  "silence": 1.2,
+  "mots": [
+   {
+    "mot": "وَأَبْدِلْهُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "دَارًا",
+    "t": 0.438,
+    "d": 0.2
+   },
+   {
+    "mot": "خَيْرًا",
+    "t": 0.877,
+    "d": 0.2
+   },
+   {
+    "mot": "مِنْ",
+    "t": 1.315,
+    "d": 0.2
+   },
+   {
+    "mot": "دَارِهِ",
+    "t": 1.753,
+    "d": 0.2
+   },
+   {
+    "mot": "وَأَهْلًا",
+    "t": 2.192,
+    "d": 0.2
+   },
+   {
+    "mot": "خَيْرًا",
+    "t": 2.63,
+    "d": 0.2
+   },
+   {
+    "mot": "مِنْ",
+    "t": 3.068,
+    "d": 0.2
+   },
+   {
+    "mot": "أَهْلِهِ",
+    "t": 3.507,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    94680
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.945,
+  "entendu": "وأبدله دارا خيرا من داره وأهلا خيرا من أهله"
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "Donne-lui une maison meilleure que la sienne, et une famille meilleure que la sienne.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Donne",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.253,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.553,
+    "d": 0.2
+   },
+   {
+    "mot": "maison",
+    "t": 0.773,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleure",
+    "t": 1.053,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.613,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.693,
+    "d": 0.2
+   },
+   {
+    "mot": "sienne,",
+    "t": 1.853,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.253,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.773,
+    "d": 0.2
+   },
+   {
+    "mot": "famille",
+    "t": 2.953,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleure",
+    "t": 3.273,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.893,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.013,
+    "d": 0.2
+   },
+   {
+    "mot": "sienne.",
+    "t": 4.173,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    110710
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.613,
+  "entendu": "donne lui une maison meilleure que la sienne et une famille meilleure que la sienne."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Et après la quatrième fois, on prie pour tout le monde.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.175,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.495,
+    "d": 0.2
+   },
+   {
+    "mot": "quatrième",
+    "t": 0.715,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 1.215,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.975,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 2.275,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.555,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 2.775,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.995,
+    "d": 0.2
+   },
+   {
+    "mot": "monde.",
+    "t": 3.115,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86289
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.595,
+  "entendu": "Et après la quatrième fois, on prie pour tout le monde."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا.",
+  "silence": 1.0,
+  "mots": [
+   {
+    "mot": "اللَّهُمَّ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "اغْفِرْ",
+    "t": 0.583,
+    "d": 0.2
+   },
+   {
+    "mot": "لِحَيِّنَا",
+    "t": 1.166,
+    "d": 0.2
+   },
+   {
+    "mot": "وَمَيِّتِنَا",
+    "t": 1.749,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    55977
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.332,
+  "entendu": "اللهم اغفر لحينا وميتنا"
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Ô mon Dieu, pardonne à nos vivants et à nos morts.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ô",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "mon",
+    "t": 0.206,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 0.386,
+    "d": 0.2
+   },
+   {
+    "mot": "pardonne",
+    "t": 1.426,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.106,
+    "d": 0.2
+   },
+   {
+    "mot": "nos",
+    "t": 2.106,
+    "d": 0.2
+   },
+   {
+    "mot": "vivants",
+    "t": 2.246,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.846,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.006,
+    "d": 0.2
+   },
+   {
+    "mot": "nos",
+    "t": 3.126,
+    "d": 0.2
+   },
+   {
+    "mot": "morts.",
+    "t": 3.266,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89901
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.746,
+  "entendu": "Oh mon Dieu, pardonne à nos vivants et à nos morts."
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "وَصَغِيرِنَا وَكَبِيرِنَا وَذَكَرِنَا وَأُنْثَانَا.",
+  "silence": 1.0,
+  "mots": [
+   {
+    "mot": "وَصَغِيرِنَا",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "وَكَبِيرِنَا",
+    "t": 0.817,
+    "d": 0.2
+   },
+   {
+    "mot": "وَذَكَرِنَا",
+    "t": 1.635,
+    "d": 0.2
+   },
+   {
+    "mot": "وَأُنْثَانَا",
+    "t": 2.452,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    78473
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.27,
+  "entendu": "وصغيرنا وكبيرنا وذكرنا وانثانا"
+ },
+ {
+  "id": "t11p4",
+  "scene": 11,
+  "texte": "Aux jeunes et aux âgés, aux hommes et aux femmes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jeunes",
+    "t": 0.188,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.468,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 0.709,
+    "d": 0.2
+   },
+   {
+    "mot": "âgés,",
+    "t": 0.868,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 1.548,
+    "d": 0.2
+   },
+   {
+    "mot": "hommes",
+    "t": 1.648,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.948,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 2.149,
+    "d": 0.2
+   },
+   {
+    "mot": "femmes.",
+    "t": 2.288,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65004
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.708,
+  "entendu": "aux jeunes et aux âgés, aux hommes et aux femmes."
+ },
+ {
   "id": "t13p0",
   "scene": 13,
+  "texte": "Cinquième partie. Quand c'est un petit enfant, la prière est la même, mais les mots sont pour lui, et pour ses parents.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.062,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 1.442,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.542,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.682,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.742,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 1.862,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant,",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.882,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 2.982,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.402,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.502,
+    "d": 0.2
+   },
+   {
+    "mot": "même,",
+    "t": 3.602,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 4.242,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.442,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 4.562,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 4.722,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.942,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 5.162,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.362,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.822,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 5.982,
+    "d": 0.2
+   },
+   {
+    "mot": "parents.",
+    "t": 6.102,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    156043
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.502,
+  "entendu": "Cinquième partie. Quand c'est un petit enfant, la prière est la même, mais les mots sont pour lui et pour ses parents."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "On demande que cet enfant soit un trésor, qui attend ses parents auprès de Dieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.481,
+    "d": 0.2
+   },
+   {
+    "mot": "cet",
+    "t": 0.661,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 1.141,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "trésor,",
+    "t": 1.581,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.261,
+    "d": 0.2
+   },
+   {
+    "mot": "attend",
+    "t": 2.701,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.961,
+    "d": 0.2
+   },
+   {
+    "mot": "parents",
+    "t": 3.201,
+    "d": 0.2
+   },
+   {
+    "mot": "auprès",
+    "t": 3.521,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.021,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 4.161,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108995
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.541,
+  "entendu": "On demande que cet enfant soit un trésor qui attend ses parents auprès de Dieu."
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Et on demande pour lui une maison meilleure que la sienne.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.169,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.289,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.689,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.849,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.109,
+    "d": 0.2
+   },
+   {
+    "mot": "maison",
+    "t": 1.529,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleure",
+    "t": 1.829,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.429,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.529,
+    "d": 0.2
+   },
+   {
+    "mot": "sienne.",
+    "t": 2.649,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74125
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.089,
+  "entendu": "et on demande pour lui une maison meilleure que la sienne."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3379,8 +3228,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Première question. Dans cette prière, combien de fois dit-on اللَّهُ أَكْبَرُ ?",
   "silence": 4.0,
   "mots": [
@@ -3464,8 +3313,8 @@
   "entendu": "Première question. Dans cette prière, combien de fois dit-on ? Allahu akbar"
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Quatre fois.",
   "silence": 0.8,
   "mots": [
@@ -3492,8 +3341,8 @@
   "entendu": "Quatre fois."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
+  "id": "t15p3",
+  "scene": 15,
   "texte": "Deuxième question. Y a-t-il une prosternation ?",
   "silence": 4.0,
   "mots": [
@@ -3550,8 +3399,8 @@
   "entendu": "Deuxième question, y a-t-il une prosternation ?"
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Non, on reste debout.",
   "silence": 0.8,
   "mots": [
@@ -3588,8 +3437,8 @@
   "entendu": "Non, on reste debout."
  },
  {
-  "id": "t13p5",
-  "scene": 13,
+  "id": "t15p5",
+  "scene": 15,
   "texte": "Troisième question. Combien de saluts y a-t-il à la fin ?",
   "silence": 4.0,
   "mots": [
@@ -3666,8 +3515,8 @@
   "entendu": "Troisième question, combien de salut y a-t-il à la fin ?"
  },
  {
-  "id": "t13p6",
-  "scene": 13,
+  "id": "t15p6",
+  "scene": 15,
   "texte": "Un seul.",
   "silence": 0.8,
   "mots": [
@@ -3694,8 +3543,8 @@
   "entendu": "un seul."
  },
  {
-  "id": "t14p0",
-  "scene": 14,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3747,8 +3596,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t14p1",
-  "scene": 14,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "Apprends par cœur la première phrase, celle qui demande le pardon.",
   "silence": 0.6,
   "mots": [
@@ -3820,8 +3669,8 @@
   "entendu": "apprend par cœur la première phrase, celle qui demande le pardon."
  },
  {
-  "id": "t14p2",
-  "scene": 14,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Et dis-la pour une personne que tu as perdue.",
   "silence": 0.6,
   "mots": [
@@ -3888,96 +3737,8 @@
   "entendu": "Et dis là pour une personne que tu as perdu."
  },
  {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "Dans la leçon vingt-quatre, nous commencerons un grand sujet : le jeûne du Ramadan.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.215,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.395,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.645,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre,",
-    "t": 0.895,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.675,
-    "d": 0.2
-   },
-   {
-    "mot": "commencerons",
-    "t": 1.755,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.335,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 2.455,
-    "d": 0.2
-   },
-   {
-    "mot": "sujet",
-    "t": 2.635,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.535,
-    "d": 0.2
-   },
-   {
-    "mot": "jeûne",
-    "t": 3.675,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 4.075,
-    "d": 0.2
-   },
-   {
-    "mot": "Ramadan.",
-    "t": 4.235,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    117963
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.915,
-  "entendu": "Dans la leçon 24, nous commencerons un grand sujet, le jeûne du ramadan."
- },
- {
-  "id": "t14p4",
-  "scene": 14,
+  "id": "t16p4",
+  "scene": 16,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

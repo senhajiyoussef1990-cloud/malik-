@@ -45,37 +45,37 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-huitième leçon.",
+  "texte": "Bienvenue dans cette trente-neuvième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.0,
+    "t": 0.154,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.614,
+    "t": 0.594,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.794,
+    "t": 0.754,
     "d": 0.2
    },
    {
     "mot": "trente",
-    "t": 1.044,
+    "t": 1.004,
     "d": 0.2
    },
    {
-    "mot": "huitième",
-    "t": 1.294,
+    "mot": "neuvième",
+    "t": 1.254,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.794,
+    "t": 1.654,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    54584
+    48825
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.274,
-  "entendu": "Bienvenue dans cette 38ème leçon."
+  "duree": 2.034,
+  "entendu": "Bienvenue dans cette 39ème leçon."
  },
  {
   "id": "t01p0",
@@ -2530,8 +2530,8 @@
   "entendu": "s'il n'y a qu'une fille, sans fils, elle reçoit la moitié. Deux filles ou plus se partagent les deux tiers."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
+  "id": "t10p0",
+  "scene": 10,
   "texte": "Cinquième partie. Faisons un calcul ensemble. Un homme laisse vingt-quatre mille euros, sa femme, un fils et une fille.",
   "silence": 0.6,
   "mots": [
@@ -2648,8 +2648,8 @@
   "entendu": "Cinquième partie. Faisons un calcul ensemble. Un homme laisse 24 000 euros, sa femme, un fils et une fille."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t10p1",
+  "scene": 10,
   "texte": "Sa femme reçoit un huitième : trois mille euros. Il reste vingt et un mille euros.",
   "silence": 0.6,
   "mots": [
@@ -2741,8 +2741,8 @@
   "entendu": "Sa femme reçoit un huitième, 3 000 euros. Il reste 21 000 euros."
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t10p2",
+  "scene": 10,
   "texte": "On fait trois parts de sept mille. Le fils en prend deux : quatorze mille.",
   "silence": 0.6,
   "mots": [
@@ -2829,8 +2829,8 @@
   "entendu": "On fait 3 parts de 7000. Le fils en prend 2. 14000."
  },
  {
-  "id": "t09p3",
-  "scene": 9,
+  "id": "t10p3",
+  "scene": 10,
   "texte": "La fille en prend une : sept mille.",
   "silence": 0.9,
   "mots": [
@@ -2882,8 +2882,8 @@
   "entendu": "La fille en prend une, 7000."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Deux cas à connaître, surtout si tu es converti.",
   "silence": 0.6,
   "mots": [
@@ -2945,8 +2945,8 @@
   "entendu": "Deux cas à connaître, surtout si tu es converti."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "Dans l'école malikite, on n'hérite pas entre un musulman et un non-musulman. Mais une personne peut faire un don, ou un testament.",
   "silence": 0.6,
   "mots": [
@@ -3088,8 +3088,8 @@
   "entendu": "Dans l'école maliquite, on n'érite pas entre un musulman et un non-musulman. Mais une personne peut faire un don ou un testament."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "D'autres savants ont permis à un converti d'hériter de ses parents. Avant de décider, parle avec un imam, et avec un notaire.",
   "silence": 0.6,
   "mots": [
@@ -3226,8 +3226,8 @@
   "entendu": "D'autres savants ont permis à un converti d'hérité de ses parents. Avant de décider, parle avec un imam et avec un notaire."
  },
  {
-  "id": "t10p3",
-  "scene": 10,
+  "id": "t12p3",
+  "scene": 12,
   "texte": "Et celui qui a tué quelqu'un exprès n'hérite pas de lui.",
   "silence": 0.9,
   "mots": [
@@ -3309,8 +3309,8 @@
   "entendu": "et celui qui a tué quelqu'un exprès n'hérite pas de lui."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3347,8 +3347,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "Première question. Un homme meurt, et il a un enfant. Quelle est la part de sa femme ?",
   "silence": 4.0,
   "mots": [
@@ -3450,8 +3450,8 @@
   "entendu": "Première question. Un homme meurt et il a un enfant. Quelle est la part de sa femme ?"
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "Un huitième.",
   "silence": 0.8,
   "mots": [
@@ -3478,8 +3478,8 @@
   "entendu": "à un huitième."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t13p3",
+  "scene": 13,
   "texte": "Deuxième question. Il n'y a qu'une fille, sans fils. Quelle est sa part ?",
   "silence": 4.0,
   "mots": [
@@ -3571,8 +3571,8 @@
   "entendu": "Deuxième question, il n'y a qu'une fille sans fils, quelle est sa part ?"
  },
  {
-  "id": "t11p4",
-  "scene": 11,
+  "id": "t13p4",
+  "scene": 13,
   "texte": "La moitié.",
   "silence": 0.8,
   "mots": [
@@ -3599,8 +3599,8 @@
   "entendu": "La moitié."
  },
  {
-  "id": "t11p5",
-  "scene": 11,
+  "id": "t13p5",
+  "scene": 13,
   "texte": "Troisième question. Pour un vrai partage, qui va-t-on voir ?",
   "silence": 4.0,
   "mots": [
@@ -3672,8 +3672,8 @@
   "entendu": "Troisième question. Pour un vrai partage, qui va t'en voir ?"
  },
  {
-  "id": "t11p6",
-  "scene": 11,
+  "id": "t13p6",
+  "scene": 13,
   "texte": "Un spécialiste.",
   "silence": 0.8,
   "mots": [
@@ -3700,8 +3700,8 @@
   "entendu": "un spécialiste."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3753,8 +3753,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Refais le même calcul avec quarante-huit mille euros. La femme reçoit six mille euros.",
   "silence": 0.6,
   "mots": [
@@ -3846,8 +3846,8 @@
   "entendu": "refait le même calcul avec 48 000 euros. La femme reçoit 6 000 euros."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "Et note l'adresse d'un imam, et celle d'un notaire.",
   "silence": 0.6,
   "mots": [
@@ -3924,106 +3924,8 @@
   "entendu": "et note l'adresse d'un imam et celle d'un notaire."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Dans la leçon trente-neuf, nous parlerons de la langue, du respect, et de la famille.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.341,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 0.591,
-    "d": 0.2
-   },
-   {
-    "mot": "neuf,",
-    "t": 0.841,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.681,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 1.741,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.241,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.361,
-    "d": 0.2
-   },
-   {
-    "mot": "langue,",
-    "t": 2.501,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.121,
-    "d": 0.2
-   },
-   {
-    "mot": "respect,",
-    "t": 3.361,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.761,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.341,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.481,
-    "d": 0.2
-   },
-   {
-    "mot": "famille.",
-    "t": 4.581,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    123393
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.141,
-  "entendu": "Dans la leçon 39, nous parlerons de la langue, du respect et de la famille."
- },
- {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t14p4",
+  "scene": 14,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-sixième leçon.",
+  "texte": "Bienvenue dans cette vingt-septième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.523,
+    "t": 0.424,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.703,
+    "t": 0.564,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.953,
+    "t": 0.814,
     "d": 0.2
    },
    {
-    "mot": "sixième",
-    "t": 1.203,
+    "mot": "septième",
+    "t": 1.064,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.643,
+    "t": 1.484,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    49520
+    45688
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.063,
-  "entendu": "Bienvenue dans cette 26e leçon."
+  "duree": 1.904,
+  "entendu": "Bienvenue dans cette 27ème leçon."
  },
  {
   "id": "t01p0",
@@ -1475,57 +1475,62 @@
  {
   "id": "t07p0",
   "scene": 7,
-  "texte": "Tu te rappelles ? En islam, la journée commence le soir.",
+  "texte": "Deux choses cassent la retraite, et il faut alors tout recommencer.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Tu",
+    "mot": "Deux",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "te",
-    "t": 0.122,
+    "mot": "choses",
+    "t": 0.344,
     "d": 0.2
    },
    {
-    "mot": "rappelles",
-    "t": 0.242,
-    "d": 0.2
-   },
-   {
-    "mot": "En",
-    "t": 1.202,
-    "d": 0.2
-   },
-   {
-    "mot": "islam,",
-    "t": 1.302,
+    "mot": "cassent",
+    "t": 0.544,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 2.222,
+    "t": 0.964,
     "d": 0.2
    },
    {
-    "mot": "journée",
-    "t": 2.462,
+    "mot": "retraite,",
+    "t": 1.024,
     "d": 0.2
    },
    {
-    "mot": "commence",
-    "t": 2.702,
+    "mot": "et",
+    "t": 1.584,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 3.102,
+    "mot": "il",
+    "t": 2.124,
     "d": 0.2
    },
    {
-    "mot": "soir.",
-    "t": 3.302,
+    "mot": "faut",
+    "t": 2.224,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 2.404,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 2.684,
+    "d": 0.2
+   },
+   {
+    "mot": "recommencer.",
+    "t": 2.984,
     "d": 0.2
    }
   ],
@@ -1533,16 +1538,680 @@
    [
     false,
     0,
-    94311
+    94501
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.93,
-  "entendu": "Tu te rappelles ? En Islam, la journée commence le soir."
+  "duree": 3.938,
+  "entendu": "Deux choses cassent la retraite et il faut alors tout recommencer."
  },
  {
   "id": "t07p1",
   "scene": 7,
+  "texte": "La première : manger exprès pendant la journée.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "manger",
+    "t": 1.417,
+    "d": 0.2
+   },
+   {
+    "mot": "exprès",
+    "t": 1.837,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 2.437,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.637,
+    "d": 0.2
+   },
+   {
+    "mot": "journée.",
+    "t": 2.837,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    77678
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.237,
+  "entendu": "La première, manger exprès pendant la journée."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "La seconde : avoir des rapports entre époux, même la nuit.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "seconde",
+    "t": 0.154,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 1.074,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.234,
+    "d": 0.2
+   },
+   {
+    "mot": "rapports",
+    "t": 1.494,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 1.744,
+    "d": 0.2
+   },
+   {
+    "mot": "époux,",
+    "t": 1.994,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.834,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.114,
+    "d": 0.2
+   },
+   {
+    "mot": "nuit.",
+    "t": 3.314,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87205
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.634,
+  "entendu": "la seconde, avoir des rapports entre époux, même la nuit."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "vas",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "mieux,",
+    "t": 0.438,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.158,
+    "d": 0.2
+   },
+   {
+    "mot": "reviens",
+    "t": 1.218,
+    "d": 0.2
+   },
+   {
+    "mot": "aussitôt,",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.158,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.678,
+    "d": 0.2
+   },
+   {
+    "mot": "continues",
+    "t": 2.818,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 3.278,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 3.598,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.778,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 3.898,
+    "d": 0.2
+   },
+   {
+    "mot": "étais",
+    "t": 4.018,
+    "d": 0.2
+   },
+   {
+    "mot": "arrêté.",
+    "t": 4.158,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 5.278,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.458,
+    "d": 0.2
+   },
+   {
+    "mot": "perds",
+    "t": 5.618,
+    "d": 0.2
+   },
+   {
+    "mot": "rien.",
+    "t": 5.938,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    153413
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.392,
+  "entendu": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Pour",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.312,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.532,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.712,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 0.832,
+    "d": 0.2
+   },
+   {
+    "mot": "règles,",
+    "t": 0.972,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.572,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.652,
+    "d": 0.2
+   },
+   {
+    "mot": "pareil",
+    "t": 1.712,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.612,
+    "d": 0.2
+   },
+   {
+    "mot": "rentre,",
+    "t": 2.712,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 3.572,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 3.692,
+    "d": 0.2
+   },
+   {
+    "mot": "revient.",
+    "t": 3.852,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    106362
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.432,
+  "entendu": "Pour une femme qui a ses règles, c'est pareil, elle rentre, puis elle revient."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Quatrième partie. Pendant la retraite, on reste à l'intérieur.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.473,
+    "d": 0.2
+   },
+   {
+    "mot": "Pendant",
+    "t": 1.493,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.833,
+    "d": 0.2
+   },
+   {
+    "mot": "retraite,",
+    "t": 1.913,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.693,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 2.773,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.013,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.173,
+    "d": 0.2
+   },
+   {
+    "mot": "intérieur.",
+    "t": 3.233,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92960
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.873,
+  "entendu": "4e partie. Pendant la retraite, on reste à l'intérieur."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "On sort seulement pour les besoins naturels, comme aller aux toilettes.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sort",
+    "t": 0.161,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.781,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.041,
+    "d": 0.2
+   },
+   {
+    "mot": "besoins",
+    "t": 1.181,
+    "d": 0.2
+   },
+   {
+    "mot": "naturels,",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 2.441,
+    "d": 0.2
+   },
+   {
+    "mot": "aller",
+    "t": 2.741,
+    "d": 0.2
+   },
+   {
+    "mot": "aux",
+    "t": 2.921,
+    "d": 0.2
+   },
+   {
+    "mot": "toilettes.",
+    "t": 3.061,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88670
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.695,
+  "entendu": "on sort seulement pour les besoins naturels, comme aller aux toilettes."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "sort",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.381,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.641,
+    "d": 0.2
+   },
+   {
+    "mot": "visiter",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.241,
+    "d": 0.2
+   },
+   {
+    "mot": "malade,",
+    "t": 1.381,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 2.121,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.381,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.601,
+    "d": 0.2
+   },
+   {
+    "mot": "enterrement,",
+    "t": 2.721,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 3.801,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.881,
+    "d": 0.2
+   },
+   {
+    "mot": "vendre",
+    "t": 4.081,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 4.581,
+    "d": 0.2
+   },
+   {
+    "mot": "acheter.",
+    "t": 4.721,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    124353
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.181,
+  "entendu": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter."
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.192,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.372,
+    "d": 0.2
+   },
+   {
+    "mot": "bonnes",
+    "t": 0.512,
+    "d": 0.2
+   },
+   {
+    "mot": "actions,",
+    "t": 0.832,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 1.772,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.012,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.152,
+    "d": 0.2
+   },
+   {
+    "mot": "moment,",
+    "t": 2.292,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.012,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 3.132,
+    "d": 0.2
+   },
+   {
+    "mot": "choisi",
+    "t": 3.252,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 3.592,
+    "d": 0.2
+   },
+   {
+    "mot": "chose.",
+    "t": 3.752,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    103483
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.312,
+  "entendu": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
   "texte": "On entre donc à la mosquée avant le coucher du soleil.",
   "silence": 0.6,
   "mots": [
@@ -1614,8 +2283,8 @@
   "entendu": "On entre donc à la mosquée avant le coucher du soleil."
  },
  {
-  "id": "t07p2",
-  "scene": 7,
+  "id": "t10p2",
+  "scene": 10,
   "texte": "Et on sort le dernier jour, quand le soleil est couché.",
   "silence": 0.6,
   "mots": [
@@ -1687,8 +2356,8 @@
   "entendu": "et on sort le dernier jour quand le soleil est couché."
  },
  {
-  "id": "t07p3",
-  "scene": 7,
+  "id": "t10p3",
+  "scene": 10,
   "texte": "Si la retraite finit la veille de la fête, on dort à la mosquée, et on part le matin, à la prière de la fête.",
   "silence": 0.9,
   "mots": [
@@ -1830,808 +2499,8 @@
   "entendu": "Si la retraite finit la veille de la fête, on dort à la mosquée et on part le matin à la prière de la fête."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Quatrième partie. Pendant la retraite, on reste à l'intérieur.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.473,
-    "d": 0.2
-   },
-   {
-    "mot": "Pendant",
-    "t": 1.493,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.833,
-    "d": 0.2
-   },
-   {
-    "mot": "retraite,",
-    "t": 1.913,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.693,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 2.773,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.013,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.173,
-    "d": 0.2
-   },
-   {
-    "mot": "intérieur.",
-    "t": 3.233,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    92960
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.873,
-  "entendu": "4e partie. Pendant la retraite, on reste à l'intérieur."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "On sort seulement pour les besoins naturels, comme aller aux toilettes.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "sort",
-    "t": 0.161,
-    "d": 0.2
-   },
-   {
-    "mot": "seulement",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.781,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.041,
-    "d": 0.2
-   },
-   {
-    "mot": "besoins",
-    "t": 1.181,
-    "d": 0.2
-   },
-   {
-    "mot": "naturels,",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 2.441,
-    "d": 0.2
-   },
-   {
-    "mot": "aller",
-    "t": 2.741,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 2.921,
-    "d": 0.2
-   },
-   {
-    "mot": "toilettes.",
-    "t": 3.061,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    88670
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.695,
-  "entendu": "on sort seulement pour les besoins naturels, comme aller aux toilettes."
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "sort",
-    "t": 0.241,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.381,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.641,
-    "d": 0.2
-   },
-   {
-    "mot": "visiter",
-    "t": 0.821,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.241,
-    "d": 0.2
-   },
-   {
-    "mot": "malade,",
-    "t": 1.381,
-    "d": 0.2
-   },
-   {
-    "mot": "ni",
-    "t": 2.121,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 2.381,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.601,
-    "d": 0.2
-   },
-   {
-    "mot": "enterrement,",
-    "t": 2.721,
-    "d": 0.2
-   },
-   {
-    "mot": "ni",
-    "t": 3.801,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.881,
-    "d": 0.2
-   },
-   {
-    "mot": "vendre",
-    "t": 4.081,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 4.581,
-    "d": 0.2
-   },
-   {
-    "mot": "acheter.",
-    "t": 4.721,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    124353
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.181,
-  "entendu": "On ne sort pas pour visiter un malade, ni pour un enterrement, ni pour vendre ou acheter."
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Ce",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 0.192,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.372,
-    "d": 0.2
-   },
-   {
-    "mot": "bonnes",
-    "t": 0.512,
-    "d": 0.2
-   },
-   {
-    "mot": "actions,",
-    "t": 0.832,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 1.772,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 2.012,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.152,
-    "d": 0.2
-   },
-   {
-    "mot": "moment,",
-    "t": 2.292,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.012,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 3.132,
-    "d": 0.2
-   },
-   {
-    "mot": "choisi",
-    "t": 3.252,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 3.592,
-    "d": 0.2
-   },
-   {
-    "mot": "chose.",
-    "t": 3.752,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    103483
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.312,
-  "entendu": "Ce sont de bonnes actions, mais en ce moment, tu as choisi autre chose."
- },
- {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Deux choses cassent la retraite, et il faut alors tout recommencer.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deux",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "choses",
-    "t": 0.344,
-    "d": 0.2
-   },
-   {
-    "mot": "cassent",
-    "t": 0.544,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.964,
-    "d": 0.2
-   },
-   {
-    "mot": "retraite,",
-    "t": 1.024,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.584,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.124,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 2.224,
-    "d": 0.2
-   },
-   {
-    "mot": "alors",
-    "t": 2.404,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 2.684,
-    "d": 0.2
-   },
-   {
-    "mot": "recommencer.",
-    "t": 2.984,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    94501
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.938,
-  "entendu": "Deux choses cassent la retraite et il faut alors tout recommencer."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
-  "texte": "La première : manger exprès pendant la journée.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "première",
-    "t": 0.137,
-    "d": 0.2
-   },
-   {
-    "mot": "manger",
-    "t": 1.417,
-    "d": 0.2
-   },
-   {
-    "mot": "exprès",
-    "t": 1.837,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 2.437,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.637,
-    "d": 0.2
-   },
-   {
-    "mot": "journée.",
-    "t": 2.837,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    77678
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.237,
-  "entendu": "La première, manger exprès pendant la journée."
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "La seconde : avoir des rapports entre époux, même la nuit.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "seconde",
-    "t": 0.154,
-    "d": 0.2
-   },
-   {
-    "mot": "avoir",
-    "t": 1.074,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 1.234,
-    "d": 0.2
-   },
-   {
-    "mot": "rapports",
-    "t": 1.494,
-    "d": 0.2
-   },
-   {
-    "mot": "entre",
-    "t": 1.744,
-    "d": 0.2
-   },
-   {
-    "mot": "époux,",
-    "t": 1.994,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 2.834,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.114,
-    "d": 0.2
-   },
-   {
-    "mot": "nuit.",
-    "t": 3.314,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    87205
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.634,
-  "entendu": "la seconde, avoir des rapports entre époux, même la nuit."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Cinquième partie. Tu tombes malade ? Tu rentres chez toi.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 1.342,
-    "d": 0.2
-   },
-   {
-    "mot": "tombes",
-    "t": 1.362,
-    "d": 0.2
-   },
-   {
-    "mot": "malade",
-    "t": 1.662,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.662,
-    "d": 0.2
-   },
-   {
-    "mot": "rentres",
-    "t": 2.722,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 3.062,
-    "d": 0.2
-   },
-   {
-    "mot": "toi.",
-    "t": 3.242,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    87912
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.663,
-  "entendu": "Cinquième partie, tu tombes malade, tu rentres chez toi."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "vas",
-    "t": 0.298,
-    "d": 0.2
-   },
-   {
-    "mot": "mieux,",
-    "t": 0.438,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.158,
-    "d": 0.2
-   },
-   {
-    "mot": "reviens",
-    "t": 1.218,
-    "d": 0.2
-   },
-   {
-    "mot": "aussitôt,",
-    "t": 1.558,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.158,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.678,
-    "d": 0.2
-   },
-   {
-    "mot": "continues",
-    "t": 2.818,
-    "d": 0.2
-   },
-   {
-    "mot": "là",
-    "t": 3.278,
-    "d": 0.2
-   },
-   {
-    "mot": "où",
-    "t": 3.598,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.778,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 3.898,
-    "d": 0.2
-   },
-   {
-    "mot": "étais",
-    "t": 4.018,
-    "d": 0.2
-   },
-   {
-    "mot": "arrêté.",
-    "t": 4.158,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 5.278,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 5.458,
-    "d": 0.2
-   },
-   {
-    "mot": "perds",
-    "t": 5.618,
-    "d": 0.2
-   },
-   {
-    "mot": "rien.",
-    "t": 5.938,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153413
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.392,
-  "entendu": "Quand tu vas mieux, tu reviens aussitôt, et tu continues là où tu t'étais arrêté. Tu ne perds rien."
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Pour une femme qui a ses règles, c'est pareil : elle rentre, puis elle revient.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Pour",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.132,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 0.312,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 0.532,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.712,
-    "d": 0.2
-   },
-   {
-    "mot": "ses",
-    "t": 0.832,
-    "d": 0.2
-   },
-   {
-    "mot": "règles,",
-    "t": 0.972,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.572,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.652,
-    "d": 0.2
-   },
-   {
-    "mot": "pareil",
-    "t": 1.712,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 2.612,
-    "d": 0.2
-   },
-   {
-    "mot": "rentre,",
-    "t": 2.712,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 3.572,
-    "d": 0.2
-   },
-   {
-    "mot": "elle",
-    "t": 3.692,
-    "d": 0.2
-   },
-   {
-    "mot": "revient.",
-    "t": 3.852,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    106362
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.432,
-  "entendu": "Pour une femme qui a ses règles, c'est pareil, elle rentre, puis elle revient."
- },
- {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -2668,8 +2537,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "Première question. Où fait-on cette retraite ?",
   "silence": 4.0,
   "mots": [
@@ -2721,8 +2590,8 @@
   "entendu": "Première question, où fait-on cette retraite ?"
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "À la mosquée.",
   "silence": 0.8,
   "mots": [
@@ -2754,8 +2623,8 @@
   "entendu": "à la mosquée."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t12p3",
+  "scene": 12,
   "texte": "Deuxième question. Pendant la retraite, faut-il jeûner ?",
   "silence": 4.0,
   "mots": [
@@ -2812,8 +2681,8 @@
   "entendu": "Deuxième question, pendant la retraite, faut-il jeûner ?"
  },
  {
-  "id": "t11p4",
-  "scene": 11,
+  "id": "t12p4",
+  "scene": 12,
   "texte": "Oui, c'est une condition.",
   "silence": 0.8,
   "mots": [
@@ -2855,8 +2724,8 @@
   "entendu": "Oui, c'est une condition."
  },
  {
-  "id": "t11p5",
-  "scene": 11,
+  "id": "t12p5",
+  "scene": 12,
   "texte": "Troisième question. À quel moment entre-t-on à la mosquée ?",
   "silence": 4.0,
   "mots": [
@@ -2928,8 +2797,8 @@
   "entendu": "Troisième question, à quel moment entre-tout à la mosquée ?"
  },
  {
-  "id": "t11p6",
-  "scene": 11,
+  "id": "t12p6",
+  "scene": 12,
   "texte": "Avant le coucher du soleil.",
   "silence": 0.8,
   "mots": [
@@ -2971,8 +2840,8 @@
   "entendu": "avant le coucher du soleil."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3024,8 +2893,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "Passe dix minutes au calme, sans téléphone, et pense à Dieu.",
   "silence": 0.6,
   "mots": [
@@ -3097,8 +2966,8 @@
   "entendu": "Passe 10 minutes au calme, s'en téléphone et pense à Dieu."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "Et cherche une mosquée qui accueille les retraites, près de chez toi.",
   "silence": 0.6,
   "mots": [
@@ -3175,141 +3044,8 @@
   "entendu": "et cherche une mosquée qui accueille les retraites, près de chez toi."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Dans la leçon vingt-sept, nous verrons la zakat : une part de ce que l'on possède, pour ceux qui en ont besoin.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.127,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.287,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.537,
-    "d": 0.2
-   },
-   {
-    "mot": "sept,",
-    "t": 0.787,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.367,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 1.447,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.747,
-    "d": 0.2
-   },
-   {
-    "mot": "zakat",
-    "t": 1.847,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.647,
-    "d": 0.2
-   },
-   {
-    "mot": "part",
-    "t": 3.147,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.427,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 3.607,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 3.747,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.887,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.967,
-    "d": 0.2
-   },
-   {
-    "mot": "possède,",
-    "t": 4.027,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 4.587,
-    "d": 0.2
-   },
-   {
-    "mot": "ceux",
-    "t": 4.907,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 5.147,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 5.327,
-    "d": 0.2
-   },
-   {
-    "mot": "ont",
-    "t": 5.447,
-    "d": 0.2
-   },
-   {
-    "mot": "besoin.",
-    "t": 5.587,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    147750
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.156,
-  "entendu": "Dans la leçon 27, nous verrons la Zacate, une part de ce que l'on possède pour ceux qui en ont besoin."
- },
- {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t13p4",
+  "scene": 13,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

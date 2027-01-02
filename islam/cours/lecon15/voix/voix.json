@@ -45,12 +45,12 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quatorzième leçon.",
+  "texte": "Bienvenue dans cette quinzième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.0,
+    "t": 0.11,
     "d": 0.2
    },
    {
@@ -64,13 +64,13 @@
     "d": 0.2
    },
    {
-    "mot": "quatorzième",
-    "t": 0.91,
+    "mot": "quinzième",
+    "t": 0.89,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.49,
+    "t": 1.39,
     "d": 0.2
    }
   ],
@@ -78,12 +78,12 @@
    [
     false,
     0,
-    46797
+    42958
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.95,
-  "entendu": "Bienvenue dans cette quatorzième leçon."
+  "duree": 1.79,
+  "entendu": "Bienvenue dans cette quinzième leçon."
  },
  {
   "id": "t01p0",
@@ -502,391 +502,107 @@
   "entendu": "السلام عليكم"
  },
  {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Dans certaines prières, on récite à voix haute. Dans d'autres, à voix basse.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "certaines",
-    "t": 0.202,
-    "d": 0.2
-   },
-   {
-    "mot": "prières,",
-    "t": 0.522,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.602,
-    "d": 0.2
-   },
-   {
-    "mot": "récite",
-    "t": 1.642,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.042,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 2.142,
-    "d": 0.2
-   },
-   {
-    "mot": "haute.",
-    "t": 2.262,
-    "d": 0.2
-   },
-   {
-    "mot": "Dans",
-    "t": 3.402,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 3.662,
-    "d": 0.2
-   },
-   {
-    "mot": "autres,",
-    "t": 3.862,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 4.282,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 4.362,
-    "d": 0.2
-   },
-   {
-    "mot": "basse.",
-    "t": 4.502,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    123240
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.135,
-  "entendu": "Dans certaines prières, on récite à voix haute. Dans d'autres, à voix basse."
- },
- {
   "id": "t03p1",
   "scene": 3,
-  "texte": "À voix basse, cela ne veut pas dire dans sa tête.",
-  "silence": 0.6,
+  "texte": "النَّوَافِل.",
+  "silence": 0.7,
   "mots": [
    {
-    "mot": "À",
+    "mot": "النَّوَافِل",
     "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 0.133,
-    "d": 0.2
-   },
-   {
-    "mot": "basse,",
-    "t": 0.273,
-    "d": 0.2
-   },
-   {
-    "mot": "cela",
-    "t": 0.953,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 1.193,
-    "d": 0.2
-   },
-   {
-    "mot": "veut",
-    "t": 1.373,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.493,
-    "d": 0.2
-   },
-   {
-    "mot": "dire",
-    "t": 1.653,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 1.853,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 1.973,
-    "d": 0.2
-   },
-   {
-    "mot": "tête.",
-    "t": 2.133,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    false,
+    true,
     0,
-    62513
+    21194
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.605,
-  "entendu": "à voix basse, cela ne veut pas dire dans sa tête."
+  "duree": 0.883,
+  "entendu": "أنه وثل"
  },
  {
   "id": "t03p2",
   "scene": 3,
-  "texte": "Ta langue bouge, et tu prononces vraiment les mots, tout doucement.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Ta",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "langue",
-    "t": 0.13,
-    "d": 0.2
-   },
-   {
-    "mot": "bouge,",
-    "t": 0.43,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.95,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.61,
-    "d": 0.2
-   },
-   {
-    "mot": "prononces",
-    "t": 1.73,
-    "d": 0.2
-   },
-   {
-    "mot": "vraiment",
-    "t": 2.21,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.49,
-    "d": 0.2
-   },
-   {
-    "mot": "mots,",
-    "t": 2.75,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 3.25,
-    "d": 0.2
-   },
-   {
-    "mot": "doucement.",
-    "t": 3.51,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    99111
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.13,
-  "entendu": "ta langue bouge et tu prononces vraiment les mots, tout doucement."
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "À voix haute, tu t'entends toi-même, et la personne juste à côté de toi t'entend aussi.",
+  "texte": "Elles ne sont pas obligatoires. Si tu les fais, c'est un bien en plus.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "À",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 0.193,
-    "d": 0.2
-   },
-   {
-    "mot": "haute,",
-    "t": 0.353,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.133,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 1.413,
-    "d": 0.2
-   },
-   {
-    "mot": "entends",
-    "t": 1.553,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 1.753,
-    "d": 0.2
-   },
-   {
-    "mot": "même,",
-    "t": 1.953,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.273,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.853,
-    "d": 0.2
-   },
-   {
-    "mot": "personne",
-    "t": 2.973,
-    "d": 0.2
-   },
-   {
-    "mot": "juste",
-    "t": 3.333,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.633,
-    "d": 0.2
-   },
-   {
-    "mot": "côté",
-    "t": 3.853,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.013,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 4.213,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 4.473,
-    "d": 0.2
-   },
-   {
-    "mot": "entend",
-    "t": 4.673,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi.",
-    "t": 4.893,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    130240
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.427,
-  "entendu": "À voix haute, tu t'entends toi-même, et la personne juste à côté de toi t'entend aussi."
- },
- {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "Il ne s'agit pas de crier.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
+    "mot": "Elles",
     "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "ne",
-    "t": 0.278,
+    "t": 0.27,
     "d": 0.2
    },
    {
-    "mot": "s'",
-    "t": 0.398,
-    "d": 0.2
-   },
-   {
-    "mot": "agit",
-    "t": 0.518,
+    "mot": "sont",
+    "t": 0.33,
     "d": 0.2
    },
    {
     "mot": "pas",
-    "t": 0.638,
+    "t": 0.49,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 0.838,
+    "mot": "obligatoires.",
+    "t": 0.71,
     "d": 0.2
    },
    {
-    "mot": "crier.",
-    "t": 0.958,
+    "mot": "Si",
+    "t": 2.17,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.63,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.77,
+    "d": 0.2
+   },
+   {
+    "mot": "fais,",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 3.53,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.63,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.71,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 3.85,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.13,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 4.27,
     "d": 0.2
    }
   ],
@@ -894,18 +610,139 @@
    [
     false,
     0,
-    36906
+    117453
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.538,
-  "entendu": "Il ne s'agit pas de crier."
+  "duree": 4.894,
+  "entendu": "Elles ne sont pas obligatoires. Si tu les fais, c'est un bien en plus."
  },
  {
-  "id": "t04p2",
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "On les fait deux tours par deux tours, avec le salut à la fin.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.481,
+    "d": 0.2
+   },
+   {
+    "mot": "tours",
+    "t": 0.801,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.121,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.321,
+    "d": 0.2
+   },
+   {
+    "mot": "tours,",
+    "t": 1.601,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.001,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.461,
+    "d": 0.2
+   },
+   {
+    "mot": "salut",
+    "t": 2.681,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.981,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.141,
+    "d": 0.2
+   },
+   {
+    "mot": "fin.",
+    "t": 3.241,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88244
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.677,
+  "entendu": "On les fait deux tours par deux tours avec le salut à la fin."
+ },
+ {
+  "id": "t03p4",
+  "scene": 3,
+  "texte": "Répète : النَّوَافِل.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "النَّوَافِل",
+    "t": 0.932,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    43564
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.815,
+  "entendu": "Répète. Annawathil."
+ },
+ {
+  "id": "t04p0",
   "scene": 4,
-  "texte": "La femme récite aussi, mais moins fort que l'homme.",
-  "silence": 0.9,
+  "texte": "La première est à l'aube. Quand l'aube est apparue, avant la prière obligatoire, on prie deux tours.",
+  "silence": 0.6,
   "mots": [
    {
     "mot": "La",
@@ -913,291 +750,93 @@
     "d": 0.2
    },
    {
-    "mot": "femme",
-    "t": 0.158,
-    "d": 0.2
-   },
-   {
-    "mot": "récite",
-    "t": 0.418,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi,",
-    "t": 0.878,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 1.558,
-    "d": 0.2
-   },
-   {
-    "mot": "moins",
-    "t": 1.778,
-    "d": 0.2
-   },
-   {
-    "mot": "fort",
-    "t": 1.958,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.218,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.398,
-    "d": 0.2
-   },
-   {
-    "mot": "homme.",
-    "t": 2.518,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    68101
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.838,
-  "entendu": "La femme récite aussi, mais moins fort que l'homme."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Chaque prière a son nombre de tours.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Chaque",
-    "t": 1.321,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.041,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 2.141,
-    "d": 0.2
-   },
-   {
-    "mot": "nombre",
-    "t": 2.301,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.541,
-    "d": 0.2
-   },
-   {
-    "mot": "tours.",
-    "t": 2.721,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    77142
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.214,
-  "entendu": "Troisième partie, chaque prière à son nombre de tours."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "L'aube : deux.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "aube",
-    "t": 0.157,
-    "d": 0.2
-   },
-   {
-    "mot": "deux.",
-    "t": 0.407,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    22967
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.957,
-  "entendu": "l'aube de..."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Midi : quatre.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Midi",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre.",
-    "t": 0.25,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    37929
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.58,
-  "entendu": "Midi 4."
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "L'après-midi : quatre.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "L'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "après",
-    "t": 0.137,
-    "d": 0.2
-   },
-   {
-    "mot": "midi",
-    "t": 0.237,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre.",
-    "t": 0.487,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    41203
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.717,
-  "entendu": "L'après-midi, 4."
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Le coucher du soleil : trois.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "coucher",
+    "mot": "première",
     "t": 0.135,
     "d": 0.2
    },
    {
-    "mot": "du",
-    "t": 0.475,
+    "mot": "est",
+    "t": 0.515,
     "d": 0.2
    },
    {
-    "mot": "soleil",
-    "t": 0.635,
+    "mot": "à",
+    "t": 0.855,
     "d": 0.2
    },
    {
-    "mot": "trois.",
-    "t": 0.885,
+    "mot": "l'",
+    "t": 0.955,
     "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    41170
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.715,
-  "entendu": "Le coucher du soleil 3"
- },
- {
-  "id": "t05p5",
-  "scene": 5,
-  "texte": "Et la nuit : quatre.",
-  "silence": 0.9,
-  "mots": [
+   },
    {
-    "mot": "Et",
-    "t": 0.0,
+    "mot": "aube.",
+    "t": 1.075,
+    "d": 0.2
+   },
+   {
+    "mot": "Quand",
+    "t": 2.015,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.235,
+    "d": 0.2
+   },
+   {
+    "mot": "aube",
+    "t": 2.395,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.555,
+    "d": 0.2
+   },
+   {
+    "mot": "apparue,",
+    "t": 2.695,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 3.455,
     "d": 0.2
    },
    {
     "mot": "la",
-    "t": 0.149,
+    "t": 3.735,
     "d": 0.2
    },
    {
-    "mot": "nuit",
-    "t": 0.25,
+    "mot": "prière",
+    "t": 3.915,
     "d": 0.2
    },
    {
-    "mot": "quatre.",
-    "t": 0.5,
+    "mot": "obligatoire,",
+    "t": 4.275,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 5.375,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 5.535,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 5.795,
+    "d": 0.2
+   },
+   {
+    "mot": "tours.",
+    "t": 5.955,
     "d": 0.2
    }
   ],
@@ -1205,12 +844,284 @@
    [
     false,
     0,
-    37668
+    156370
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.569,
-  "entendu": "et la nuit 4."
+  "duree": 6.515,
+  "entendu": "La première est à l'aube. Quand l'aube est apparue, avant la prière obligatoire, on prie deux tours."
+ },
+ {
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "Ils sont courts : dans chacun, on récite seulement la première sourate, à voix basse.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ils",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "courts",
+    "t": 0.324,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.404,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun,",
+    "t": 1.504,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.424,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 2.524,
+    "d": 0.2
+   },
+   {
+    "mot": "seulement",
+    "t": 2.884,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.204,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 3.484,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate,",
+    "t": 3.764,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.684,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 4.764,
+    "d": 0.2
+   },
+   {
+    "mot": "basse.",
+    "t": 4.884,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130557
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.44,
+  "entendu": "Ils sont courts, dans chacun, on récite seulement la première sourate, à voix basse."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "الظُّهْر.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "الظُّهْر",
+    "t": 0.0,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    15026
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.626,
+  "entendu": "نظهر"
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Tout se récite à voix basse.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tout",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.169,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 0.349,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.709,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 0.809,
+    "d": 0.2
+   },
+   {
+    "mot": "basse.",
+    "t": 0.929,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    35212
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.467,
+  "entendu": "Tout se récite à voix basse."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Dans les deux premiers tours, on récite des sourates assez longues, comme à l'aube, ou un peu moins.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.147,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.307,
+    "d": 0.2
+   },
+   {
+    "mot": "premiers",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "tours,",
+    "t": 0.747,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.487,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 1.507,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.887,
+    "d": 0.2
+   },
+   {
+    "mot": "sourates",
+    "t": 2.007,
+    "d": 0.2
+   },
+   {
+    "mot": "assez",
+    "t": 2.447,
+    "d": 0.2
+   },
+   {
+    "mot": "longues,",
+    "t": 2.647,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.387,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.447,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.587,
+    "d": 0.2
+   },
+   {
+    "mot": "aube,",
+    "t": 3.667,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 3.887,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 4.207,
+    "d": 0.2
+   },
+   {
+    "mot": "peu",
+    "t": 4.327,
+    "d": 0.2
+   },
+   {
+    "mot": "moins.",
+    "t": 4.447,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    114891
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.787,
+  "entendu": "Dans les deux premiers tours, on récite des sourates assez longues comme à l'aube ou un peu moins."
  },
  {
   "id": "t06p0",
@@ -1553,7 +1464,7 @@
   "id": "t06p4",
   "scene": 6,
   "texte": "اللَّهُ أَكْبَرُ.",
-  "silence": 0.9,
+  "silence": 0.7,
   "mots": [
    {
     "mot": "اللَّهُ",
@@ -1859,226 +1770,82 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Quatrième partie. Prenons-les une par une.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.55,
-    "d": 0.2
-   },
-   {
-    "mot": "Prenons",
-    "t": 1.69,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.01,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.19,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 2.47,
-    "d": 0.2
-   },
-   {
-    "mot": "une.",
-    "t": 2.67,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    72236
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.01,
-  "entendu": "Quatrième partie. Prenons-les une par une."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "الظُّهْر.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "الظُّهْر",
-    "t": 0.0,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    15026
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.626,
-  "entendu": "نظهر"
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "Tout se récite à voix basse.",
+  "texte": "Après la prière de midi, il est recommandé de prier quatre tours, deux par deux.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Tout",
+    "mot": "Après",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "se",
-    "t": 0.169,
+    "mot": "la",
+    "t": 0.273,
     "d": 0.2
    },
    {
-    "mot": "récite",
-    "t": 0.349,
+    "mot": "prière",
+    "t": 0.453,
     "d": 0.2
    },
    {
-    "mot": "à",
-    "t": 0.709,
+    "mot": "de",
+    "t": 0.813,
     "d": 0.2
    },
    {
-    "mot": "voix",
-    "t": 0.809,
+    "mot": "midi,",
+    "t": 0.933,
     "d": 0.2
    },
    {
-    "mot": "basse.",
-    "t": 0.929,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    35212
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.467,
-  "entendu": "Tout se récite à voix basse."
- },
- {
-  "id": "t08p3",
-  "scene": 8,
-  "texte": "Dans les deux premiers tours, on récite des sourates assez longues, comme à l'aube, ou un peu moins.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
+    "mot": "il",
+    "t": 1.873,
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 0.147,
+    "mot": "est",
+    "t": 1.973,
     "d": 0.2
    },
    {
-    "mot": "deux",
-    "t": 0.307,
+    "mot": "recommandé",
+    "t": 2.073,
     "d": 0.2
    },
    {
-    "mot": "premiers",
-    "t": 0.487,
+    "mot": "de",
+    "t": 2.593,
+    "d": 0.2
+   },
+   {
+    "mot": "prier",
+    "t": 2.693,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 3.153,
     "d": 0.2
    },
    {
     "mot": "tours,",
-    "t": 0.747,
+    "t": 3.413,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 1.487,
+    "mot": "deux",
+    "t": 4.413,
     "d": 0.2
    },
    {
-    "mot": "récite",
-    "t": 1.507,
+    "mot": "par",
+    "t": 4.673,
     "d": 0.2
    },
    {
-    "mot": "des",
-    "t": 1.887,
-    "d": 0.2
-   },
-   {
-    "mot": "sourates",
-    "t": 2.007,
-    "d": 0.2
-   },
-   {
-    "mot": "assez",
-    "t": 2.447,
-    "d": 0.2
-   },
-   {
-    "mot": "longues,",
-    "t": 2.647,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 3.387,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.447,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.587,
-    "d": 0.2
-   },
-   {
-    "mot": "aube,",
-    "t": 3.667,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 3.887,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 4.207,
-    "d": 0.2
-   },
-   {
-    "mot": "peu",
-    "t": 4.327,
-    "d": 0.2
-   },
-   {
-    "mot": "moins.",
-    "t": 4.447,
+    "mot": "deux.",
+    "t": 4.913,
     "d": 0.2
    }
   ],
@@ -2086,35 +1853,75 @@
    [
     false,
     0,
-    114891
+    126557
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.787,
-  "entendu": "Dans les deux premiers tours, on récite des sourates assez longues comme à l'aube ou un peu moins."
+  "duree": 5.273,
+  "entendu": "Après la prière de midi, il est recommandé de prier quatre tours, deux par deux."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "العَصْر.",
-  "silence": 0.7,
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Avant celle de l'après-midi, quatre tours aussi.",
+  "silence": 0.9,
   "mots": [
    {
-    "mot": "العَصْر",
+    "mot": "Avant",
     "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 0.191,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.451,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.591,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.671,
+    "d": 0.2
+   },
+   {
+    "mot": "midi,",
+    "t": 0.791,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 1.591,
+    "d": 0.2
+   },
+   {
+    "mot": "tours",
+    "t": 1.811,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 2.191,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    true,
+    false,
     0,
-    15818
+    62658
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.659,
-  "entendu": "ألاص"
+  "duree": 2.611,
+  "entendu": "avancel de l'après-midi, 4 tours aussi."
  },
  {
   "id": "t09p1",
@@ -2532,29 +2339,197 @@
  {
   "id": "t12p0",
   "scene": 12,
-  "texte": "العِشَاء.",
-  "silence": 0.7,
+  "texte": "Après celle du coucher du soleil, deux tours. Et si tu en fais six, c'est très bien.",
+  "silence": 0.6,
   "mots": [
    {
-    "mot": "العِشَاء",
+    "mot": "Après",
     "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 0.272,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.552,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 0.752,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.052,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil,",
+    "t": 1.192,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.892,
+    "d": 0.2
+   },
+   {
+    "mot": "tours.",
+    "t": 2.172,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.492,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 3.032,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.252,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.332,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 3.472,
+    "d": 0.2
+   },
+   {
+    "mot": "six,",
+    "t": 3.652,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.252,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 4.372,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 4.472,
+    "d": 0.2
+   },
+   {
+    "mot": "bien.",
+    "t": 4.652,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    true,
+    false,
     0,
-    16954
+    120779
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 0.706,
-  "entendu": "العشاء"
+  "duree": 5.032,
+  "entendu": "après celle du coucher du soleil, deux tours, et si tu en fais six, c'est très bien."
  },
  {
   "id": "t12p1",
   "scene": 12,
+  "texte": "Tu débutes ? Garde d'abord bien les cinq prières. Le reste viendra après.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "débutes",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "Garde",
+    "t": 1.462,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.902,
+    "d": 0.2
+   },
+   {
+    "mot": "abord",
+    "t": 2.042,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 2.302,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.622,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq",
+    "t": 2.802,
+    "d": 0.2
+   },
+   {
+    "mot": "prières.",
+    "t": 3.022,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 4.122,
+    "d": 0.2
+   },
+   {
+    "mot": "reste",
+    "t": 4.202,
+    "d": 0.2
+   },
+   {
+    "mot": "viendra",
+    "t": 4.402,
+    "d": 0.2
+   },
+   {
+    "mot": "après.",
+    "t": 4.882,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129699
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.404,
+  "entendu": "tu débutes, garde d'abord bien les cinq prières, le reste viendra après."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
   "texte": "Les deux premiers tours sont à voix haute. La sourate est un peu plus longue que celle de l'après-midi.",
   "silence": 0.6,
   "mots": [
@@ -2676,8 +2651,8 @@
   "entendu": "Les deux premiers tours sont à voix haute. La sourate est un peu plus longue que celle de l'après-midi."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "Les deux derniers sont à voix basse, avec la première sourate seulement.",
   "silence": 0.9,
   "mots": [
@@ -2754,8 +2729,101 @@
   "entendu": "Les deux derniers sont à voix basse avec la première sourde seulement."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Et après, évite de bavarder sans besoin. Va te reposer, car l'aube arrive vite.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "après,",
+    "t": 0.136,
+    "d": 0.2
+   },
+   {
+    "mot": "évite",
+    "t": 0.776,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.076,
+    "d": 0.2
+   },
+   {
+    "mot": "bavarder",
+    "t": 1.256,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.816,
+    "d": 0.2
+   },
+   {
+    "mot": "besoin.",
+    "t": 1.956,
+    "d": 0.2
+   },
+   {
+    "mot": "Va",
+    "t": 3.216,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 3.476,
+    "d": 0.2
+   },
+   {
+    "mot": "reposer,",
+    "t": 3.656,
+    "d": 0.2
+   },
+   {
+    "mot": "car",
+    "t": 4.176,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.776,
+    "d": 0.2
+   },
+   {
+    "mot": "aube",
+    "t": 5.036,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive",
+    "t": 5.216,
+    "d": 0.2
+   },
+   {
+    "mot": "vite.",
+    "t": 5.516,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    144868
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.036,
+  "entendu": "Et après, évite de bavarder sans besoin. Va te reposer, car l'aube arrive vite."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Voici tout sur une seule page. À l'aube, deux tours, à voix haute.",
   "silence": 0.6,
   "mots": [
@@ -2842,8 +2910,8 @@
   "entendu": "Voici tout sur une seule page. À l'aube, deux tours, à voix haute."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "À midi, quatre tours, à voix basse.",
   "silence": 0.6,
   "mots": [
@@ -2895,8 +2963,8 @@
   "entendu": "À midi, quatre tours à voix basse."
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "L'après-midi, quatre tours, à voix basse aussi.",
   "silence": 0.6,
   "mots": [
@@ -2958,8 +3026,8 @@
   "entendu": "L'après-midi, quatre tours à voie basse aussi."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
+  "id": "t15p3",
+  "scene": 15,
   "texte": "Au coucher du soleil, trois tours. Les deux premiers sont à voix haute.",
   "silence": 0.6,
   "mots": [
@@ -3041,8 +3109,8 @@
   "entendu": "Au coucher du soleil, trois tours. Les deux premiers sont à voie haute."
  },
  {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Et la nuit, quatre tours. Les deux premiers sont à voix haute.",
   "silence": 0.6,
   "mots": [
@@ -3119,8 +3187,8 @@
   "entendu": "Et la nuit, quatre tours. Les deux premiers sont à voix haute."
  },
  {
-  "id": "t13p5",
-  "scene": 13,
+  "id": "t15p5",
+  "scene": 15,
   "texte": "Fais une photo de cet écran : elle t'aidera les premiers jours.",
   "silence": 3.0,
   "mots": [
@@ -3197,64 +3265,64 @@
   "entendu": "Fais une photo de cet écran. Elle t'aidera les premiers jours."
  },
  {
-  "id": "t14p0",
-  "scene": 14,
-  "texte": "Cinquième partie. La femme fait les mêmes gestes que l'homme.",
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "À voix basse, cela ne veut pas dire dans sa tête.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Cinquième",
-    "t": 0.129,
+    "mot": "À",
+    "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "partie.",
-    "t": 0.529,
+    "mot": "voix",
+    "t": 0.133,
     "d": 0.2
    },
    {
-    "mot": "La",
-    "t": 1.569,
+    "mot": "basse,",
+    "t": 0.273,
     "d": 0.2
    },
    {
-    "mot": "femme",
-    "t": 1.729,
+    "mot": "cela",
+    "t": 0.953,
     "d": 0.2
    },
    {
-    "mot": "fait",
-    "t": 2.049,
+    "mot": "ne",
+    "t": 1.193,
     "d": 0.2
    },
    {
-    "mot": "les",
-    "t": 2.389,
+    "mot": "veut",
+    "t": 1.373,
     "d": 0.2
    },
    {
-    "mot": "mêmes",
-    "t": 2.529,
+    "mot": "pas",
+    "t": 1.493,
     "d": 0.2
    },
    {
-    "mot": "gestes",
-    "t": 2.729,
+    "mot": "dire",
+    "t": 1.653,
     "d": 0.2
    },
    {
-    "mot": "que",
-    "t": 3.189,
+    "mot": "dans",
+    "t": 1.853,
     "d": 0.2
    },
    {
-    "mot": "l'",
-    "t": 3.309,
+    "mot": "sa",
+    "t": 1.973,
     "d": 0.2
    },
    {
-    "mot": "homme.",
-    "t": 3.429,
+    "mot": "tête.",
+    "t": 2.133,
     "d": 0.2
    }
   ],
@@ -3262,16 +3330,323 @@
    [
     false,
     0,
-    89985
+    62513
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 3.749,
-  "entendu": "Cinquième partie. La femme fait les mêmes gestes que l'homme."
+  "duree": 2.605,
+  "entendu": "à voix basse, cela ne veut pas dire dans sa tête."
  },
  {
-  "id": "t14p1",
-  "scene": 14,
+  "id": "t16p2",
+  "scene": 16,
+  "texte": "Ta langue bouge, et tu prononces vraiment les mots, tout doucement.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ta",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "langue",
+    "t": 0.13,
+    "d": 0.2
+   },
+   {
+    "mot": "bouge,",
+    "t": 0.43,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.95,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.61,
+    "d": 0.2
+   },
+   {
+    "mot": "prononces",
+    "t": 1.73,
+    "d": 0.2
+   },
+   {
+    "mot": "vraiment",
+    "t": 2.21,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.49,
+    "d": 0.2
+   },
+   {
+    "mot": "mots,",
+    "t": 2.75,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 3.25,
+    "d": 0.2
+   },
+   {
+    "mot": "doucement.",
+    "t": 3.51,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99111
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.13,
+  "entendu": "ta langue bouge et tu prononces vraiment les mots, tout doucement."
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "À voix haute, tu t'entends toi-même, et la personne juste à côté de toi t'entend aussi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 0.193,
+    "d": 0.2
+   },
+   {
+    "mot": "haute,",
+    "t": 0.353,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.133,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 1.413,
+    "d": 0.2
+   },
+   {
+    "mot": "entends",
+    "t": 1.553,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 1.753,
+    "d": 0.2
+   },
+   {
+    "mot": "même,",
+    "t": 1.953,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.273,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.853,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.973,
+    "d": 0.2
+   },
+   {
+    "mot": "juste",
+    "t": 3.333,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.633,
+    "d": 0.2
+   },
+   {
+    "mot": "côté",
+    "t": 3.853,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.013,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 4.213,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 4.473,
+    "d": 0.2
+   },
+   {
+    "mot": "entend",
+    "t": 4.673,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi.",
+    "t": 4.893,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    130240
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.427,
+  "entendu": "À voix haute, tu t'entends toi-même, et la personne juste à côté de toi t'entend aussi."
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Il ne s'agit pas de crier.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "agit",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.838,
+    "d": 0.2
+   },
+   {
+    "mot": "crier.",
+    "t": 0.958,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    36906
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.538,
+  "entendu": "Il ne s'agit pas de crier."
+ },
+ {
+  "id": "t17p2",
+  "scene": 17,
+  "texte": "La femme récite aussi, mais moins fort que l'homme.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "femme",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 0.418,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 0.878,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 1.778,
+    "d": 0.2
+   },
+   {
+    "mot": "fort",
+    "t": 1.958,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.218,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.398,
+    "d": 0.2
+   },
+   {
+    "mot": "homme.",
+    "t": 2.518,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    68101
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.838,
+  "entendu": "La femme récite aussi, mais moins fort que l'homme."
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
   "texte": "Il y a une différence : elle garde les bras et les jambes plus près du corps, quand elle est assise et quand elle se prosterne.",
   "silence": 0.9,
   "mots": [
@@ -3413,204 +3788,8 @@
   "entendu": "Il y a une différence, elle garde les bras et les jambes plus près du corps quand elle est assise et quand elle se prosterne."
  },
  {
-  "id": "t15p0",
-  "scene": 15,
-  "texte": "Un dernier conseil. Évite de dormir avant la prière de la nuit : tu risques de la manquer.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Un",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "dernier",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "conseil.",
-    "t": 0.502,
-    "d": 0.2
-   },
-   {
-    "mot": "Évite",
-    "t": 1.942,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.202,
-    "d": 0.2
-   },
-   {
-    "mot": "dormir",
-    "t": 2.322,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 2.642,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.942,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 3.122,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.502,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.622,
-    "d": 0.2
-   },
-   {
-    "mot": "nuit",
-    "t": 3.762,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.682,
-    "d": 0.2
-   },
-   {
-    "mot": "risques",
-    "t": 4.822,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 5.242,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.382,
-    "d": 0.2
-   },
-   {
-    "mot": "manquer.",
-    "t": 5.522,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    146633
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.11,
-  "entendu": "Un dernier conseil, évite de dormir avant la prière de la nuit, tu risques de la manquer."
- },
- {
-  "id": "t15p1",
-  "scene": 15,
-  "texte": "Et après, évite de bavarder sans besoin. Va te reposer, car l'aube arrive vite.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "après,",
-    "t": 0.136,
-    "d": 0.2
-   },
-   {
-    "mot": "évite",
-    "t": 0.776,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.076,
-    "d": 0.2
-   },
-   {
-    "mot": "bavarder",
-    "t": 1.256,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 1.816,
-    "d": 0.2
-   },
-   {
-    "mot": "besoin.",
-    "t": 1.956,
-    "d": 0.2
-   },
-   {
-    "mot": "Va",
-    "t": 3.216,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 3.476,
-    "d": 0.2
-   },
-   {
-    "mot": "reposer,",
-    "t": 3.656,
-    "d": 0.2
-   },
-   {
-    "mot": "car",
-    "t": 4.176,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.776,
-    "d": 0.2
-   },
-   {
-    "mot": "aube",
-    "t": 5.036,
-    "d": 0.2
-   },
-   {
-    "mot": "arrive",
-    "t": 5.216,
-    "d": 0.2
-   },
-   {
-    "mot": "vite.",
-    "t": 5.516,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    144868
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.036,
-  "entendu": "Et après, évite de bavarder sans besoin. Va te reposer, car l'aube arrive vite."
- },
- {
-  "id": "t16p0",
-  "scene": 16,
+  "id": "t19p0",
+  "scene": 19,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3647,8 +3826,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t16p1",
-  "scene": 16,
+  "id": "t19p1",
+  "scene": 19,
   "texte": "Première question. Combien de tours a la prière du coucher du soleil ?",
   "silence": 4.0,
   "mots": [
@@ -3725,8 +3904,8 @@
   "entendu": "Première question, combien de tours à la prière du coucher du soleil ?"
  },
  {
-  "id": "t16p2",
-  "scene": 16,
+  "id": "t19p2",
+  "scene": 19,
   "texte": "Trois.",
   "silence": 0.8,
   "mots": [
@@ -3748,8 +3927,8 @@
   "entendu": "Trois."
  },
  {
-  "id": "t16p3",
-  "scene": 16,
+  "id": "t19p3",
+  "scene": 19,
   "texte": "Deuxième question. À midi, récite-t-on à voix haute ou à voix basse ?",
   "silence": 4.0,
   "mots": [
@@ -3836,8 +4015,8 @@
   "entendu": "deuxième question. À midi, récite-t-on à voie haute ou à voie basse ?"
  },
  {
-  "id": "t16p4",
-  "scene": 16,
+  "id": "t19p4",
+  "scene": 19,
   "texte": "À voix basse.",
   "silence": 0.8,
   "mots": [
@@ -3869,8 +4048,8 @@
   "entendu": "À voie basse."
  },
  {
-  "id": "t16p5",
-  "scene": 16,
+  "id": "t19p5",
+  "scene": 19,
   "texte": "Troisième question. Que récite-t-on dans les deux derniers tours ?",
   "silence": 4.0,
   "mots": [
@@ -3942,8 +4121,8 @@
   "entendu": "Troisième question, que récitons dans les deux derniers tours ?"
  },
  {
-  "id": "t16p6",
-  "scene": 16,
+  "id": "t19p6",
+  "scene": 19,
   "texte": "La première sourate seulement.",
   "silence": 0.9,
   "mots": [
@@ -3980,8 +4159,8 @@
   "entendu": "La première sourat seulement."
  },
  {
-  "id": "t17p0",
-  "scene": 17,
+  "id": "t20p0",
+  "scene": 20,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -4033,8 +4212,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t17p1",
-  "scene": 17,
+  "id": "t20p1",
+  "scene": 20,
   "texte": "Apprends le nombre de tours des cinq prières.",
   "silence": 0.5,
   "mots": [
@@ -4091,8 +4270,8 @@
   "entendu": "apprend le nombre de tours des cinq prières."
  },
  {
-  "id": "t17p2",
-  "scene": 17,
+  "id": "t20p2",
+  "scene": 20,
   "texte": "Et commence à prier, sans attendre de tout savoir par cœur. Au début, une feuille à côté de toi peut t'aider.",
   "silence": 0.6,
   "mots": [
@@ -4219,136 +4398,8 @@
   "entendu": "et commence à prier sans attendre de tout savoir par coeur. Au début, une feuille à côté de toi peut aider."
  },
  {
-  "id": "t17p3",
-  "scene": 17,
-  "texte": "اللَّه, سُبْحَانَهُ وَتَعَالَى, connaît ton effort. Dans la leçon quinze, nous verrons les prières que l'on fait en plus.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "اللَّه",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "سُبْحَانَهُ",
-    "t": 0.552,
-    "d": 0.2
-   },
-   {
-    "mot": "وَتَعَالَى",
-    "t": 1.366,
-    "d": 0.2
-   },
-   {
-    "mot": "connaît",
-    "t": 2.785,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 3.065,
-    "d": 0.2
-   },
-   {
-    "mot": "effort.",
-    "t": 3.165,
-    "d": 0.2
-   },
-   {
-    "mot": "Dans",
-    "t": 4.285,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.485,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 4.645,
-    "d": 0.2
-   },
-   {
-    "mot": "quinze,",
-    "t": 4.895,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 5.745,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 5.785,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 6.105,
-    "d": 0.2
-   },
-   {
-    "mot": "prières",
-    "t": 6.225,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 6.685,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 6.825,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 6.925,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 6.965,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 7.165,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 7.265,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    12058
-   ],
-   [
-    true,
-    13258,
-    52303
-   ],
-   [
-    false,
-    59503,
-    185883
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.745,
-  "entendu": "Allâh Subhanahu wa Ta'al Connais ton effort. Dans la leçon 15, nous verrons les prières que l'on fait en plus."
- },
- {
-  "id": "t17p4",
-  "scene": 17,
+  "id": "t20p4",
+  "scene": 20,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

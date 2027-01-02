@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quarante-quatrième leçon.",
+  "texte": "Bienvenue dans cette quarante-cinquième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.483,
+    "t": 0.463,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.623,
+    "t": 0.643,
     "d": 0.2
    },
    {
     "mot": "quarante",
-    "t": 0.873,
+    "t": 0.893,
     "d": 0.2
    },
    {
-    "mot": "quatrième",
-    "t": 1.123,
+    "mot": "cinquième",
+    "t": 1.143,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.643,
+    "t": 1.663,
     "d": 0.2
    }
   ],
@@ -83,160 +83,12 @@
    [
     false,
     0,
-    51441
+    49521
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.143,
-  "entendu": "Bienvenue dans cette 44ème leçon."
- },
- {
-  "id": "t01p0",
-  "scene": 1,
-  "texte": "On peut parler à اللَّه, سُبْحَانَهُ وَتَعَالَى, partout et tout le temps : au réveil, en sortant de chez soi, ou avant de dormir.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "parler",
-    "t": 0.261,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.521,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّه",
-    "t": 1.151,
-    "d": 0.2
-   },
-   {
-    "mot": "سُبْحَانَهُ",
-    "t": 1.703,
-    "d": 0.2
-   },
-   {
-    "mot": "وَتَعَالَى",
-    "t": 2.517,
-    "d": 0.2
-   },
-   {
-    "mot": "partout",
-    "t": 3.63,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.919,
-    "d": 0.2
-   },
-   {
-    "mot": "tout",
-    "t": 4.139,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.299,
-    "d": 0.2
-   },
-   {
-    "mot": "temps",
-    "t": 4.419,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 5.159,
-    "d": 0.2
-   },
-   {
-    "mot": "réveil,",
-    "t": 5.259,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 5.699,
-    "d": 0.2
-   },
-   {
-    "mot": "sortant",
-    "t": 5.939,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 6.299,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 6.379,
-    "d": 0.2
-   },
-   {
-    "mot": "soi,",
-    "t": 6.539,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 6.819,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 7.099,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 7.279,
-    "d": 0.2
-   },
-   {
-    "mot": "dormir.",
-    "t": 7.399,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    26421
-   ],
-   [
-    true,
-    27621,
-    39679
-   ],
-   [
-    true,
-    40879,
-    79924
-   ],
-   [
-    false,
-    87124,
-    191560
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.982,
-  "entendu": "On peut parler à Partout et tout le temps, au réveil en sortant de chez soi ou avant de dormir."
+  "duree": 2.063,
+  "entendu": "Bienvenue dans cette 45ème leçon."
  },
  {
   "id": "t01p1",
@@ -587,1523 +439,8 @@
   "entendu": "trois fois, pas plus."
  },
  {
-  "id": "t03p0",
-  "scene": 3,
-  "texte": "Deuxième partie. Il y a deux mots à connaître.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.043,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.483,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 1.503,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 1.603,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.703,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.783,
-    "d": 0.2
-   },
-   {
-    "mot": "mots",
-    "t": 2.023,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.243,
-    "d": 0.2
-   },
-   {
-    "mot": "connaître.",
-    "t": 2.363,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    68723
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.863,
-  "entendu": "Deuxième partie, il y a deux mots à connaître."
- },
- {
   "id": "t03p1",
   "scene": 3,
-  "texte": "Se souvenir de Dieu, c'est الذِّكْر.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Se",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "souvenir",
-    "t": 0.202,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.582,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu,",
-    "t": 0.822,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.262,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.642,
-    "d": 0.2
-   },
-   {
-    "mot": "الذِّكْر",
-    "t": 2.401,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    56427
-   ],
-   [
-    true,
-    57627,
-    75631
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.151,
-  "entendu": "Ce souvenir de Dieu, c'est un décor."
- },
- {
-  "id": "t03p2",
-  "scene": 3,
-  "texte": "Demander quelque chose à Dieu, c'est الدُّعَاء.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Demander",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "quelque",
-    "t": 0.513,
-    "d": 0.2
-   },
-   {
-    "mot": "chose",
-    "t": 0.713,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.093,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu,",
-    "t": 1.293,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 1.853,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.933,
-    "d": 0.2
-   },
-   {
-    "mot": "الدُّعَاء",
-    "t": 2.25,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    52800
-   ],
-   [
-    true,
-    54000,
-    70760
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.948,
-  "entendu": "Demander quelque chose à Dieu, c'est à Doha."
- },
- {
-  "id": "t03p3",
-  "scene": 3,
-  "texte": "Répète : الذِّكْر.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "Répète",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "الذِّكْر",
-    "t": 0.932,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    15172
-   ],
-   [
-    true,
-    22372,
-    40376
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.682,
-  "entendu": "Répète. À zicre."
- },
- {
-  "id": "t03p4",
-  "scene": 3,
-  "texte": "الدُّعَاء.",
-  "silence": 3.0,
-  "mots": [
-   {
-    "mot": "الدُّعَاء",
-    "t": 0.0,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    16760
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.698,
-  "entendu": "ادوان"
- },
- {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Dire le nom de Dieu avec sa langue, c'est bien.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dire",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.276,
-    "d": 0.2
-   },
-   {
-    "mot": "nom",
-    "t": 0.456,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.676,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 0.796,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 1.016,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 1.256,
-    "d": 0.2
-   },
-   {
-    "mot": "langue,",
-    "t": 1.476,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 2.196,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.236,
-    "d": 0.2
-   },
-   {
-    "mot": "bien.",
-    "t": 2.316,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66962
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.79,
-  "entendu": "dire le nom de Dieu avec sa langue, c'est bien."
- },
- {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "Mais il y a mieux : se souvenir de Lui au moment d'agir. Tu allais mentir, tu penses à Lui, et tu te tais. Voilà le plus beau souvenir.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.28,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.54,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.68,
-    "d": 0.2
-   },
-   {
-    "mot": "mieux",
-    "t": 0.74,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.99,
-    "d": 0.2
-   },
-   {
-    "mot": "souvenir",
-    "t": 1.72,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.06,
-    "d": 0.2
-   },
-   {
-    "mot": "Lui",
-    "t": 2.26,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 2.5,
-    "d": 0.2
-   },
-   {
-    "mot": "moment",
-    "t": 2.76,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.94,
-    "d": 0.2
-   },
-   {
-    "mot": "agir.",
-    "t": 3.1,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 4.06,
-    "d": 0.2
-   },
-   {
-    "mot": "allais",
-    "t": 4.24,
-    "d": 0.2
-   },
-   {
-    "mot": "mentir,",
-    "t": 4.42,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 5.1,
-    "d": 0.2
-   },
-   {
-    "mot": "penses",
-    "t": 5.12,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.42,
-    "d": 0.2
-   },
-   {
-    "mot": "Lui,",
-    "t": 5.48,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 5.66,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 6.18,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 6.3,
-    "d": 0.2
-   },
-   {
-    "mot": "tais.",
-    "t": 6.55,
-    "d": 0.2
-   },
-   {
-    "mot": "Voilà",
-    "t": 7.02,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 7.48,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 7.7,
-    "d": 0.2
-   },
-   {
-    "mot": "beau",
-    "t": 7.86,
-    "d": 0.2
-   },
-   {
-    "mot": "souvenir.",
-    "t": 8.06,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    206883
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.62,
-  "entendu": "Mais il y a mieux. Ce souvenir de lui, au moment d'agir, tu allais mentir, tu penses à lui et tu te tais. Voilà le plus beau souvenir."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "Troisième partie. Après chaque prière, on répète trois phrases. Chacune, trente-trois fois.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Après",
-    "t": 1.421,
-    "d": 0.2
-   },
-   {
-    "mot": "chaque",
-    "t": 1.641,
-    "d": 0.2
-   },
-   {
-    "mot": "prière,",
-    "t": 1.921,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.821,
-    "d": 0.2
-   },
-   {
-    "mot": "répète",
-    "t": 2.861,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 3.241,
-    "d": 0.2
-   },
-   {
-    "mot": "phrases.",
-    "t": 3.541,
-    "d": 0.2
-   },
-   {
-    "mot": "Chacune,",
-    "t": 3.791,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 5.581,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 5.731,
-    "d": 0.2
-   },
-   {
-    "mot": "fois.",
-    "t": 5.881,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    154579
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.441,
-  "entendu": "Troisième partie. Après chaque prière, on répète trois phrases. Chaque une, 33 fois."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "سُبْحَانَ اللَّهِ.",
-  "silence": 2.5,
-  "mots": [
-   {
-    "mot": "سُبْحَانَ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهِ",
-    "t": 0.501,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    24057
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.002,
-  "entendu": "سبحان الله"
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "الحَمْدُ لِلَّهِ.",
-  "silence": 2.5,
-  "mots": [
-   {
-    "mot": "الحَمْدُ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "لِلَّهِ",
-    "t": 0.54,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    25940
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.081,
-  "entendu": "الحمد لله"
- },
- {
-  "id": "t05p3",
-  "scene": 5,
-  "texte": "اللَّهُ أَكْبَرُ.",
-  "silence": 2.5,
-  "mots": [
-   {
-    "mot": "اللَّهُ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 0.443,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    21278
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.887,
-  "entendu": "الله أكبر"
- },
- {
-  "id": "t05p4",
-  "scene": 5,
-  "texte": "Compte sur tes doigts. Cela prend deux ou trois minutes.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Compte",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 0.32,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 0.44,
-    "d": 0.2
-   },
-   {
-    "mot": "doigts.",
-    "t": 0.56,
-    "d": 0.2
-   },
-   {
-    "mot": "Cela",
-    "t": 1.24,
-    "d": 0.2
-   },
-   {
-    "mot": "prend",
-    "t": 1.42,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 1.68,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 2.02,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 2.18,
-    "d": 0.2
-   },
-   {
-    "mot": "minutes.",
-    "t": 2.38,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    67199
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.8,
-  "entendu": "Compte sur tes doigts. Cela prend deux ou trois minutes."
- },
- {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Trente-trois, trois fois, cela fait quatre-vingt-dix-neuf. La centième phrase est celle-ci. Écoute.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Trente",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "trois,",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "trois",
-    "t": 0.37,
-    "d": 0.2
-   },
-   {
-    "mot": "fois,",
-    "t": 1.21,
-    "d": 0.2
-   },
-   {
-    "mot": "cela",
-    "t": 2.01,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 2.15,
-    "d": 0.2
-   },
-   {
-    "mot": "quatre",
-    "t": 2.4,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 2.65,
-    "d": 0.2
-   },
-   {
-    "mot": "dix",
-    "t": 2.9,
-    "d": 0.2
-   },
-   {
-    "mot": "neuf.",
-    "t": 3.15,
-    "d": 0.2
-   },
-   {
-    "mot": "La",
-    "t": 4.25,
-    "d": 0.2
-   },
-   {
-    "mot": "centième",
-    "t": 4.45,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 4.87,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 5.17,
-    "d": 0.2
-   },
-   {
-    "mot": "celle",
-    "t": 5.43,
-    "d": 0.2
-   },
-   {
-    "mot": "ci.",
-    "t": 5.63,
-    "d": 0.2
-   },
-   {
-    "mot": "Écoute.",
-    "t": 6.37,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    165358
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.89,
-  "entendu": "33, 3 fois, cela fait 99. La centième phrase est celle-ci. Écoute."
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
-  "silence": 1.2,
-  "mots": [
-   {
-    "mot": "لَا",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَهَ",
-    "t": 0.332,
-    "d": 0.2
-   },
-   {
-    "mot": "إِلَّا",
-    "t": 0.664,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 0.996,
-    "d": 0.2
-   },
-   {
-    "mot": "وَحْدَهُ",
-    "t": 1.328,
-    "d": 0.2
-   },
-   {
-    "mot": "لَا",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "شَرِيكَ",
-    "t": 1.993,
-    "d": 0.2
-   },
-   {
-    "mot": "لَهُ",
-    "t": 2.325,
-    "d": 0.2
-   },
-   {
-    "mot": "لَهُ",
-    "t": 2.657,
-    "d": 0.2
-   },
-   {
-    "mot": "المُلْكُ",
-    "t": 2.989,
-    "d": 0.2
-   },
-   {
-    "mot": "وَلَهُ",
-    "t": 3.321,
-    "d": 0.2
-   },
-   {
-    "mot": "الحَمْدُ",
-    "t": 3.653,
-    "d": 0.2
-   },
-   {
-    "mot": "وَهُوَ",
-    "t": 3.985,
-    "d": 0.2
-   },
-   {
-    "mot": "عَلَى",
-    "t": 4.317,
-    "d": 0.2
-   },
-   {
-    "mot": "كُلِّ",
-    "t": 4.649,
-    "d": 0.2
-   },
-   {
-    "mot": "شَيْءٍ",
-    "t": 4.982,
-    "d": 0.2
-   },
-   {
-    "mot": "قَدِيرٌ",
-    "t": 5.314,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    135497
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.646,
-  "entendu": "لا إله إلا الله وحده لا شريك له له الملك وله الحمد وهو على كل شيء قدير"
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Il n'y a pas d'autre dieu que Dieu, seul, sans associé. À Lui le royaume, à Lui la louange, et Il peut tout.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 0.146,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.246,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.286,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.326,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.506,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 0.586,
-    "d": 0.2
-   },
-   {
-    "mot": "dieu",
-    "t": 0.726,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.986,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu,",
-    "t": 1.126,
-    "d": 0.2
-   },
-   {
-    "mot": "seul,",
-    "t": 1.366,
-    "d": 0.2
-   },
-   {
-    "mot": "sans",
-    "t": 2.406,
-    "d": 0.2
-   },
-   {
-    "mot": "associé.",
-    "t": 2.656,
-    "d": 0.2
-   },
-   {
-    "mot": "À",
-    "t": 3.926,
-    "d": 0.2
-   },
-   {
-    "mot": "Lui",
-    "t": 4.006,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.186,
-    "d": 0.2
-   },
-   {
-    "mot": "royaume,",
-    "t": 4.326,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 5.266,
-    "d": 0.2
-   },
-   {
-    "mot": "Lui",
-    "t": 5.306,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 5.486,
-    "d": 0.2
-   },
-   {
-    "mot": "louange,",
-    "t": 5.606,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 6.086,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 6.546,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 6.686,
-    "d": 0.2
-   },
-   {
-    "mot": "tout.",
-    "t": 6.866,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    171982
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 7.166,
-  "entendu": "il n'y a pas d'autre Dieu que Dieu seul, sans associer. A Lui le Royaume, à Lui la louange et il peut tout."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Quatrième partie. Le matin et le soir, on dit à Dieu :",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.833,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.633,
-    "d": 0.2
-   },
-   {
-    "mot": "matin",
-    "t": 1.733,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.033,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.213,
-    "d": 0.2
-   },
-   {
-    "mot": "soir,",
-    "t": 2.313,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.973,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 3.093,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.333,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu",
-    "t": 3.593,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    95830
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.993,
-  "entendu": "Quatrième partie. Le matin et le soir, on dit adieu."
- },
- {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Grâce à Toi, nous arrivons au matin et au soir. Grâce à Toi, nous vivons, et nous mourons.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Grâce",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.378,
-    "d": 0.2
-   },
-   {
-    "mot": "Toi,",
-    "t": 0.498,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.018,
-    "d": 0.2
-   },
-   {
-    "mot": "arrivons",
-    "t": 1.078,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 1.518,
-    "d": 0.2
-   },
-   {
-    "mot": "matin",
-    "t": 1.598,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.858,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 2.078,
-    "d": 0.2
-   },
-   {
-    "mot": "soir.",
-    "t": 2.178,
-    "d": 0.2
-   },
-   {
-    "mot": "Grâce",
-    "t": 3.058,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.498,
-    "d": 0.2
-   },
-   {
-    "mot": "Toi,",
-    "t": 3.638,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 4.118,
-    "d": 0.2
-   },
-   {
-    "mot": "vivons,",
-    "t": 4.238,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.678,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 5.018,
-    "d": 0.2
-   },
-   {
-    "mot": "mourons.",
-    "t": 5.138,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    134840
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.618,
-  "entendu": "Grâce à toi, nous arrivons au matin et au soir. Grâce à toi, nous vivons et nous mourons."
- },
- {
-  "id": "t07p2",
-  "scene": 7,
-  "texte": "Le matin, on ajoute : et c'est vers Toi que nous serons ressuscités. Le soir : et c'est vers Toi que nous reviendrons.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "matin,",
-    "t": 0.182,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.962,
-    "d": 0.2
-   },
-   {
-    "mot": "ajoute",
-    "t": 1.262,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.342,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 2.402,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.542,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 2.582,
-    "d": 0.2
-   },
-   {
-    "mot": "Toi",
-    "t": 2.742,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.962,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 3.262,
-    "d": 0.2
-   },
-   {
-    "mot": "serons",
-    "t": 3.382,
-    "d": 0.2
-   },
-   {
-    "mot": "ressuscités.",
-    "t": 3.782,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 5.122,
-    "d": 0.2
-   },
-   {
-    "mot": "soir",
-    "t": 5.202,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 6.062,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 6.342,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 6.502,
-    "d": 0.2
-   },
-   {
-    "mot": "vers",
-    "t": 6.542,
-    "d": 0.2
-   },
-   {
-    "mot": "Toi",
-    "t": 6.682,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 6.902,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 7.182,
-    "d": 0.2
-   },
-   {
-    "mot": "reviendrons.",
-    "t": 7.322,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    192037
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.002,
-  "entendu": "Le matin, on ajoute, et c'est vers toi que nous serons ressuscités. Le soir, et c'est vers toi que nous reviendrons."
- },
- {
-  "id": "t07p3",
-  "scene": 7,
-  "texte": "La phrase arabe est à l'écran. Mais tu peux commencer en français.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "arabe",
-    "t": 0.44,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 0.9,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.1,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.18,
-    "d": 0.2
-   },
-   {
-    "mot": "écran.",
-    "t": 1.28,
-    "d": 0.2
-   },
-   {
-    "mot": "Mais",
-    "t": 2.1,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.44,
-    "d": 0.2
-   },
-   {
-    "mot": "peux",
-    "t": 2.56,
-    "d": 0.2
-   },
-   {
-    "mot": "commencer",
-    "t": 2.7,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 3.12,
-    "d": 0.2
-   },
-   {
-    "mot": "français.",
-    "t": 3.3,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    94022
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.918,
-  "entendu": "La phrase arabe est à l'écran, mais tu peux commencer en français."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Tu sors de chez toi ? Écoute cette phrase.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "sors",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.462,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 0.622,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 0.802,
-    "d": 0.2
-   },
-   {
-    "mot": "Écoute",
-    "t": 1.462,
-    "d": 0.2
-   },
-   {
-    "mot": "cette",
-    "t": 2.102,
-    "d": 0.2
-   },
-   {
-    "mot": "phrase.",
-    "t": 2.262,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    66774
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.782,
-  "entendu": "Tu sors de chez toi, écoute cette phrase."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
   "texte": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ أَوْ أَزِلَّ أَوْ أُزَلَّ أَوْ أَظْلِمَ أَوْ أُظْلَمَ أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ.",
   "silence": 1.2,
   "mots": [
@@ -2225,8 +562,8 @@
   "entendu": "اللهم إني أعوذ بك أن أضل أو أضل أو أزل أو أزل أو أظلم أو أظلم أو أجهل أو يبهل علي"
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t03p2",
+  "scene": 3,
   "texte": "Mon Dieu, garde-moi de me perdre, et de perdre les autres. Garde-moi d'être injuste, et que l'on soit injuste avec moi.",
   "silence": 0.6,
   "mots": [
@@ -2368,8 +705,8 @@
   "entendu": "Mon Dieu, garde-moi de me perdre et de perdre les autres. Garde-moi d'être injuste et que l'on soit injuste avec moi."
  },
  {
-  "id": "t08p3",
-  "scene": 8,
+  "id": "t03p3",
+  "scene": 3,
   "texte": "Quelle belle façon de commencer la journée !",
   "silence": 0.9,
   "mots": [
@@ -2421,84 +758,74 @@
   "entendu": "quelle belle façon de commencer la journée."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Tu dors dans un nouvel endroit, ou tu as peur de quelque chose ? Dis ceci.",
+  "id": "t04p0",
+  "scene": 4,
+  "texte": "Troisième partie. Après chaque prière, on répète trois phrases. Chacune, trente-trois fois.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Tu",
+    "mot": "Troisième",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "dors",
-    "t": 0.142,
+    "mot": "partie.",
+    "t": 0.421,
     "d": 0.2
    },
    {
-    "mot": "dans",
-    "t": 0.462,
+    "mot": "Après",
+    "t": 1.421,
     "d": 0.2
    },
    {
-    "mot": "un",
-    "t": 0.642,
+    "mot": "chaque",
+    "t": 1.641,
     "d": 0.2
    },
    {
-    "mot": "nouvel",
-    "t": 0.862,
+    "mot": "prière,",
+    "t": 1.921,
     "d": 0.2
    },
    {
-    "mot": "endroit,",
-    "t": 1.202,
+    "mot": "on",
+    "t": 2.821,
     "d": 0.2
    },
    {
-    "mot": "ou",
-    "t": 1.542,
+    "mot": "répète",
+    "t": 2.861,
     "d": 0.2
    },
    {
-    "mot": "tu",
-    "t": 2.282,
+    "mot": "trois",
+    "t": 3.241,
     "d": 0.2
    },
    {
-    "mot": "as",
-    "t": 2.422,
+    "mot": "phrases.",
+    "t": 3.541,
     "d": 0.2
    },
    {
-    "mot": "peur",
-    "t": 2.542,
+    "mot": "Chacune,",
+    "t": 3.791,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 2.802,
+    "mot": "trente",
+    "t": 5.581,
     "d": 0.2
    },
    {
-    "mot": "quelque",
-    "t": 2.962,
+    "mot": "trois",
+    "t": 5.731,
     "d": 0.2
    },
    {
-    "mot": "chose",
-    "t": 3.122,
-    "d": 0.2
-   },
-   {
-    "mot": "Dis",
-    "t": 4.122,
-    "d": 0.2
-   },
-   {
-    "mot": "ceci.",
-    "t": 4.362,
+    "mot": "fois.",
+    "t": 5.881,
     "d": 0.2
    }
   ],
@@ -2506,16 +833,517 @@
    [
     false,
     0,
-    118411
+    154579
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.934,
-  "entendu": "Tu dors dans un nouvel endroit où tu as peur de quelque chose, dit ceci."
+  "duree": 6.441,
+  "entendu": "Troisième partie. Après chaque prière, on répète trois phrases. Chaque une, 33 fois."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t04p1",
+  "scene": 4,
+  "texte": "سُبْحَانَ اللَّهِ.",
+  "silence": 2.5,
+  "mots": [
+   {
+    "mot": "سُبْحَانَ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 0.501,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    24057
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.002,
+  "entendu": "سبحان الله"
+ },
+ {
+  "id": "t04p2",
+  "scene": 4,
+  "texte": "الحَمْدُ لِلَّهِ.",
+  "silence": 2.5,
+  "mots": [
+   {
+    "mot": "الحَمْدُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "لِلَّهِ",
+    "t": 0.54,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    25940
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.081,
+  "entendu": "الحمد لله"
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "اللَّهُ أَكْبَرُ.",
+  "silence": 2.5,
+  "mots": [
+   {
+    "mot": "اللَّهُ",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "أَكْبَرُ",
+    "t": 0.443,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    21278
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.887,
+  "entendu": "الله أكبر"
+ },
+ {
+  "id": "t04p4",
+  "scene": 4,
+  "texte": "Compte sur tes doigts. Cela prend deux ou trois minutes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Compte",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.32,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.44,
+    "d": 0.2
+   },
+   {
+    "mot": "doigts.",
+    "t": 0.56,
+    "d": 0.2
+   },
+   {
+    "mot": "Cela",
+    "t": 1.24,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 1.42,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 1.68,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.02,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 2.18,
+    "d": 0.2
+   },
+   {
+    "mot": "minutes.",
+    "t": 2.38,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    67199
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.8,
+  "entendu": "Compte sur tes doigts. Cela prend deux ou trois minutes."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Trente-trois, trois fois, cela fait quatre-vingt-dix-neuf. La centième phrase est celle-ci. Écoute.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Trente",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "trois,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.37,
+    "d": 0.2
+   },
+   {
+    "mot": "fois,",
+    "t": 1.21,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 2.01,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.15,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 2.4,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 2.65,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 2.9,
+    "d": 0.2
+   },
+   {
+    "mot": "neuf.",
+    "t": 3.15,
+    "d": 0.2
+   },
+   {
+    "mot": "La",
+    "t": 4.25,
+    "d": 0.2
+   },
+   {
+    "mot": "centième",
+    "t": 4.45,
+    "d": 0.2
+   },
+   {
+    "mot": "phrase",
+    "t": 4.87,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.17,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 5.43,
+    "d": 0.2
+   },
+   {
+    "mot": "ci.",
+    "t": 5.63,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute.",
+    "t": 6.37,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    165358
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.89,
+  "entendu": "33, 3 fois, cela fait 99. La centième phrase est celle-ci. Écoute."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ المُلْكُ وَلَهُ الحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.",
+  "silence": 1.2,
+  "mots": [
+   {
+    "mot": "لَا",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَهَ",
+    "t": 0.332,
+    "d": 0.2
+   },
+   {
+    "mot": "إِلَّا",
+    "t": 0.664,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهُ",
+    "t": 0.996,
+    "d": 0.2
+   },
+   {
+    "mot": "وَحْدَهُ",
+    "t": 1.328,
+    "d": 0.2
+   },
+   {
+    "mot": "لَا",
+    "t": 1.661,
+    "d": 0.2
+   },
+   {
+    "mot": "شَرِيكَ",
+    "t": 1.993,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 2.325,
+    "d": 0.2
+   },
+   {
+    "mot": "لَهُ",
+    "t": 2.657,
+    "d": 0.2
+   },
+   {
+    "mot": "المُلْكُ",
+    "t": 2.989,
+    "d": 0.2
+   },
+   {
+    "mot": "وَلَهُ",
+    "t": 3.321,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَمْدُ",
+    "t": 3.653,
+    "d": 0.2
+   },
+   {
+    "mot": "وَهُوَ",
+    "t": 3.985,
+    "d": 0.2
+   },
+   {
+    "mot": "عَلَى",
+    "t": 4.317,
+    "d": 0.2
+   },
+   {
+    "mot": "كُلِّ",
+    "t": 4.649,
+    "d": 0.2
+   },
+   {
+    "mot": "شَيْءٍ",
+    "t": 4.982,
+    "d": 0.2
+   },
+   {
+    "mot": "قَدِيرٌ",
+    "t": 5.314,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    135497
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.646,
+  "entendu": "لا إله إلا الله وحده لا شريك له له الملك وله الحمد وهو على كل شيء قدير"
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Il n'y a pas d'autre dieu que Dieu, seul, sans associé. À Lui le royaume, à Lui la louange, et Il peut tout.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.146,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.246,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.286,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.326,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.586,
+    "d": 0.2
+   },
+   {
+    "mot": "dieu",
+    "t": 0.726,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.986,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 1.126,
+    "d": 0.2
+   },
+   {
+    "mot": "seul,",
+    "t": 1.366,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 2.406,
+    "d": 0.2
+   },
+   {
+    "mot": "associé.",
+    "t": 2.656,
+    "d": 0.2
+   },
+   {
+    "mot": "À",
+    "t": 3.926,
+    "d": 0.2
+   },
+   {
+    "mot": "Lui",
+    "t": 4.006,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.186,
+    "d": 0.2
+   },
+   {
+    "mot": "royaume,",
+    "t": 4.326,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.266,
+    "d": 0.2
+   },
+   {
+    "mot": "Lui",
+    "t": 5.306,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.486,
+    "d": 0.2
+   },
+   {
+    "mot": "louange,",
+    "t": 5.606,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 6.086,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 6.546,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 6.686,
+    "d": 0.2
+   },
+   {
+    "mot": "tout.",
+    "t": 6.866,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    171982
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.166,
+  "entendu": "il n'y a pas d'autre Dieu que Dieu seul, sans associer. A Lui le Royaume, à Lui la louange et il peut tout."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
   "texte": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.",
   "silence": 1.2,
   "mots": [
@@ -2572,8 +1400,8 @@
   "entendu": "أعوذ بكلمات الله التماتي من شر ما خلق"
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t07p2",
+  "scene": 7,
   "texte": "Je me réfugie dans les paroles parfaites de Dieu, contre le mal de ce qu'Il a créé.",
   "silence": 0.6,
   "mots": [
@@ -2680,8 +1508,8 @@
   "entendu": "Je me réfugie dans les paroles parfaites de Dieu contre le mal de ce qu'il a créé."
  },
  {
-  "id": "t09p3",
-  "scene": 9,
+  "id": "t07p3",
+  "scene": 7,
   "texte": "Écoute encore, et répète : أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.",
   "silence": 7.0,
   "mots": [
@@ -2763,373 +1591,89 @@
   "entendu": "écoute encore et répète."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Le soir, on se couche sur le côté droit, la main droite sous la joue.",
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Cinquième partie. La mosquée n'est pas un atelier. On n'y fait pas son travail.",
   "silence": 0.6,
   "mots": [
    {
-    "mot": "Le",
-    "t": 0.0,
+    "mot": "Cinquième",
+    "t": 0.098,
     "d": 0.2
    },
    {
-    "mot": "soir,",
-    "t": 0.13,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.53,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.57,
-    "d": 0.2
-   },
-   {
-    "mot": "couche",
-    "t": 0.71,
-    "d": 0.2
-   },
-   {
-    "mot": "sur",
-    "t": 1.01,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.17,
-    "d": 0.2
-   },
-   {
-    "mot": "côté",
-    "t": 1.27,
-    "d": 0.2
-   },
-   {
-    "mot": "droit,",
-    "t": 1.47,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.17,
-    "d": 0.2
-   },
-   {
-    "mot": "main",
-    "t": 2.35,
-    "d": 0.2
-   },
-   {
-    "mot": "droite",
-    "t": 2.49,
-    "d": 0.2
-   },
-   {
-    "mot": "sous",
-    "t": 2.75,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.11,
-    "d": 0.2
-   },
-   {
-    "mot": "joue.",
-    "t": 3.25,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    85210
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.55,
-  "entendu": "Le soir, on se couche sur le côté droit, la main droite sous l'ajout."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
-  "texte": "Et on dit : mon Dieu, c'est en Ton nom que je me couche, et c'est en Ton nom que je me lèverai.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 0.149,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 0.309,
-    "d": 0.2
-   },
-   {
-    "mot": "mon",
-    "t": 0.969,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu,",
-    "t": 1.269,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 2.189,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.249,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 2.329,
-    "d": 0.2
-   },
-   {
-    "mot": "Ton",
-    "t": 2.429,
-    "d": 0.2
-   },
-   {
-    "mot": "nom",
-    "t": 2.689,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.929,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 3.089,
-    "d": 0.2
-   },
-   {
-    "mot": "me",
-    "t": 3.229,
-    "d": 0.2
-   },
-   {
-    "mot": "couche,",
-    "t": 3.369,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.889,
-    "d": 0.2
-   },
-   {
-    "mot": "c'",
-    "t": 4.369,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.549,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 4.609,
-    "d": 0.2
-   },
-   {
-    "mot": "Ton",
-    "t": 4.769,
-    "d": 0.2
-   },
-   {
-    "mot": "nom",
-    "t": 5.009,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 5.229,
-    "d": 0.2
-   },
-   {
-    "mot": "je",
-    "t": 5.429,
-    "d": 0.2
-   },
-   {
-    "mot": "me",
-    "t": 5.569,
-    "d": 0.2
-   },
-   {
-    "mot": "lèverai.",
-    "t": 5.729,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    149020
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.209,
-  "entendu": "et on dit, mon Dieu, c'est en ton nom que je me couche et c'est en ton nom que je me lèverai."
- },
- {
-  "id": "t10p2",
-  "scene": 10,
-  "texte": "Si Tu prends mon âme, pardonne-lui. Si Tu me la laisses, protège-la.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 0.192,
-    "d": 0.2
-   },
-   {
-    "mot": "prends",
-    "t": 0.292,
-    "d": 0.2
-   },
-   {
-    "mot": "mon",
-    "t": 0.512,
-    "d": 0.2
-   },
-   {
-    "mot": "âme,",
-    "t": 0.712,
-    "d": 0.2
-   },
-   {
-    "mot": "pardonne",
-    "t": 1.332,
-    "d": 0.2
-   },
-   {
-    "mot": "lui.",
-    "t": 1.772,
-    "d": 0.2
-   },
-   {
-    "mot": "Si",
-    "t": 2.512,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.732,
-    "d": 0.2
-   },
-   {
-    "mot": "me",
-    "t": 2.892,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.992,
-    "d": 0.2
-   },
-   {
-    "mot": "laisses,",
-    "t": 3.242,
-    "d": 0.2
-   },
-   {
-    "mot": "protège",
-    "t": 3.912,
-    "d": 0.2
-   },
-   {
-    "mot": "la.",
-    "t": 4.272,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    109255
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.552,
-  "entendu": "Si tu prends mon âme, pardonne-lui, si tu me la laisse, protège-la."
- },
- {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Essaie ce soir. On s'endort le cœur léger.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Essaie",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
+    "mot": "partie.",
     "t": 0.458,
     "d": 0.2
    },
    {
-    "mot": "soir.",
-    "t": 0.638,
+    "mot": "La",
+    "t": 1.338,
+    "d": 0.2
+   },
+   {
+    "mot": "mosquée",
+    "t": 1.398,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 1.778,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.838,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.898,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.018,
+    "d": 0.2
+   },
+   {
+    "mot": "atelier.",
+    "t": 2.178,
     "d": 0.2
    },
    {
     "mot": "On",
-    "t": 1.538,
+    "t": 3.218,
     "d": 0.2
    },
    {
-    "mot": "s'",
-    "t": 1.638,
+    "mot": "n'",
+    "t": 3.468,
     "d": 0.2
    },
    {
-    "mot": "endort",
-    "t": 1.798,
+    "mot": "y",
+    "t": 3.468,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 2.078,
+    "mot": "fait",
+    "t": 3.468,
     "d": 0.2
    },
    {
-    "mot": "cœur",
-    "t": 2.198,
+    "mot": "pas",
+    "t": 3.578,
     "d": 0.2
    },
    {
-    "mot": "léger.",
-    "t": 2.418,
+    "mot": "son",
+    "t": 3.778,
+    "d": 0.2
+   },
+   {
+    "mot": "travail.",
+    "t": 3.918,
     "d": 0.2
    }
   ],
@@ -3137,16 +1681,227 @@
    [
     false,
     0,
-    70482
+    107962
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.937,
-  "entendu": "Et c'est ce soir. On s'endort le cœur léger."
+  "duree": 4.498,
+  "entendu": "Cinquième partie. La mosquée n'est pas un atelier. On y fait pas son travail."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "On n'y mange pas un vrai repas. Quelque chose de léger et de sec, comme une datte, c'est permis.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.201,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.281,
+    "d": 0.2
+   },
+   {
+    "mot": "mange",
+    "t": 0.341,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.501,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.721,
+    "d": 0.2
+   },
+   {
+    "mot": "vrai",
+    "t": 0.881,
+    "d": 0.2
+   },
+   {
+    "mot": "repas.",
+    "t": 1.061,
+    "d": 0.2
+   },
+   {
+    "mot": "Quelque",
+    "t": 2.141,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 2.521,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.761,
+    "d": 0.2
+   },
+   {
+    "mot": "léger",
+    "t": 2.941,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.341,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.541,
+    "d": 0.2
+   },
+   {
+    "mot": "sec,",
+    "t": 3.681,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 4.281,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.521,
+    "d": 0.2
+   },
+   {
+    "mot": "datte,",
+    "t": 4.771,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 5.021,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.441,
+    "d": 0.2
+   },
+   {
+    "mot": "permis.",
+    "t": 5.501,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143546
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.981,
+  "entendu": "On n'y mange pas un vrai repas. Quelque chose de léger et de sec, comme une date, c'est permis."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "On la garde propre, comme la maison d'une personne que l'on aime.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.121,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "propre,",
+    "t": 0.521,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 1.001,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "maison",
+    "t": 1.721,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 2.001,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.141,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 2.221,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.581,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.841,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.941,
+    "d": 0.2
+   },
+   {
+    "mot": "aime.",
+    "t": 3.021,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    82110
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.421,
+  "entendu": "on la garde propre comme la maison d'une personne que l'on aime."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
   "texte": "Cinquième partie. Et le Coran ?",
   "silence": 0.6,
   "mots": [
@@ -3188,8 +1943,8 @@
   "entendu": "Cinquième partie. Et le Coran ?"
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t10p1",
+  "scene": 10,
   "texte": "Lire tout le Coran en une semaine, c'est bien. Mais en lire peu, et bien le comprendre, c'est encore mieux.",
   "silence": 0.6,
   "mots": [
@@ -3316,8 +2071,8 @@
   "entendu": "Lire tout le courant en une semaine, c'est bien, mais en lire peu et bien le comprendre, c'est encore mieux."
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t10p2",
+  "scene": 10,
   "texte": "Alors, lis une page par jour, dans ta langue si tu ne lis pas l'arabe. Et réfléchis à ce que tu lis.",
   "silence": 0.9,
   "mots": [
@@ -3449,8 +2204,395 @@
   "entendu": "Alors, lis une page par jour dans ta langue si tu ne lis pas l'arabe et réfléchis à ce que tu lis."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Tu pars en voyage ? En montant, dis : بِسْمِ اللَّهِ.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pars",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.347,
+    "d": 0.2
+   },
+   {
+    "mot": "voyage",
+    "t": 0.487,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 1.407,
+    "d": 0.2
+   },
+   {
+    "mot": "montant,",
+    "t": 1.487,
+    "d": 0.2
+   },
+   {
+    "mot": "dis",
+    "t": 2.027,
+    "d": 0.2
+   },
+   {
+    "mot": "بِسْمِ",
+    "t": 2.688,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّهِ",
+    "t": 3.056,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57319
+   ],
+   [
+    true,
+    64519,
+    82181
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.424,
+  "entendu": "tu pars en voyage, en montant, dit «Bismillah !»"
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Une fois installé, on récite ces mots du Coran. Ils sont à l'écran, avec les lettres françaises.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "installé,",
+    "t": 0.308,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.188,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 1.248,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 1.628,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 1.788,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.968,
+    "d": 0.2
+   },
+   {
+    "mot": "Coran.",
+    "t": 2.218,
+    "d": 0.2
+   },
+   {
+    "mot": "Ils",
+    "t": 3.048,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 3.308,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.508,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.688,
+    "d": 0.2
+   },
+   {
+    "mot": "écran,",
+    "t": 3.748,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 4.048,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.448,
+    "d": 0.2
+   },
+   {
+    "mot": "lettres",
+    "t": 4.668,
+    "d": 0.2
+   },
+   {
+    "mot": "françaises.",
+    "t": 4.908,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    133632
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.568,
+  "entendu": "Une fois installé, on récite ces mots du courant. Ils sont à l'écran avec les lettres françaises."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "On y remercie Dieu : sans Lui, nous ne pourrions pas conduire ces machines, ni ces animaux.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 0.161,
+    "d": 0.2
+   },
+   {
+    "mot": "remercie",
+    "t": 0.261,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 0.801,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.541,
+    "d": 0.2
+   },
+   {
+    "mot": "Lui,",
+    "t": 1.761,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 2.561,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.581,
+    "d": 0.2
+   },
+   {
+    "mot": "pourrions",
+    "t": 2.701,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 3.081,
+    "d": 0.2
+   },
+   {
+    "mot": "conduire",
+    "t": 3.281,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 3.741,
+    "d": 0.2
+   },
+   {
+    "mot": "machines,",
+    "t": 3.881,
+    "d": 0.2
+   },
+   {
+    "mot": "ni",
+    "t": 4.741,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 4.921,
+    "d": 0.2
+   },
+   {
+    "mot": "animaux.",
+    "t": 5.081,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    135870
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.661,
+  "entendu": "On y remercie Dieu, sans Lui, nous ne pourrions pas conduire ces machines, ni ces animaux."
+ },
+ {
+  "id": "t11p3",
+  "scene": 11,
+  "texte": "Et quand tu as fini ce que tu avais à faire, rentre vite chez toi. Voyager, c'est fatigant.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 0.108,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.408,
+    "d": 0.2
+   },
+   {
+    "mot": "fini",
+    "t": 0.508,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.808,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.028,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.148,
+    "d": 0.2
+   },
+   {
+    "mot": "avais",
+    "t": 1.268,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.508,
+    "d": 0.2
+   },
+   {
+    "mot": "faire,",
+    "t": 1.628,
+    "d": 0.2
+   },
+   {
+    "mot": "rentre",
+    "t": 2.468,
+    "d": 0.2
+   },
+   {
+    "mot": "vite",
+    "t": 2.768,
+    "d": 0.2
+   },
+   {
+    "mot": "chez",
+    "t": 2.988,
+    "d": 0.2
+   },
+   {
+    "mot": "toi.",
+    "t": 3.188,
+    "d": 0.2
+   },
+   {
+    "mot": "Voyager,",
+    "t": 4.208,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 4.968,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 5.008,
+    "d": 0.2
+   },
+   {
+    "mot": "fatigant.",
+    "t": 5.088,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    135547
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.648,
+  "entendu": "Et quand tu as fini ce que tu avais à faire, rentre vite chez toi. Voyager, c'est fatigant."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3487,8 +2629,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "Première question. Après la prière, combien de fois répète-t-on chaque phrase ?",
   "silence": 4.0,
   "mots": [
@@ -3570,8 +2712,8 @@
   "entendu": "Première question. Après la prière, combien de fois répétons chaque phrase ?"
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "Trente-trois fois.",
   "silence": 0.8,
   "mots": [
@@ -3603,109 +2745,8 @@
   "entendu": "33 fois."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Deuxième question. De quel côté se couche-t-on ?",
-  "silence": 4.0,
-  "mots": [
-   {
-    "mot": "Deuxième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "question.",
-    "t": 0.484,
-    "d": 0.2
-   },
-   {
-    "mot": "De",
-    "t": 1.264,
-    "d": 0.2
-   },
-   {
-    "mot": "quel",
-    "t": 1.344,
-    "d": 0.2
-   },
-   {
-    "mot": "côté",
-    "t": 1.584,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.924,
-    "d": 0.2
-   },
-   {
-    "mot": "couche",
-    "t": 2.174,
-    "d": 0.2
-   },
-   {
-    "mot": "t",
-    "t": 2.424,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.444,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    64887
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.704,
-  "entendu": "Deuxième question, de quel côté se couchent-on ?"
- },
- {
-  "id": "t12p4",
-  "scene": 12,
-  "texte": "Sur le côté droit.",
-  "silence": 0.8,
-  "mots": [
-   {
-    "mot": "Sur",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.224,
-    "d": 0.2
-   },
-   {
-    "mot": "côté",
-    "t": 0.344,
-    "d": 0.2
-   },
-   {
-    "mot": "droit.",
-    "t": 0.564,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    26567
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.107,
-  "entendu": "sur le côté droit."
- },
- {
-  "id": "t12p5",
-  "scene": 12,
+  "id": "t13p5",
+  "scene": 13,
   "texte": "Troisième question. Lire beaucoup de Coran, ou bien le comprendre : que vaut-il mieux ?",
   "silence": 4.0,
   "mots": [
@@ -3792,8 +2833,8 @@
   "entendu": "Troisième question, lire beaucoup de courant ou bien le comprendre, que vaut-il mieux ?"
  },
  {
-  "id": "t12p6",
-  "scene": 12,
+  "id": "t13p6",
+  "scene": 13,
   "texte": "Bien le comprendre.",
   "silence": 0.8,
   "mots": [
@@ -3825,8 +2866,8 @@
   "entendu": "bien le comprendre."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3878,8 +2919,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Choisis une seule de ces phrases, et apprends-la cette semaine.",
   "silence": 0.6,
   "mots": [
@@ -3951,8 +2992,8 @@
   "entendu": "Choisis une seule de ces phrases et apprends là cette semaine."
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "Et lis une page du Coran par jour, dans ta langue.",
   "silence": 0.6,
   "mots": [
@@ -4024,101 +3065,8 @@
   "entendu": "et lit une page du courant par jour dans ta langue."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon quarante-cinq, nous parlerons des maladies, des médicaments, et du mauvais œil.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.201,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.361,
-    "d": 0.2
-   },
-   {
-    "mot": "quarante",
-    "t": 0.611,
-    "d": 0.2
-   },
-   {
-    "mot": "cinq,",
-    "t": 0.861,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.741,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 1.801,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 2.301,
-    "d": 0.2
-   },
-   {
-    "mot": "maladies,",
-    "t": 2.421,
-    "d": 0.2
-   },
-   {
-    "mot": "des",
-    "t": 3.381,
-    "d": 0.2
-   },
-   {
-    "mot": "médicaments,",
-    "t": 3.481,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.121,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 4.601,
-    "d": 0.2
-   },
-   {
-    "mot": "mauvais",
-    "t": 4.721,
-    "d": 0.2
-   },
-   {
-    "mot": "œil.",
-    "t": 4.921,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    129153
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.381,
-  "entendu": "Dans la leçon 45, nous parlerons des maladies, des médicaments et du mauvais œil."
- },
- {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t14p4",
+  "scene": 14,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

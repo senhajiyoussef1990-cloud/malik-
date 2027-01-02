@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-sixième leçon.",
+  "texte": "Bienvenue dans cette trente-septième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.574,
+    "t": 0.614,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.754,
+    "t": 0.794,
     "d": 0.2
    },
    {
     "mot": "trente",
-    "t": 1.004,
+    "t": 1.044,
     "d": 0.2
    },
    {
-    "mot": "sixième",
-    "t": 1.254,
+    "mot": "septième",
+    "t": 1.294,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.674,
+    "t": 1.894,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    48823
+    58398
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.034,
-  "entendu": "Bienvenue dans cette 36ème leçon."
+  "duree": 2.433,
+  "entendu": "Bienvenue dans cette 37ème leçon."
  },
  {
   "id": "t01p0",
@@ -1301,8 +1301,8 @@
   "entendu": "Et tant que l'on est vivant, on peut changer d'avis."
  },
  {
-  "id": "t05p0",
-  "scene": 5,
+  "id": "t06p0",
+  "scene": 6,
   "texte": "Écris d'abord tes dettes. Ta famille pourra les rembourser.",
   "silence": 0.6,
   "mots": [
@@ -1369,8 +1369,8 @@
   "entendu": "écrit d'abord tes dettes. Ta famille pourra les rembourser."
  },
  {
-  "id": "t05p1",
-  "scene": 5,
+  "id": "t06p1",
+  "scene": 6,
   "texte": "Écris aussi les objets que l'on t'a confiés.",
   "silence": 0.6,
   "mots": [
@@ -1437,8 +1437,8 @@
   "entendu": "écrit aussi les objets que l'on t'a confié."
  },
  {
-  "id": "t05p2",
-  "scene": 5,
+  "id": "t06p2",
+  "scene": 6,
   "texte": "Et si tu es converti, écris que tu veux être enterré selon l'islam. Ta famille ne peut pas le deviner.",
   "silence": 0.9,
   "mots": [
@@ -1560,76 +1560,8 @@
   "entendu": "Et si tu es converti, écris que tu veux être enterré selon l'islam, ta famille ne peut pas le deviner."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Troisième partie. Quand un don est-il vraiment un don ?",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.041,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Quand",
-    "t": 1.361,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "don",
-    "t": 1.741,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.921,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.101,
-    "d": 0.2
-   },
-   {
-    "mot": "vraiment",
-    "t": 2.261,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.541,
-    "d": 0.2
-   },
-   {
-    "mot": "don",
-    "t": 2.801,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    73939
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.081,
-  "entendu": "Troisième partie, quand un don est-il vraiment un don ?"
- },
- {
-  "id": "t06p1",
-  "scene": 6,
+  "id": "t08p1",
+  "scene": 8,
   "texte": "Quand l'autre l'a reçu. Promettre, ce n'est pas encore donner.",
   "silence": 0.6,
   "mots": [
@@ -1711,126 +1643,8 @@
   "entendu": "Quand l'autre l'a reçu, promettre ce n'est pas encore donné."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "Et ce que tu as donné aux pauvres, tu ne le reprends pas. Tu ne le rachètes pas non plus.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 0.112,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 0.252,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.372,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.492,
-    "d": 0.2
-   },
-   {
-    "mot": "donné",
-    "t": 0.632,
-    "d": 0.2
-   },
-   {
-    "mot": "aux",
-    "t": 0.892,
-    "d": 0.2
-   },
-   {
-    "mot": "pauvres,",
-    "t": 1.072,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.852,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.072,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.232,
-    "d": 0.2
-   },
-   {
-    "mot": "reprends",
-    "t": 2.372,
-    "d": 0.2
-   },
-   {
-    "mot": "pas.",
-    "t": 2.952,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 4.012,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 4.252,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.392,
-    "d": 0.2
-   },
-   {
-    "mot": "rachètes",
-    "t": 4.532,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 4.972,
-    "d": 0.2
-   },
-   {
-    "mot": "non",
-    "t": 5.132,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 5.292,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    137088
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.712,
-  "entendu": "et ce que tu as donné aux pauvres, tu ne le reprends pas, tu ne le rachètes pas non plus."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
+  "id": "t09p0",
+  "scene": 9,
   "texte": "Un père ne donne pas tous ses biens à un seul de ses enfants.",
   "silence": 0.6,
   "mots": [
@@ -1917,8 +1731,8 @@
   "entendu": "Un père ne donne pas tous ces biens à un seul de ses enfants."
  },
  {
-  "id": "t07p1",
-  "scene": 7,
+  "id": "t09p1",
+  "scene": 9,
   "texte": "Les autres seraient tristes, et la famille serait divisée.",
   "silence": 0.6,
   "mots": [
@@ -1980,8 +1794,8 @@
   "entendu": "Les autres seraient tristes et la famille serait divisée."
  },
  {
-  "id": "t07p2",
-  "scene": 7,
+  "id": "t09p2",
+  "scene": 9,
   "texte": "Un petit cadeau à l'un d'eux, cela ne pose pas de problème.",
   "silence": 0.9,
   "mots": [
@@ -2068,8 +1882,8 @@
   "entendu": "Un petit cadeau à l'un d'eux, cela ne pose pas de problème."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
+  "id": "t10p0",
+  "scene": 10,
   "texte": "Il existe un don très spécial. Une personne possède une maison, et elle la bloque, pour toujours, pour une bonne cause.",
   "silence": 0.6,
   "mots": [
@@ -2191,8 +2005,8 @@
   "entendu": "Il existe un don très spécial, une personne possède une maison et elle la bloque pour toujours pour une bonne cause."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t10p1",
+  "scene": 10,
   "texte": "C'est الحُبُس.",
   "silence": 0.7,
   "mots": [
@@ -2229,8 +2043,8 @@
   "entendu": "C'est Al-Hobuz."
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t10p2",
+  "scene": 10,
   "texte": "On ne peut plus la vendre. Elle peut servir aux pauvres, à une école, ou à une mosquée.",
   "silence": 0.6,
   "mots": [
@@ -2337,8 +2151,8 @@
   "entendu": "on ne peut plus la vendre, elle peut servir au pauvre, à une école ou à une mosquée."
  },
  {
-  "id": "t08p3",
-  "scene": 8,
+  "id": "t10p3",
+  "scene": 10,
   "texte": "Beaucoup de mosquées anciennes vivent grâce à ces dons.",
   "silence": 0.9,
   "mots": [
@@ -2400,131 +2214,8 @@
   "entendu": "Beaucoup de mosquées anciennes vivent grâce à ces dons."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Quatrième partie. On t'a prêté un livre ? Tu le rends. Si tu l'as abîmé ou perdu, tu le remplaces.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.148,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.528,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.368,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 1.488,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.568,
-    "d": 0.2
-   },
-   {
-    "mot": "prêté",
-    "t": 1.628,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.888,
-    "d": 0.2
-   },
-   {
-    "mot": "livre",
-    "t": 1.988,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 2.668,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.708,
-    "d": 0.2
-   },
-   {
-    "mot": "rends.",
-    "t": 2.868,
-    "d": 0.2
-   },
-   {
-    "mot": "Si",
-    "t": 3.408,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.588,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 3.708,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 3.828,
-    "d": 0.2
-   },
-   {
-    "mot": "abîmé",
-    "t": 3.888,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 4.388,
-    "d": 0.2
-   },
-   {
-    "mot": "perdu,",
-    "t": 4.508,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 5.128,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 5.168,
-    "d": 0.2
-   },
-   {
-    "mot": "remplaces.",
-    "t": 5.308,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    142750
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.948,
-  "entendu": "Quatrième partie. On t'a prêté un livre ? Tu le rends. Si tu l'as abimé ou perdu, tu le remplaces."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "On te confie une chose à garder ? Tu la gardes, c'est tout.",
   "silence": 0.6,
   "mots": [
@@ -2606,8 +2297,8 @@
   "entendu": "On te confie une chose à garder, tu la gardes, c'est tout."
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "Tu ne t'en sers pas, et tu ne fais pas de commerce avec.",
   "silence": 0.9,
   "mots": [
@@ -2694,8 +2385,8 @@
   "entendu": "Tu ne t'en sers pas et tu ne fais pas de commerce avec."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Cinquième partie. Tu trouves un portefeuille par terre. Que fais-tu ?",
   "silence": 0.6,
   "mots": [
@@ -2767,8 +2458,8 @@
   "entendu": "Cinquième partie. Tu trouves un portefeuille par terre. Que fais-tu ?"
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "Tu cherches à qui il est, pendant un an, là où on a le plus de chances de retrouver cette personne.",
   "silence": 0.6,
   "mots": [
@@ -2890,8 +2581,8 @@
   "entendu": "Tu cherches à qui il est, pendant un an, là où on a le plus de chance de retrouver cette personne."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "Aujourd'hui, tu peux l'apporter aux objets trouvés, ou à la police.",
   "silence": 0.6,
   "mots": [
@@ -2973,131 +2664,8 @@
   "entendu": "Aujourd'hui, tu peux l'apporter aux objets trouvés ou à la police."
  },
  {
-  "id": "t10p3",
-  "scene": 10,
-  "texte": "Quand quelqu'un vient le chercher, tu lui demandes de le décrire. S'il le décrit bien, tu le lui rends.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "quelqu'",
-    "t": 0.112,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.312,
-    "d": 0.2
-   },
-   {
-    "mot": "vient",
-    "t": 0.512,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.692,
-    "d": 0.2
-   },
-   {
-    "mot": "chercher,",
-    "t": 0.832,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.792,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 1.852,
-    "d": 0.2
-   },
-   {
-    "mot": "demandes",
-    "t": 1.992,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.352,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.452,
-    "d": 0.2
-   },
-   {
-    "mot": "décrire.",
-    "t": 2.552,
-    "d": 0.2
-   },
-   {
-    "mot": "S'",
-    "t": 3.412,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 3.572,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.652,
-    "d": 0.2
-   },
-   {
-    "mot": "décrit",
-    "t": 3.812,
-    "d": 0.2
-   },
-   {
-    "mot": "bien,",
-    "t": 4.112,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.772,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.872,
-    "d": 0.2
-   },
-   {
-    "mot": "lui",
-    "t": 5.032,
-    "d": 0.2
-   },
-   {
-    "mot": "rends.",
-    "t": 5.172,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    131333
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.472,
-  "entendu": "Quand quelqu'un vient le chercher, tu lui demandes de le décrire. S'il le décrit bien, tu le lui rends."
- },
- {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Et si quelqu'un a pris une chose par la force ?",
   "silence": 0.6,
   "mots": [
@@ -3169,8 +2737,8 @@
   "entendu": "Et si quelqu'un a pris une chose par la force ?"
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Il doit la rendre. Si elle est abîmée ou perdue, il paie.",
   "silence": 0.6,
   "mots": [
@@ -3247,8 +2815,8 @@
   "entendu": "Il doit la rendre, si elle est abîmée ou perdue, il paie."
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "Demander pardon à Dieu ne suffit pas. Il faut aussi rendre ce que l'on a pris.",
   "silence": 0.9,
   "mots": [
@@ -3350,8 +2918,8 @@
   "entendu": "Demandez pardon à Dieu ne suffit pas, il faut aussi rendre ce que l'on a pris."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3388,8 +2956,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Première question. Par testament, quelle part de ses biens peut-on donner, au maximum ?",
   "silence": 4.0,
   "mots": [
@@ -3476,8 +3044,8 @@
   "entendu": "Première question, par testament, quelle part de ces biens peut-on donner au maximum ?"
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Un tiers.",
   "silence": 0.8,
   "mots": [
@@ -3504,8 +3072,8 @@
   "entendu": "un tiers."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
+  "id": "t15p3",
+  "scene": 15,
   "texte": "Deuxième question. Tu trouves un objet. Combien de temps cherches-tu à qui il est ?",
   "silence": 4.0,
   "mots": [
@@ -3597,8 +3165,8 @@
   "entendu": "2e question. Tu trouves un objet. Combien de temps cherches-tu à qui il est ?"
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Un an.",
   "silence": 0.8,
   "mots": [
@@ -3625,8 +3193,8 @@
   "entendu": "Ano."
  },
  {
-  "id": "t12p5",
-  "scene": 12,
+  "id": "t15p5",
+  "scene": 15,
   "texte": "Troisième question. Quand est-ce qu'un don est vraiment complet ?",
   "silence": 4.0,
   "mots": [
@@ -3698,8 +3266,8 @@
   "entendu": "Troisième question. Quand est-ce qu'un don est vraiment complet ?"
  },
  {
-  "id": "t12p6",
-  "scene": 12,
+  "id": "t15p6",
+  "scene": 15,
   "texte": "Quand l'autre l'a reçu.",
   "silence": 0.8,
   "mots": [
@@ -3746,8 +3314,8 @@
   "entendu": "quand l'autre l'a reçu."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3799,8 +3367,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "Prends une feuille, et écris la liste de tes dettes.",
   "silence": 0.6,
   "mots": [
@@ -3867,8 +3435,8 @@
   "entendu": "prend une feuille et écrit la liste de tes dettes."
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Regarde chez toi. Un objet n'est pas à toi ? Rends-le.",
   "silence": 0.6,
   "mots": [
@@ -3945,111 +3513,8 @@
   "entendu": "Regarde chez toi. Un objet n'est pas à toi, rend le."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon trente-sept, nous parlerons de la justice, et de la vie avec les voisins.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.321,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 0.571,
-    "d": 0.2
-   },
-   {
-    "mot": "sept,",
-    "t": 0.821,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.301,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 1.361,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.841,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.941,
-    "d": 0.2
-   },
-   {
-    "mot": "justice,",
-    "t": 2.061,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.401,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.181,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.301,
-    "d": 0.2
-   },
-   {
-    "mot": "vie",
-    "t": 3.421,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 3.621,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.841,
-    "d": 0.2
-   },
-   {
-    "mot": "voisins.",
-    "t": 4.061,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    108034
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.501,
-  "entendu": "Dans la leçon 37, nous parlerons de la justice et de la vie avec les voisins."
- },
- {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t16p4",
+  "scene": 16,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

@@ -45,32 +45,37 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette seizième leçon.",
+  "texte": "Bienvenue dans cette dix-septième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.024,
+    "t": 0.112,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.464,
+    "t": 0.572,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.624,
+    "t": 0.732,
     "d": 0.2
    },
    {
-    "mot": "seizième",
-    "t": 0.874,
+    "mot": "dix",
+    "t": 0.982,
+    "d": 0.2
+   },
+   {
+    "mot": "septième",
+    "t": 1.232,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.224,
+    "t": 1.512,
     "d": 0.2
    }
   ],
@@ -78,12 +83,12 @@
    [
     false,
     0,
-    38009
+    46858
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.584,
-  "entendu": "Bienvenue dans cette 16ème leçon."
+  "duree": 1.952,
+  "entendu": "Bienvenue dans cette 17ème leçon."
  },
  {
   "id": "t01p0",
@@ -1372,82 +1377,42 @@
  {
   "id": "t05p0",
   "scene": 5,
-  "texte": "Troisième partie. Où se placer ? Regarde le dessin : on voit le groupe d'en haut.",
-  "silence": 0.6,
+  "texte": "Et le Coran, faut-il le réciter ?",
+  "silence": 0.5,
   "mots": [
    {
-    "mot": "Troisième",
-    "t": 0.081,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.441,
-    "d": 0.2
-   },
-   {
-    "mot": "Où",
-    "t": 1.541,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "placer",
-    "t": 1.781,
-    "d": 0.2
-   },
-   {
-    "mot": "Regarde",
-    "t": 2.621,
+    "mot": "Et",
+    "t": 0.0,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 3.141,
+    "t": 0.128,
     "d": 0.2
    },
    {
-    "mot": "dessin",
-    "t": 3.301,
+    "mot": "Coran,",
+    "t": 0.378,
     "d": 0.2
    },
    {
-    "mot": "on",
-    "t": 4.101,
+    "mot": "faut",
+    "t": 0.948,
     "d": 0.2
    },
    {
-    "mot": "voit",
-    "t": 4.181,
+    "mot": "il",
+    "t": 1.208,
     "d": 0.2
    },
    {
     "mot": "le",
-    "t": 4.361,
+    "t": 1.428,
     "d": 0.2
    },
    {
-    "mot": "groupe",
-    "t": 4.501,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 4.741,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 4.901,
-    "d": 0.2
-   },
-   {
-    "mot": "haut.",
-    "t": 4.981,
+    "mot": "réciter",
+    "t": 1.588,
     "d": 0.2
    }
   ],
@@ -1455,16 +1420,1121 @@
    [
     false,
     0,
-    126622
+    53002
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.276,
-  "entendu": "troisième partie. Où se placer, regarde le dessin. On voit le groupe d'en haut."
+  "duree": 2.208,
+  "entendu": "Et le Coran, faut-il le réciter ?"
  },
  {
   "id": "t05p1",
   "scene": 5,
+  "texte": "Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 0.252,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 0.492,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.932,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 1.052,
+    "d": 0.2
+   },
+   {
+    "mot": "basse,",
+    "t": 1.172,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 1.772,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.852,
+    "d": 0.2
+   },
+   {
+    "mot": "midi,",
+    "t": 1.952,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.652,
+    "d": 0.2
+   },
+   {
+    "mot": "récites",
+    "t": 2.752,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 3.172,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.432,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 3.912,
+    "d": 0.2
+   },
+   {
+    "mot": "basse.",
+    "t": 4.052,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111513
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.646,
+  "entendu": "Quand l'imam récite à voix basse, comme à midi, tu récites aussi à voix basse."
+ },
+ {
+  "id": "t05p2",
+  "scene": 5,
+  "texte": "Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.138,
+    "d": 0.2
+   },
+   {
+    "mot": "récite",
+    "t": 0.318,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "voix",
+    "t": 0.858,
+    "d": 0.2
+   },
+   {
+    "mot": "haute,",
+    "t": 1.018,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 1.798,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.858,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.978,
+    "d": 0.2
+   },
+   {
+    "mot": "aube,",
+    "t": 2.118,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.618,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.658,
+    "d": 0.2
+   },
+   {
+    "mot": "récites",
+    "t": 2.778,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 3.098,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.058,
+    "d": 0.2
+   },
+   {
+    "mot": "écoutes.",
+    "t": 4.118,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    111314
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.638,
+  "entendu": "Quand il récite à voix haute, comme à l'aube, tu ne récites pas, tu écoutes."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.204,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 0.324,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 0.524,
+    "d": 0.2
+   },
+   {
+    "mot": "moins",
+    "t": 0.644,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.824,
+    "d": 0.2
+   },
+   {
+    "mot": "tour",
+    "t": 1.044,
+    "d": 0.2
+   },
+   {
+    "mot": "complet",
+    "t": 1.204,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.584,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.864,
+    "d": 0.2
+   },
+   {
+    "mot": "imam,",
+    "t": 2.044,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.744,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 2.804,
+    "d": 0.2
+   },
+   {
+    "mot": "eu",
+    "t": 2.924,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.004,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 3.124,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.524,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe.",
+    "t": 3.644,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    98690
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.112,
+  "entendu": "Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Entre dans la prière, et suis l'imam là où il en est.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Entre",
+    "t": 0.029,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.349,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.469,
+    "d": 0.2
+   },
+   {
+    "mot": "prière,",
+    "t": 0.609,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.269,
+    "d": 0.2
+   },
+   {
+    "mot": "suis",
+    "t": 1.949,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.129,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 2.379,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 2.609,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 2.789,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.949,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 3.069,
+    "d": 0.2
+   },
+   {
+    "mot": "est.",
+    "t": 3.209,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84363
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.515,
+  "entendu": "entre dans la prière et suit l'Immam là où il en est."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 0.292,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.512,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.772,
+    "d": 0.2
+   },
+   {
+    "mot": "salut,",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "toi,",
+    "t": 1.612,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 2.172,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 2.272,
+    "d": 0.2
+   },
+   {
+    "mot": "salues",
+    "t": 2.352,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.672,
+    "d": 0.2
+   },
+   {
+    "mot": "encore.",
+    "t": 2.812,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.852,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 3.992,
+    "d": 0.2
+   },
+   {
+    "mot": "lèves,",
+    "t": 4.192,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.552,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.952,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 5.112,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.292,
+    "d": 0.2
+   },
+   {
+    "mot": "tours",
+    "t": 5.412,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.692,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 5.872,
+    "d": 0.2
+   },
+   {
+    "mot": "manquent.",
+    "t": 5.992,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    156290
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.512,
+  "entendu": "Quand l'IMAM fait le salut, toi tu ne salues pas encore, tu te lèves et tu fais les tours qui te manquent."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple.",
+    "t": 0.19,
+    "d": 0.2
+   },
+   {
+    "mot": "À",
+    "t": 1.15,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.31,
+    "d": 0.2
+   },
+   {
+    "mot": "aube,",
+    "t": 1.43,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.19,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 2.23,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.35,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 2.39,
+    "d": 0.2
+   },
+   {
+    "mot": "tours.",
+    "t": 2.57,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 3.31,
+    "d": 0.2
+   },
+   {
+    "mot": "arrives,",
+    "t": 3.35,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 3.59,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.25,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 4.33,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 4.59,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.03,
+    "d": 0.2
+   },
+   {
+    "mot": "second.",
+    "t": 5.23,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    144728
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.03,
+  "entendu": "Un exemple, à l'aube, il y a deux tours, tu arrives et l'imam commence le second."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.383,
+    "d": 0.2
+   },
+   {
+    "mot": "tour",
+    "t": 0.603,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.843,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 1.043,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.143,
+    "d": 0.2
+   },
+   {
+    "mot": "salue.",
+    "t": 2.283,
+    "d": 0.2
+   },
+   {
+    "mot": "Toi,",
+    "t": 3.483,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.783,
+    "d": 0.2
+   },
+   {
+    "mot": "te",
+    "t": 4.063,
+    "d": 0.2
+   },
+   {
+    "mot": "lèves,",
+    "t": 4.243,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 4.983,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 5.103,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.263,
+    "d": 0.2
+   },
+   {
+    "mot": "tour",
+    "t": 5.383,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.643,
+    "d": 0.2
+   },
+   {
+    "mot": "manque,",
+    "t": 5.823,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 6.563,
+    "d": 0.2
+   },
+   {
+    "mot": "t'",
+    "t": 6.643,
+    "d": 0.2
+   },
+   {
+    "mot": "assois,",
+    "t": 6.783,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 7.523,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 7.703,
+    "d": 0.2
+   },
+   {
+    "mot": "salues",
+    "t": 7.823,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 8.203,
+    "d": 0.2
+   },
+   {
+    "mot": "ton",
+    "t": 8.303,
+    "d": 0.2
+   },
+   {
+    "mot": "tour.",
+    "t": 8.443,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    216545
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 9.023,
+  "entendu": "Tu fais ce tour avec lui, il salue, toi tu te lèves, tu fais le tour qui manque, tu t'assois et tu salues à ton tour."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "tour,",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.866,
+    "d": 0.2
+   },
+   {
+    "mot": "récites",
+    "t": 0.906,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 1.306,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.526,
+    "d": 0.2
+   },
+   {
+    "mot": "imam",
+    "t": 1.666,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.866,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.046,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.106,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.846,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 2.926,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate,",
+    "t": 3.226,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 3.986,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 4.266,
+    "d": 0.2
+   },
+   {
+    "mot": "autre.",
+    "t": 4.586,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120318
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.013,
+  "entendu": "Dans ce tour, tu récites comme l'Imam l'a fait, la première sourate, puis une autre."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite.",
+  "silence": 0.7,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "prié",
+    "t": 0.282,
+    "d": 0.2
+   },
+   {
+    "mot": "seul,",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 1.322,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.562,
+    "d": 0.2
+   },
+   {
+    "mot": "trouves",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "groupe",
+    "t": 2.122,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.342,
+    "d": 0.2
+   },
+   {
+    "mot": "prie",
+    "t": 2.592,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.762,
+    "d": 0.2
+   },
+   {
+    "mot": "même",
+    "t": 2.862,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 3.042,
+    "d": 0.2
+   },
+   {
+    "mot": "Tu",
+    "t": 4.062,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 4.182,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.342,
+    "d": 0.2
+   },
+   {
+    "mot": "refaire",
+    "t": 4.442,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 4.762,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 4.942,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 5.242,
+    "d": 0.2
+   },
+   {
+    "mot": "gagner",
+    "t": 5.782,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 6.042,
+    "d": 0.2
+   },
+   {
+    "mot": "mérite.",
+    "t": 6.242,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    163986
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.833,
+  "entendu": "Tu as prié seul, puis tu trouves un groupe qui prit la même prière. Tu peux la refaire avec lui pour gagner ce mérite."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Une",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "seule",
+    "t": 0.173,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.493,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.653,
+    "d": 0.2
+   },
+   {
+    "mot": "refait",
+    "t": 0.833,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.113,
+    "d": 0.2
+   },
+   {
+    "mot": "celle",
+    "t": 1.873,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.373,
+    "d": 0.2
+   },
+   {
+    "mot": "coucher",
+    "t": 2.533,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.913,
+    "d": 0.2
+   },
+   {
+    "mot": "soleil,",
+    "t": 3.073,
+    "d": 0.2
+   },
+   {
+    "mot": "المَغْرِب",
+    "t": 4.066,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90372
+   ],
+   [
+    true,
+    97572,
+    117087
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.879,
+  "entendu": "Une seule ne se refait pas. Celle du coucher du soleil. Almarum."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
   "texte": "Un homme seul avec l'imam se met à sa droite.",
   "silence": 0.9,
   "mots": [
@@ -1536,8 +2606,8 @@
   "entendu": "Un homme seul avec l'Imam se met à sa droite."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
+  "id": "t11p0",
+  "scene": 11,
   "texte": "S'il y a deux hommes, ou plus, ils se mettent en ligne derrière l'imam.",
   "silence": 0.6,
   "mots": [
@@ -1634,8 +2704,8 @@
   "entendu": "S'il y a deux hommes ou plus, ils se mettent en ligne derrière l'Imam."
  },
  {
-  "id": "t06p1",
-  "scene": 6,
+  "id": "t11p1",
+  "scene": 11,
   "texte": "C'est ce que tu verras à la mosquée.",
   "silence": 0.9,
   "mots": [
@@ -1697,8 +2767,8 @@
   "entendu": "C'est ce que tu verras à la mosquée."
  },
  {
-  "id": "t07p0",
-  "scene": 7,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Avec l'imam, il y a un homme et une femme ? L'homme se met à droite de l'imam, et la femme derrière eux.",
   "silence": 0.7,
   "mots": [
@@ -1840,8 +2910,8 @@
   "entendu": "Avec l'Imam, il y a un homme et une femme, l'homme se met à droite de l'Imam et la femme derrière eux."
  },
  {
-  "id": "t07p1",
-  "scene": 7,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "Et à la maison ?",
   "silence": 0.4,
   "mots": [
@@ -1878,8 +2948,8 @@
   "entendu": "et à la maison."
  },
  {
-  "id": "t07p2",
-  "scene": 7,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "Quand un homme prie avec sa femme, elle se place derrière lui.",
   "silence": 0.9,
   "mots": [
@@ -1956,8 +3026,8 @@
   "entendu": "Quand un homme, pris avec sa femme, elle se place derrière lui."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Un enfant peut prier à côté d'un homme, tous les deux derrière l'imam.",
   "silence": 0.6,
   "mots": [
@@ -2049,8 +3119,8 @@
   "entendu": "Un enfant peut prier à côté d'un homme tous les deux derrière l'Imam."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "Il faut seulement qu'il comprenne ce qu'il fait, et qu'il reste à sa place jusqu'à la fin.",
   "silence": 0.9,
   "mots": [
@@ -2172,111 +3242,8 @@
   "entendu": "Il faut seulement qu'il comprenne ce qu'il fait et qu'il reste à sa place jusqu'à la fin."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Quatrième partie. Pour bien prier en groupe, retiens une seule règle : l'imam d'abord, toi ensuite.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.474,
-    "d": 0.2
-   },
-   {
-    "mot": "Pour",
-    "t": 1.354,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 1.434,
-    "d": 0.2
-   },
-   {
-    "mot": "prier",
-    "t": 1.634,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 1.974,
-    "d": 0.2
-   },
-   {
-    "mot": "groupe,",
-    "t": 2.094,
-    "d": 0.2
-   },
-   {
-    "mot": "retiens",
-    "t": 2.634,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.914,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 3.054,
-    "d": 0.2
-   },
-   {
-    "mot": "règle",
-    "t": 3.234,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.054,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 4.154,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 4.334,
-    "d": 0.2
-   },
-   {
-    "mot": "abord,",
-    "t": 4.454,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 5.094,
-    "d": 0.2
-   },
-   {
-    "mot": "ensuite.",
-    "t": 5.254,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    147057
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.127,
-  "entendu": "Quatrième partie. Pour bien prier en groupe, retiens une seule règle. L'imam d'abord, toi ensuite."
- },
- {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "Il s'incline, puis tu t'inclines. Il se relève, puis tu te relèves. Jamais avant lui.",
   "silence": 0.6,
   "mots": [
@@ -2378,8 +3345,8 @@
   "entendu": "Il s'incline, puis tu t'inclines, il se relève, puis tu te relèves, jamais avant lui."
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Tu ne fais pas la course avec lui. Tu le suis, tranquillement.",
   "silence": 0.9,
   "mots": [
@@ -2456,8 +3423,8 @@
   "entendu": "Tu ne fais pas la course avec lui, tu le suis, tranquillement."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
+  "id": "t17p0",
+  "scene": 17,
   "texte": "À trois moments, fais bien attention d'attendre.",
   "silence": 0.5,
   "mots": [
@@ -2514,8 +3481,8 @@
   "entendu": "À trois moments, fais bien attention d'attendre."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t17p1",
+  "scene": 17,
   "texte": "Au début : l'imam dit اللَّهُ أَكْبَرُ, puis tu le dis.",
   "silence": 0.7,
   "mots": [
@@ -2597,8 +3564,8 @@
   "entendu": "Au début, l'Immam dit « Allahu akbar » puis tu le dis."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t17p2",
+  "scene": 17,
   "texte": "Au milieu : il se lève après deux tours. Quand il est debout, tu te lèves.",
   "silence": 0.7,
   "mots": [
@@ -2690,8 +3657,8 @@
   "entendu": "Au milieu, il se lève après deux tours, quand il est debout, tu te lèves."
  },
  {
-  "id": "t10p3",
-  "scene": 10,
+  "id": "t17p3",
+  "scene": 17,
   "texte": "À la fin : il fait le salut, puis tu fais le tien.",
   "silence": 0.9,
   "mots": [
@@ -2768,460 +3735,10 @@
   "entendu": "À la fin, il fait le salut, puis tu fais le tiens."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
-  "texte": "Et le Coran, faut-il le réciter ?",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.128,
-    "d": 0.2
-   },
-   {
-    "mot": "Coran,",
-    "t": 0.378,
-    "d": 0.2
-   },
-   {
-    "mot": "faut",
-    "t": 0.948,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 1.208,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.428,
-    "d": 0.2
-   },
-   {
-    "mot": "réciter",
-    "t": 1.588,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    53002
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.208,
-  "entendu": "Et le Coran, faut-il le réciter ?"
- },
- {
-  "id": "t11p1",
-  "scene": 11,
-  "texte": "Quand l'imam récite à voix basse, comme à midi, tu récites aussi, à voix basse.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.132,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 0.252,
-    "d": 0.2
-   },
-   {
-    "mot": "récite",
-    "t": 0.492,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.932,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 1.052,
-    "d": 0.2
-   },
-   {
-    "mot": "basse,",
-    "t": 1.172,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 1.772,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.852,
-    "d": 0.2
-   },
-   {
-    "mot": "midi,",
-    "t": 1.952,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.652,
-    "d": 0.2
-   },
-   {
-    "mot": "récites",
-    "t": 2.752,
-    "d": 0.2
-   },
-   {
-    "mot": "aussi,",
-    "t": 3.172,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.432,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 3.912,
-    "d": 0.2
-   },
-   {
-    "mot": "basse.",
-    "t": 4.052,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    111513
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.646,
-  "entendu": "Quand l'imam récite à voix basse, comme à midi, tu récites aussi à voix basse."
- },
- {
-  "id": "t11p2",
-  "scene": 11,
-  "texte": "Quand il récite à voix haute, comme à l'aube, tu ne récites pas. Tu écoutes.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.138,
-    "d": 0.2
-   },
-   {
-    "mot": "récite",
-    "t": 0.318,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.738,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 0.858,
-    "d": 0.2
-   },
-   {
-    "mot": "haute,",
-    "t": 1.018,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 1.798,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.858,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.978,
-    "d": 0.2
-   },
-   {
-    "mot": "aube,",
-    "t": 2.118,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.618,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.658,
-    "d": 0.2
-   },
-   {
-    "mot": "récites",
-    "t": 2.778,
-    "d": 0.2
-   },
-   {
-    "mot": "pas.",
-    "t": 3.098,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 4.058,
-    "d": 0.2
-   },
-   {
-    "mot": "écoutes.",
-    "t": 4.118,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    111314
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.638,
-  "entendu": "Quand il récite à voix haute, comme à l'aube, tu ne récites pas, tu écoutes."
- },
- {
-  "id": "t12p0",
-  "scene": 12,
-  "texte": "Tout le monde peut se tromper.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Tout",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.146,
-    "d": 0.2
-   },
-   {
-    "mot": "monde",
-    "t": 0.286,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.586,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.826,
-    "d": 0.2
-   },
-   {
-    "mot": "tromper.",
-    "t": 0.986,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    37587
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.566,
-  "entendu": "Tout le monde peut se tromper."
- },
- {
-  "id": "t12p1",
-  "scene": 12,
-  "texte": "Si l'imam oublie quelque chose, et qu'il se prosterne pour le réparer, tu te prosternes avec lui, même si toi, tu n'as rien oublié.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.208,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "oublie",
-    "t": 0.588,
-    "d": 0.2
-   },
-   {
-    "mot": "quelque",
-    "t": 0.908,
-    "d": 0.2
-   },
-   {
-    "mot": "chose,",
-    "t": 1.028,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.548,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 2.168,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.288,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 2.348,
-    "d": 0.2
-   },
-   {
-    "mot": "prosterne",
-    "t": 2.528,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.068,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.228,
-    "d": 0.2
-   },
-   {
-    "mot": "réparer,",
-    "t": 3.368,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.308,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 4.368,
-    "d": 0.2
-   },
-   {
-    "mot": "prosternes",
-    "t": 4.548,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 4.968,
-    "d": 0.2
-   },
-   {
-    "mot": "lui,",
-    "t": 5.108,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 5.868,
-    "d": 0.2
-   },
-   {
-    "mot": "si",
-    "t": 6.068,
-    "d": 0.2
-   },
-   {
-    "mot": "toi,",
-    "t": 6.288,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 7.088,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 7.148,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 7.288,
-    "d": 0.2
-   },
-   {
-    "mot": "rien",
-    "t": 7.308,
-    "d": 0.2
-   },
-   {
-    "mot": "oublié.",
-    "t": 7.508,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    196686
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 8.195,
-  "entendu": "Si l'IMAM oublie quelque chose et qu'il se prosterne pour le réparer, tu te prosternes avec lui, même si toi, tu n'as rien oublié."
- },
- {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t18p0",
+  "scene": 18,
   "texte": "Si c'est toi qui fais un petit oubli, ne t'inquiète pas : l'imam le porte pour toi.",
-  "silence": 0.7,
+  "silence": 0.6,
   "mots": [
    {
     "mot": "Si",
@@ -3331,8 +3848,8 @@
   "entendu": "Si c'est toi qui fais un petit oublie, ne t'inquiète pas, l'Imam le porte pour toi."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
+  "id": "t18p1",
+  "scene": 18,
   "texte": "Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même : chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin, et l'intention.",
   "silence": 0.9,
   "mots": [
@@ -3519,985 +4036,8 @@
   "entendu": "Mais il ne porte pas tout. Il reste cinq choses que tu dois faire toi-même. Chaque tour, chaque prosternation, la phrase qui ouvre la prière, le salut de la fin et l'intention."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
-  "texte": "Cinquième partie. La prière a déjà commencé, et tu arrives.",
-  "silence": 0.5,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.542,
-    "d": 0.2
-   },
-   {
-    "mot": "La",
-    "t": 1.502,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 1.742,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.142,
-    "d": 0.2
-   },
-   {
-    "mot": "déjà",
-    "t": 2.242,
-    "d": 0.2
-   },
-   {
-    "mot": "commencé,",
-    "t": 2.402,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.962,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.562,
-    "d": 0.2
-   },
-   {
-    "mot": "arrives.",
-    "t": 3.702,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    99882
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.162,
-  "entendu": "Cinquième partie. La prière a déjà commencé et tu arrives."
- },
- {
-  "id": "t13p1",
-  "scene": 13,
-  "texte": "Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.204,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 0.324,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 0.524,
-    "d": 0.2
-   },
-   {
-    "mot": "moins",
-    "t": 0.644,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.824,
-    "d": 0.2
-   },
-   {
-    "mot": "tour",
-    "t": 1.044,
-    "d": 0.2
-   },
-   {
-    "mot": "complet",
-    "t": 1.204,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 1.584,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.864,
-    "d": 0.2
-   },
-   {
-    "mot": "imam,",
-    "t": 2.044,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.744,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 2.804,
-    "d": 0.2
-   },
-   {
-    "mot": "eu",
-    "t": 2.924,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.004,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 3.124,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 3.524,
-    "d": 0.2
-   },
-   {
-    "mot": "groupe.",
-    "t": 3.644,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    98690
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.112,
-  "entendu": "Si tu fais au moins un tour complet avec l'imam, tu as eu la prière en groupe."
- },
- {
-  "id": "t13p2",
-  "scene": 13,
-  "texte": "Entre dans la prière, et suis l'imam là où il en est.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Entre",
-    "t": 0.029,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 0.349,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.469,
-    "d": 0.2
-   },
-   {
-    "mot": "prière,",
-    "t": 0.609,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 1.269,
-    "d": 0.2
-   },
-   {
-    "mot": "suis",
-    "t": 1.949,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.129,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 2.379,
-    "d": 0.2
-   },
-   {
-    "mot": "là",
-    "t": 2.609,
-    "d": 0.2
-   },
-   {
-    "mot": "où",
-    "t": 2.789,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.949,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 3.069,
-    "d": 0.2
-   },
-   {
-    "mot": "est.",
-    "t": 3.209,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    84363
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.515,
-  "entendu": "entre dans la prière et suit l'Immam là où il en est."
- },
- {
-  "id": "t14p0",
-  "scene": 14,
-  "texte": "Quand l'imam fait le salut, toi, tu ne salues pas encore. Tu te lèves, et tu fais les tours qui te manquent.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Quand",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.132,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 0.292,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.512,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.772,
-    "d": 0.2
-   },
-   {
-    "mot": "salut,",
-    "t": 0.892,
-    "d": 0.2
-   },
-   {
-    "mot": "toi,",
-    "t": 1.612,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 2.172,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.272,
-    "d": 0.2
-   },
-   {
-    "mot": "salues",
-    "t": 2.352,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.672,
-    "d": 0.2
-   },
-   {
-    "mot": "encore.",
-    "t": 2.812,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 3.852,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 3.992,
-    "d": 0.2
-   },
-   {
-    "mot": "lèves,",
-    "t": 4.192,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.552,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.952,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 5.112,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 5.292,
-    "d": 0.2
-   },
-   {
-    "mot": "tours",
-    "t": 5.412,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 5.692,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 5.872,
-    "d": 0.2
-   },
-   {
-    "mot": "manquent.",
-    "t": 5.992,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    156290
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.512,
-  "entendu": "Quand l'IMAM fait le salut, toi tu ne salues pas encore, tu te lèves et tu fais les tours qui te manquent."
- },
- {
-  "id": "t14p1",
-  "scene": 14,
-  "texte": "Un exemple. À l'aube, il y a deux tours. Tu arrives, et l'imam commence le second.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Un",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "exemple.",
-    "t": 0.19,
-    "d": 0.2
-   },
-   {
-    "mot": "À",
-    "t": 1.15,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.31,
-    "d": 0.2
-   },
-   {
-    "mot": "aube,",
-    "t": 1.43,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.19,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 2.23,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.35,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 2.39,
-    "d": 0.2
-   },
-   {
-    "mot": "tours.",
-    "t": 2.57,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 3.31,
-    "d": 0.2
-   },
-   {
-    "mot": "arrives,",
-    "t": 3.35,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.59,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.25,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 4.33,
-    "d": 0.2
-   },
-   {
-    "mot": "commence",
-    "t": 4.59,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 5.03,
-    "d": 0.2
-   },
-   {
-    "mot": "second.",
-    "t": 5.23,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    144728
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.03,
-  "entendu": "Un exemple, à l'aube, il y a deux tours, tu arrives et l'imam commence le second."
- },
- {
-  "id": "t14p2",
-  "scene": 14,
-  "texte": "Tu fais ce tour avec lui. Il salue. Toi, tu te lèves, tu fais le tour qui manque, tu t'assois, et tu salues à ton tour.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 0.143,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 0.383,
-    "d": 0.2
-   },
-   {
-    "mot": "tour",
-    "t": 0.603,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 0.843,
-    "d": 0.2
-   },
-   {
-    "mot": "lui.",
-    "t": 1.043,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 2.143,
-    "d": 0.2
-   },
-   {
-    "mot": "salue.",
-    "t": 2.283,
-    "d": 0.2
-   },
-   {
-    "mot": "Toi,",
-    "t": 3.483,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.783,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 4.063,
-    "d": 0.2
-   },
-   {
-    "mot": "lèves,",
-    "t": 4.243,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 4.983,
-    "d": 0.2
-   },
-   {
-    "mot": "fais",
-    "t": 5.103,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 5.263,
-    "d": 0.2
-   },
-   {
-    "mot": "tour",
-    "t": 5.383,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 5.643,
-    "d": 0.2
-   },
-   {
-    "mot": "manque,",
-    "t": 5.823,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 6.563,
-    "d": 0.2
-   },
-   {
-    "mot": "t'",
-    "t": 6.643,
-    "d": 0.2
-   },
-   {
-    "mot": "assois,",
-    "t": 6.783,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 7.523,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 7.703,
-    "d": 0.2
-   },
-   {
-    "mot": "salues",
-    "t": 7.823,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 8.203,
-    "d": 0.2
-   },
-   {
-    "mot": "ton",
-    "t": 8.303,
-    "d": 0.2
-   },
-   {
-    "mot": "tour.",
-    "t": 8.443,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    216545
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 9.023,
-  "entendu": "Tu fais ce tour avec lui, il salue, toi tu te lèves, tu fais le tour qui manque, tu t'assois et tu salues à ton tour."
- },
- {
-  "id": "t14p3",
-  "scene": 14,
-  "texte": "Dans ce tour, tu récites comme l'imam l'a fait : la première sourate, puis une autre.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 0.166,
-    "d": 0.2
-   },
-   {
-    "mot": "tour,",
-    "t": 0.366,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.866,
-    "d": 0.2
-   },
-   {
-    "mot": "récites",
-    "t": 0.906,
-    "d": 0.2
-   },
-   {
-    "mot": "comme",
-    "t": 1.306,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.526,
-    "d": 0.2
-   },
-   {
-    "mot": "imam",
-    "t": 1.666,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.866,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 2.046,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 2.106,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.846,
-    "d": 0.2
-   },
-   {
-    "mot": "première",
-    "t": 2.926,
-    "d": 0.2
-   },
-   {
-    "mot": "sourate,",
-    "t": 3.226,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 3.986,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 4.266,
-    "d": 0.2
-   },
-   {
-    "mot": "autre.",
-    "t": 4.586,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    120318
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.013,
-  "entendu": "Dans ce tour, tu récites comme l'Imam l'a fait, la première sourate, puis une autre."
- },
- {
-  "id": "t15p0",
-  "scene": 15,
-  "texte": "Tu as prié seul, puis tu trouves un groupe qui prie la même prière ? Tu peux la refaire avec lui, pour gagner ce mérite.",
-  "silence": 0.7,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "prié",
-    "t": 0.282,
-    "d": 0.2
-   },
-   {
-    "mot": "seul,",
-    "t": 0.642,
-    "d": 0.2
-   },
-   {
-    "mot": "puis",
-    "t": 1.322,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.562,
-    "d": 0.2
-   },
-   {
-    "mot": "trouves",
-    "t": 1.722,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.022,
-    "d": 0.2
-   },
-   {
-    "mot": "groupe",
-    "t": 2.122,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.342,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 2.592,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.762,
-    "d": 0.2
-   },
-   {
-    "mot": "même",
-    "t": 2.862,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 3.042,
-    "d": 0.2
-   },
-   {
-    "mot": "Tu",
-    "t": 4.062,
-    "d": 0.2
-   },
-   {
-    "mot": "peux",
-    "t": 4.182,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.342,
-    "d": 0.2
-   },
-   {
-    "mot": "refaire",
-    "t": 4.442,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 4.762,
-    "d": 0.2
-   },
-   {
-    "mot": "lui,",
-    "t": 4.942,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 5.242,
-    "d": 0.2
-   },
-   {
-    "mot": "gagner",
-    "t": 5.782,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 6.042,
-    "d": 0.2
-   },
-   {
-    "mot": "mérite.",
-    "t": 6.242,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    163986
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.833,
-  "entendu": "Tu as prié seul, puis tu trouves un groupe qui prit la même prière. Tu peux la refaire avec lui pour gagner ce mérite."
- },
- {
-  "id": "t15p1",
-  "scene": 15,
-  "texte": "Une seule ne se refait pas : celle du coucher du soleil, المَغْرِب.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Une",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "seule",
-    "t": 0.173,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 0.493,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.653,
-    "d": 0.2
-   },
-   {
-    "mot": "refait",
-    "t": 0.833,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.113,
-    "d": 0.2
-   },
-   {
-    "mot": "celle",
-    "t": 1.873,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.373,
-    "d": 0.2
-   },
-   {
-    "mot": "coucher",
-    "t": 2.533,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.913,
-    "d": 0.2
-   },
-   {
-    "mot": "soleil,",
-    "t": 3.073,
-    "d": 0.2
-   },
-   {
-    "mot": "المَغْرِب",
-    "t": 4.066,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    90372
-   ],
-   [
-    true,
-    97572,
-    117087
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.879,
-  "entendu": "Une seule ne se refait pas. Celle du coucher du soleil. Almarum."
- },
- {
-  "id": "t16p0",
-  "scene": 16,
+  "id": "t20p0",
+  "scene": 20,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -4534,8 +4074,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t16p1",
-  "scene": 16,
+  "id": "t20p1",
+  "scene": 20,
   "texte": "Première question. Un homme est seul avec l'imam. De quel côté se met-il ?",
   "silence": 4.0,
   "mots": [
@@ -4627,8 +4167,8 @@
   "entendu": "Première question. Un homme est seul avec l'imam. De quel côté se met-il ?"
  },
  {
-  "id": "t16p2",
-  "scene": 16,
+  "id": "t20p2",
+  "scene": 20,
   "texte": "À sa droite.",
   "silence": 0.8,
   "mots": [
@@ -4660,8 +4200,8 @@
   "entendu": "à sa droite."
  },
  {
-  "id": "t16p3",
-  "scene": 16,
+  "id": "t20p3",
+  "scene": 20,
   "texte": "Deuxième question. L'imam récite à voix haute. Que fais-tu ?",
   "silence": 4.0,
   "mots": [
@@ -4733,8 +4273,8 @@
   "entendu": "Deuxième question, l'IMAM récite à voix haute. Que fais-tu ?"
  },
  {
-  "id": "t16p4",
-  "scene": 16,
+  "id": "t20p4",
+  "scene": 20,
   "texte": "Tu écoutes.",
   "silence": 0.8,
   "mots": [
@@ -4761,8 +4301,8 @@
   "entendu": "Tu écoutes."
  },
  {
-  "id": "t16p5",
-  "scene": 16,
+  "id": "t20p5",
+  "scene": 20,
   "texte": "Troisième question. Peut-on relever la tête avant l'imam ?",
   "silence": 4.0,
   "mots": [
@@ -4829,8 +4369,8 @@
   "entendu": "Troisième question. Peut-on relever la tête avant l'imam ?"
  },
  {
-  "id": "t16p6",
-  "scene": 16,
+  "id": "t20p6",
+  "scene": 20,
   "texte": "Non, jamais.",
   "silence": 0.9,
   "mots": [
@@ -4857,8 +4397,8 @@
   "entendu": "Non. Jamais."
  },
  {
-  "id": "t17p0",
-  "scene": 17,
+  "id": "t21p0",
+  "scene": 21,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -4910,8 +4450,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t17p1",
-  "scene": 17,
+  "id": "t21p1",
+  "scene": 21,
   "texte": "Essaie de prier une fois en groupe, à la mosquée ou en famille.",
   "silence": 0.5,
   "mots": [
@@ -4993,8 +4533,8 @@
   "entendu": "Essaye de prier une fois en groupe, à la mosquée ou en famille."
  },
  {
-  "id": "t17p2",
-  "scene": 17,
+  "id": "t21p2",
+  "scene": 21,
   "texte": "Et entraîne-toi à attendre l'imam avant chaque geste.",
   "silence": 0.6,
   "mots": [
@@ -5061,106 +4601,8 @@
   "entendu": "et entraîne-toi à attendre l'IMAM avant chaque geste."
  },
  {
-  "id": "t17p3",
-  "scene": 17,
-  "texte": "Dans la leçon dix-sept, tu verras que faire quand on se trompe dans la prière.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.22,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.38,
-    "d": 0.2
-   },
-   {
-    "mot": "dix",
-    "t": 0.63,
-    "d": 0.2
-   },
-   {
-    "mot": "sept,",
-    "t": 0.88,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.64,
-    "d": 0.2
-   },
-   {
-    "mot": "verras",
-    "t": 1.74,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 2.06,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 2.2,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 2.56,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.9,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 3.06,
-    "d": 0.2
-   },
-   {
-    "mot": "trompe",
-    "t": 3.24,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.62,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.78,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 3.92,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    111104
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.629,
-  "entendu": "Dans la leçon 17, tu verras que faire quand on se trompe dans la prière."
- },
- {
-  "id": "t17p4",
-  "scene": 17,
+  "id": "t21p4",
+  "scene": 21,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

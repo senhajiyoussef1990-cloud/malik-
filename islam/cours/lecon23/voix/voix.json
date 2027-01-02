@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-deuxième leçon.",
+  "texte": "Bienvenue dans cette vingt-troisième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.535,
+    "t": 0.541,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.715,
+    "t": 0.721,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.965,
+    "t": 0.971,
     "d": 0.2
    },
    {
-    "mot": "deuxième",
-    "t": 1.215,
+    "mot": "troisième",
+    "t": 1.221,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.675,
+    "t": 1.641,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    51603
+    51379
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.15,
-  "entendu": "Bienvenue dans cette 22e leçon."
+  "duree": 2.141,
+  "entendu": "Bienvenue dans cette 23ème leçon."
  },
  {
   "id": "t01p0",
@@ -1065,8 +1065,8 @@
   "entendu": "C'est la première phrase que l'on dit en entrant dans l'islam. C'est beau que ce soit aussi la dernière."
  },
  {
-  "id": "t05p0",
-  "scene": 5,
+  "id": "t06p0",
+  "scene": 6,
   "texte": "Troisième partie. Et ceux qui restent ?",
   "silence": 0.6,
   "mots": [
@@ -1113,8 +1113,8 @@
   "entendu": "Troisième partie. Et ce qui reste..."
  },
  {
-  "id": "t05p1",
-  "scene": 5,
+  "id": "t06p1",
+  "scene": 6,
   "texte": "Oui, on peut pleurer. Les larmes ne sont pas une faute.",
   "silence": 0.6,
   "mots": [
@@ -1186,8 +1186,8 @@
   "entendu": "Oui, on peut pleurer. Les larmes ne sont pas une faute."
  },
  {
-  "id": "t05p2",
-  "scene": 5,
+  "id": "t06p2",
+  "scene": 6,
   "texte": "Si l'on trouve la force d'être patient, c'est encore plus beau.",
   "silence": 0.6,
   "mots": [
@@ -1274,8 +1274,8 @@
   "entendu": "Si l'on trouve la force d'être patient, c'est encore plus beau."
  },
  {
-  "id": "t05p3",
-  "scene": 5,
+  "id": "t06p3",
+  "scene": 6,
   "texte": "Mais on ne hurle pas, et on ne se lamente pas en criant.",
   "silence": 0.9,
   "mots": [
@@ -1357,8 +1357,8 @@
   "entendu": "mais on ne hurle pas et on ne se lamente pas en criant."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
+  "id": "t07p0",
+  "scene": 7,
   "texte": "Quatrième partie. On lave le corps, avec beaucoup de respect.",
   "silence": 0.6,
   "mots": [
@@ -1425,8 +1425,8 @@
   "entendu": "Quatrième partie, on lave le corps avec beaucoup de respect."
  },
  {
-  "id": "t06p1",
-  "scene": 6,
+  "id": "t07p1",
+  "scene": 7,
   "texte": "Le but est simple : qu'il soit propre. On le lave trois fois, cinq fois, ou plus, mais toujours un nombre impair.",
   "silence": 0.6,
   "mots": [
@@ -1553,8 +1553,8 @@
   "entendu": "Le but est simple, qu'il soit propre. On le lave trois fois, cinq fois ou plus, mais toujours un nombre impère."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
+  "id": "t07p2",
+  "scene": 7,
   "texte": "On utilise de l'eau et une plante, le sidr. Au dernier lavage, on ajoute du camphre, qui sent bon.",
   "silence": 0.6,
   "mots": [
@@ -1671,8 +1671,8 @@
   "entendu": "On utilise de l'eau et une plante le sidre. Au dernier lavage, on ajoute du canfre qui sent bon."
  },
  {
-  "id": "t06p3",
-  "scene": 6,
+  "id": "t07p3",
+  "scene": 7,
   "texte": "On cache toujours ce qui doit rester caché. On ne coupe ni les ongles, ni les cheveux.",
   "silence": 0.9,
   "mots": [
@@ -1774,8 +1774,8 @@
   "entendu": "On cache toujours ce qui doit rester caché. On ne coupe ni les ongles, ni les cheveux."
  },
  {
-  "id": "t07p0",
-  "scene": 7,
+  "id": "t08p0",
+  "scene": 8,
   "texte": "Les hommes lavent un homme, et les femmes lavent une femme.",
   "silence": 0.6,
   "mots": [
@@ -1847,121 +1847,8 @@
   "entendu": "Les hommes lavent d'un homme et les femmes lavent d'une femme."
  },
  {
-  "id": "t07p1",
-  "scene": 7,
-  "texte": "Mais un mari peut laver sa femme, et une femme son mari. C'est un dernier geste d'amour.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.299,
-    "d": 0.2
-   },
-   {
-    "mot": "mari",
-    "t": 0.599,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 0.979,
-    "d": 0.2
-   },
-   {
-    "mot": "laver",
-    "t": 1.319,
-    "d": 0.2
-   },
-   {
-    "mot": "sa",
-    "t": 1.619,
-    "d": 0.2
-   },
-   {
-    "mot": "femme,",
-    "t": 1.759,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.219,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.779,
-    "d": 0.2
-   },
-   {
-    "mot": "femme",
-    "t": 2.959,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 3.239,
-    "d": 0.2
-   },
-   {
-    "mot": "mari.",
-    "t": 3.519,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 4.579,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 4.779,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 4.899,
-    "d": 0.2
-   },
-   {
-    "mot": "dernier",
-    "t": 5.019,
-    "d": 0.2
-   },
-   {
-    "mot": "geste",
-    "t": 5.339,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 5.839,
-    "d": 0.2
-   },
-   {
-    "mot": "amour.",
-    "t": 5.939,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153089
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.379,
-  "entendu": "Mais un mari peut laver sa femme, et une femme son mari. C'est un dernier geste d'amour."
- },
- {
-  "id": "t08p0",
-  "scene": 8,
+  "id": "t09p0",
+  "scene": 9,
   "texte": "Puis on enveloppe le corps dans des tissus.",
   "silence": 0.6,
   "mots": [
@@ -2018,8 +1905,8 @@
   "entendu": "puis on enveloppe le corps dans des tissus."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t09p1",
+  "scene": 9,
   "texte": "Trois, cinq ou sept : encore un nombre impair.",
   "silence": 0.6,
   "mots": [
@@ -2076,8 +1963,8 @@
   "entendu": "3, 5 ou 7, encore un nombre impère."
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t09p2",
+  "scene": 9,
   "texte": "مُحَمَّد صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ a été enveloppé dans trois tissus blancs, tout simples.",
   "silence": 0.6,
   "mots": [
@@ -2169,8 +2056,8 @@
   "entendu": "Muhammed s'allait Alléhi wa-Sallam a été enveloppé dans trois tissus blancs tout simples"
  },
  {
-  "id": "t08p3",
-  "scene": 8,
+  "id": "t09p3",
+  "scene": 9,
   "texte": "On met aussi du parfum, surtout aux endroits qui touchaient le sol pendant la prière.",
   "silence": 0.9,
   "mots": [
@@ -2262,8 +2149,8 @@
   "entendu": "On met aussi du parfum, surtout aux endroits qui touchaient le sol pendant la prière."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
+  "id": "t11p0",
+  "scene": 11,
   "texte": "Cinquième partie. On fait d'abord la prière pour le défunt : c'est la prochaine leçon. Puis on l'accompagne à pied.",
   "silence": 0.6,
   "mots": [
@@ -2390,8 +2277,8 @@
   "entendu": "Cinquième partie. On fait d'abord la prière pour le défunt, c'est la prochaine leçon. Puis on l'accompagne à pied."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t11p1",
+  "scene": 11,
   "texte": "On le pose dans la tombe, sur le côté droit, tourné vers la qibla.",
   "silence": 0.6,
   "mots": [
@@ -2478,8 +2365,8 @@
   "entendu": "On le pose dans la tombe sur le côté droit, tourné vers la quibla."
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t11p2",
+  "scene": 11,
   "texte": "On demande à Dieu de l'accueillir, et de l'aider.",
   "silence": 0.9,
   "mots": [
@@ -2551,106 +2438,8 @@
   "entendu": "On demande à Dieu de l'accueillir et de l'aider."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "La tombe reste simple. On ne construit rien au-dessus, et on ne la décore pas.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tombe",
-    "t": 0.16,
-    "d": 0.2
-   },
-   {
-    "mot": "reste",
-    "t": 0.5,
-    "d": 0.2
-   },
-   {
-    "mot": "simple.",
-    "t": 0.68,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 1.92,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 2.16,
-    "d": 0.2
-   },
-   {
-    "mot": "construit",
-    "t": 2.28,
-    "d": 0.2
-   },
-   {
-    "mot": "rien",
-    "t": 2.78,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 3.0,
-    "d": 0.2
-   },
-   {
-    "mot": "dessus,",
-    "t": 3.14,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.54,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 3.94,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 4.08,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.18,
-    "d": 0.2
-   },
-   {
-    "mot": "décore",
-    "t": 4.28,
-    "d": 0.2
-   },
-   {
-    "mot": "pas.",
-    "t": 4.62,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    118079
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.92,
-  "entendu": "La tombe reste simple. On ne construit rien au-dessus et on ne la décore pas."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "Riche ou pauvre, connu ou inconnu : tout le monde part de la même façon.",
   "silence": 0.9,
   "mots": [
@@ -2737,8 +2526,8 @@
   "entendu": "Riche ou pauvre, connue ou inconnue, tout le monde part de la même façon."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -2775,8 +2564,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Première question. Quelle est la phrase que l'on dit près d'un mourant ?",
   "silence": 4.0,
   "mots": [
@@ -2863,8 +2652,8 @@
   "entendu": "Première question, quelle est la phrase que l'on dit près d'un mourant ?"
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "لَا إِلَٰهَ إِلَّا اللَّهُ.",
   "silence": 0.8,
   "mots": [
@@ -2901,8 +2690,8 @@
   "entendu": "لا إله إلا الله"
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t14p3",
+  "scene": 14,
   "texte": "Deuxième question. Quand on perd quelqu'un, peut-on pleurer ?",
   "silence": 4.0,
   "mots": [
@@ -2969,8 +2758,8 @@
   "entendu": "Deuxième question. Quand on perd quelqu'un, peut-on pleurer ?"
  },
  {
-  "id": "t11p4",
-  "scene": 11,
+  "id": "t14p4",
+  "scene": 14,
   "texte": "Oui, mais sans pousser de cris.",
   "silence": 0.8,
   "mots": [
@@ -3017,8 +2806,8 @@
   "entendu": "Oui, mais sans pousser de cris."
  },
  {
-  "id": "t11p5",
-  "scene": 11,
+  "id": "t14p5",
+  "scene": 14,
   "texte": "Troisième question. Comment doit être une tombe ?",
   "silence": 4.0,
   "mots": [
@@ -3072,8 +2861,8 @@
   "entendu": "Troisième question, comment doit être une tombe ?"
  },
  {
-  "id": "t11p6",
-  "scene": 11,
+  "id": "t14p6",
+  "scene": 14,
   "texte": "Elle doit rester simple.",
   "silence": 0.8,
   "mots": [
@@ -3110,8 +2899,8 @@
   "entendu": "Elle doit rester simple."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3163,8 +2952,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Pense à une personne que tu as perdue, et demande à Dieu de lui faire du bien.",
   "silence": 0.6,
   "mots": [
@@ -3266,8 +3055,8 @@
   "entendu": "à une personne que tu as perdu et demande à Dieu de lui faire du bien."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Et parle de ce sujet avec ta famille, calmement.",
   "silence": 0.6,
   "mots": [
@@ -3329,86 +3118,8 @@
   "entendu": "et parle de ce sujet avec ta famille, calmement."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Dans la leçon vingt-trois, tu apprendras la prière pour le défunt.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.215,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.395,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.645,
-    "d": 0.2
-   },
-   {
-    "mot": "trois,",
-    "t": 0.895,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.875,
-    "d": 0.2
-   },
-   {
-    "mot": "apprendras",
-    "t": 1.955,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.455,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 2.575,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.095,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 3.315,
-    "d": 0.2
-   },
-   {
-    "mot": "défunt.",
-    "t": 3.475,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    96841
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.035,
-  "entendu": "Dans la leçon 23, tu apprendras la prière pour le défunt."
- },
- {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

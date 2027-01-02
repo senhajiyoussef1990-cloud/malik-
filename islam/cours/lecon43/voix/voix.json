@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette quarante-deuxième leçon.",
+  "texte": "Bienvenue dans cette quarante-troisième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.523,
+    "t": 0.64,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.723,
+    "t": 0.82,
     "d": 0.2
    },
    {
     "mot": "quarante",
-    "t": 0.943,
+    "t": 1.07,
     "d": 0.2
    },
    {
-    "mot": "deuxième",
-    "t": 1.193,
+    "mot": "troisième",
+    "t": 1.32,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.883,
+    "t": 1.88,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    57186
+    55196
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.383,
-  "entendu": "Bienvenue dans cette 42ème leçon."
+  "duree": 2.3,
+  "entendu": "Bienvenue dans cette 43ème leçon."
  },
  {
   "id": "t01p0",
@@ -752,225 +752,52 @@
   "entendu": "et on mange avec la main droite."
  },
  {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Si tes mains sont sales, lave-les avant de manger.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Si",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 0.232,
-    "d": 0.2
-   },
-   {
-    "mot": "mains",
-    "t": 0.372,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 0.552,
-    "d": 0.2
-   },
-   {
-    "mot": "sales,",
-    "t": 0.792,
-    "d": 0.2
-   },
-   {
-    "mot": "lave",
-    "t": 1.572,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.852,
-    "d": 0.2
-   },
-   {
-    "mot": "avant",
-    "t": 1.932,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.132,
-    "d": 0.2
-   },
-   {
-    "mot": "manger.",
-    "t": 2.292,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    65096
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.712,
-  "entendu": "Si tes mains sont sales, lave-les avant de manger."
- },
- {
   "id": "t04p1",
   "scene": 4,
-  "texte": "Après le repas, lave-toi les mains, et rince ta bouche, pour enlever le gras.",
-  "silence": 0.6,
+  "texte": "الحَمْدُ لِلَّهِ.",
+  "silence": 1.0,
   "mots": [
    {
-    "mot": "Après",
+    "mot": "الحَمْدُ",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "le",
-    "t": 0.253,
-    "d": 0.2
-   },
-   {
-    "mot": "repas,",
-    "t": 0.413,
-    "d": 0.2
-   },
-   {
-    "mot": "lave",
-    "t": 1.393,
-    "d": 0.2
-   },
-   {
-    "mot": "toi",
-    "t": 1.593,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.733,
-    "d": 0.2
-   },
-   {
-    "mot": "mains,",
-    "t": 1.893,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 2.133,
-    "d": 0.2
-   },
-   {
-    "mot": "rince",
-    "t": 2.513,
-    "d": 0.2
-   },
-   {
-    "mot": "ta",
-    "t": 2.853,
-    "d": 0.2
-   },
-   {
-    "mot": "bouche,",
-    "t": 3.013,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 3.493,
-    "d": 0.2
-   },
-   {
-    "mot": "enlever",
-    "t": 3.913,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.173,
-    "d": 0.2
-   },
-   {
-    "mot": "gras.",
-    "t": 4.313,
+    "mot": "لِلَّهِ",
+    "t": 0.543,
     "d": 0.2
    }
   ],
   "coupes": [
    [
-    false,
+    true,
     0,
-    113654
+    26063
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 4.736,
-  "entendu": "Après le repas, lave-toi les mains et rince ta bouche pour enlever le gras."
+  "duree": 1.086,
+  "entendu": "الحمد لله"
  },
  {
   "id": "t04p2",
   "scene": 4,
-  "texte": "On ne se lave pas les mains avec de la nourriture.",
-  "silence": 0.9,
+  "texte": "Louange à Dieu.",
+  "silence": 0.6,
   "mots": [
    {
-    "mot": "On",
-    "t": 0.0,
+    "mot": "Louange",
+    "t": 0.118,
     "d": 0.2
    },
    {
-    "mot": "ne",
-    "t": 0.141,
+    "mot": "à",
+    "t": 0.458,
     "d": 0.2
    },
    {
-    "mot": "se",
-    "t": 0.241,
-    "d": 0.2
-   },
-   {
-    "mot": "lave",
-    "t": 0.361,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 0.561,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.701,
-    "d": 0.2
-   },
-   {
-    "mot": "mains",
-    "t": 0.821,
-    "d": 0.2
-   },
-   {
-    "mot": "avec",
-    "t": 0.981,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.181,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.341,
-    "d": 0.2
-   },
-   {
-    "mot": "nourriture.",
-    "t": 1.441,
+    "mot": "Dieu.",
+    "t": 0.618,
     "d": 0.2
    }
   ],
@@ -978,12 +805,50 @@
    [
     false,
     0,
-    51390
+    22981
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.141,
-  "entendu": "On ne se lave pas les mains avec de la nourriture."
+  "duree": 0.958,
+  "entendu": "Louange à Dieu."
+ },
+ {
+  "id": "t04p3",
+  "scene": 4,
+  "texte": "Répète : الحَمْدُ لِلَّهِ.",
+  "silence": 3.5,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "الحَمْدُ",
+    "t": 0.932,
+    "d": 0.2
+   },
+   {
+    "mot": "لِلَّهِ",
+    "t": 1.475,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    15172
+   ],
+   [
+    true,
+    22372,
+    48436
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.018,
+  "entendu": "Répète."
  },
  {
   "id": "t05p0",
@@ -1922,326 +1787,8 @@
   "entendu": "et on ne boit pas dans un verre en or ou en argent."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
-  "texte": "Cinquième partie. Le repas est fini. On remercie Dieu.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Cinquième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 1.438,
-    "d": 0.2
-   },
-   {
-    "mot": "repas",
-    "t": 1.518,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.898,
-    "d": 0.2
-   },
-   {
-    "mot": "fini.",
-    "t": 2.038,
-    "d": 0.2
-   },
-   {
-    "mot": "On",
-    "t": 3.058,
-    "d": 0.2
-   },
-   {
-    "mot": "remercie",
-    "t": 3.198,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 3.738,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    98362
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.098,
-  "entendu": "Cinquième partie. Le repas est fini. On remercie Dieu."
- },
- {
   "id": "t09p1",
   "scene": 9,
-  "texte": "الحَمْدُ لِلَّهِ.",
-  "silence": 1.0,
-  "mots": [
-   {
-    "mot": "الحَمْدُ",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "لِلَّهِ",
-    "t": 0.543,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    true,
-    0,
-    26063
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.086,
-  "entendu": "الحمد لله"
- },
- {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Louange à Dieu.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Louange",
-    "t": 0.118,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.458,
-    "d": 0.2
-   },
-   {
-    "mot": "Dieu.",
-    "t": 0.618,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    22981
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 0.958,
-  "entendu": "Louange à Dieu."
- },
- {
-  "id": "t09p3",
-  "scene": 9,
-  "texte": "Répète : الحَمْدُ لِلَّهِ.",
-  "silence": 3.5,
-  "mots": [
-   {
-    "mot": "Répète",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "الحَمْدُ",
-    "t": 0.932,
-    "d": 0.2
-   },
-   {
-    "mot": "لِلَّهِ",
-    "t": 1.475,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    15172
-   ],
-   [
-    true,
-    22372,
-    48436
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.018,
-  "entendu": "Répète."
- },
- {
-  "id": "t09p4",
-  "scene": 9,
-  "texte": "Puis tu te nettoies les dents.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Puis",
-    "t": 0.103,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 0.463,
-    "d": 0.2
-   },
-   {
-    "mot": "te",
-    "t": 0.583,
-    "d": 0.2
-   },
-   {
-    "mot": "nettoies",
-    "t": 0.683,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 1.043,
-    "d": 0.2
-   },
-   {
-    "mot": "dents.",
-    "t": 1.163,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    34624
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.443,
-  "entendu": "Puis, tu te nettoies les dents."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
-  "texte": "Tu vas à la mosquée ? Ne mange pas d'ail, d'oignon ou de poireau cru juste avant.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "vas",
-    "t": 0.143,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 0.343,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.443,
-    "d": 0.2
-   },
-   {
-    "mot": "mosquée",
-    "t": 0.523,
-    "d": 0.2
-   },
-   {
-    "mot": "Ne",
-    "t": 1.463,
-    "d": 0.2
-   },
-   {
-    "mot": "mange",
-    "t": 1.663,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 1.863,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.123,
-    "d": 0.2
-   },
-   {
-    "mot": "ail,",
-    "t": 2.283,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 2.683,
-    "d": 0.2
-   },
-   {
-    "mot": "oignon",
-    "t": 2.933,
-    "d": 0.2
-   },
-   {
-    "mot": "ou",
-    "t": 3.283,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 3.483,
-    "d": 0.2
-   },
-   {
-    "mot": "poireau",
-    "t": 3.733,
-    "d": 0.2
-   },
-   {
-    "mot": "cru",
-    "t": 4.023,
-    "d": 0.2
-   },
-   {
-    "mot": "juste",
-    "t": 4.223,
-    "d": 0.2
-   },
-   {
-    "mot": "avant.",
-    "t": 4.443,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    118631
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.943,
-  "entendu": "Tu vas à la mosquée ? Ne mange pas d'ail, d'oignons ou de poire au cru juste avant."
- },
- {
-  "id": "t10p1",
-  "scene": 10,
   "texte": "L'odeur gênerait les autres. Cuits, il n'y a pas de problème.",
   "silence": 0.9,
   "mots": [
@@ -2321,6 +1868,147 @@
   "liaisons_absentes": [],
   "duree": 3.636,
   "entendu": "L'odeur générait les autres, cuit, il n'y a pas de problème."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Si tes mains sont sales, lave-les avant de manger.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tes",
+    "t": 0.232,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 0.372,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.552,
+    "d": 0.2
+   },
+   {
+    "mot": "sales,",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 1.572,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.852,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 1.932,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.132,
+    "d": 0.2
+   },
+   {
+    "mot": "manger.",
+    "t": 2.292,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65096
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.712,
+  "entendu": "Si tes mains sont sales, lave-les avant de manger."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "On ne se lave pas les mains avec de la nourriture.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.241,
+    "d": 0.2
+   },
+   {
+    "mot": "lave",
+    "t": 0.361,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.561,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.701,
+    "d": 0.2
+   },
+   {
+    "mot": "mains",
+    "t": 0.821,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 0.981,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.181,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.341,
+    "d": 0.2
+   },
+   {
+    "mot": "nourriture.",
+    "t": 1.441,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    51390
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.141,
+  "entendu": "On ne se lave pas les mains avec de la nourriture."
  },
  {
   "id": "t11p0",
@@ -3110,104 +2798,6 @@
   "liaisons_absentes": [],
   "duree": 2.45,
   "entendu": "et arrête-toi de manger avant d'être troupes-là."
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon quarante-trois, tu apprendras à bien saluer, et à entrer chez les gens.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.341,
-    "d": 0.2
-   },
-   {
-    "mot": "quarante",
-    "t": 0.591,
-    "d": 0.2
-   },
-   {
-    "mot": "trois,",
-    "t": 0.841,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 1.801,
-    "d": 0.2
-   },
-   {
-    "mot": "apprendras",
-    "t": 1.861,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.421,
-    "d": 0.2
-   },
-   {
-    "mot": "bien",
-    "t": 2.561,
-    "d": 0.2
-   },
-   {
-    "mot": "saluer,",
-    "t": 2.801,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 3.301,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 3.741,
-    "d": 0.2
-   },
-   {
-    "mot": "entrer",
-    "t": 3.861,
-    "d": 0.2
-   },
-   {
-    "mot": "chez",
-    "t": 4.221,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 4.301,
-    "d": 0.2
-   },
-   {
-    "mot": "gens.",
-    "t": 4.461,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    114839
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.785,
-  "entendu": "Dans la leçon 43, tu apprendras à bien saluer et à entrer chez les gens."
  },
  {
   "id": "t13p4",

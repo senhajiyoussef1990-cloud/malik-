@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt-septième leçon.",
+  "texte": "Bienvenue dans cette vingt-huitième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.424,
+    "t": 0.423,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.564,
+    "t": 0.563,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.814,
+    "t": 0.813,
     "d": 0.2
    },
    {
-    "mot": "septième",
-    "t": 1.064,
+    "mot": "huitième",
+    "t": 1.063,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.484,
+    "t": 1.403,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    45688
+    43761
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.904,
-  "entendu": "Bienvenue dans cette 27ème leçon."
+  "duree": 1.823,
+  "entendu": "Bienvenue dans cette 28ème leçon."
  },
  {
   "id": "t01p0",
@@ -862,99 +862,6 @@
   "entendu": "La zacate est obligatoire sur trois choses. L'argent, les récoltes et les troupeaux."
  },
  {
-  "id": "t04p1",
-  "scene": 4,
-  "texte": "Aujourd'hui, nous parlons de l'argent. Le reste, ce sera dans la prochaine leçon.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Aujourd'",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "hui,",
-    "t": 0.175,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 0.855,
-    "d": 0.2
-   },
-   {
-    "mot": "parlons",
-    "t": 0.915,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.275,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 1.355,
-    "d": 0.2
-   },
-   {
-    "mot": "argent.",
-    "t": 1.415,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 2.235,
-    "d": 0.2
-   },
-   {
-    "mot": "reste,",
-    "t": 2.455,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.735,
-    "d": 0.2
-   },
-   {
-    "mot": "sera",
-    "t": 3.055,
-    "d": 0.2
-   },
-   {
-    "mot": "dans",
-    "t": 3.335,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.475,
-    "d": 0.2
-   },
-   {
-    "mot": "prochaine",
-    "t": 3.595,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon.",
-    "t": 3.935,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    106911
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.455,
-  "entendu": "Aujourd'hui, nous parlons de l'argent, le reste ce sera dans la prochaine leçon."
- },
- {
   "id": "t04p2",
   "scene": 4,
   "texte": "Ce n'est pas un cadeau que l'on fait aux pauvres. C'est leur part.",
@@ -1053,8 +960,312 @@
   "entendu": "Ce n'est pas un cadeau que l'on fait aux pauvres. C'est leur part."
  },
  {
-  "id": "t05p0",
+  "id": "t05p1",
   "scene": 5,
+  "texte": "Cela concerne ce qui se garde longtemps : le blé, l'orge, les dattes, les raisins secs, ou les olives, pour leur huile.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Cela",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "concerne",
+    "t": 0.212,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.792,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.892,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.052,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 1.192,
+    "d": 0.2
+   },
+   {
+    "mot": "longtemps",
+    "t": 1.392,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.432,
+    "d": 0.2
+   },
+   {
+    "mot": "blé,",
+    "t": 2.512,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.252,
+    "d": 0.2
+   },
+   {
+    "mot": "orge,",
+    "t": 3.492,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.132,
+    "d": 0.2
+   },
+   {
+    "mot": "dattes,",
+    "t": 4.382,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.012,
+    "d": 0.2
+   },
+   {
+    "mot": "raisins",
+    "t": 5.092,
+    "d": 0.2
+   },
+   {
+    "mot": "secs,",
+    "t": 5.392,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 6.032,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 6.152,
+    "d": 0.2
+   },
+   {
+    "mot": "olives,",
+    "t": 6.292,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 6.972,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 7.152,
+    "d": 0.2
+   },
+   {
+    "mot": "huile.",
+    "t": 7.332,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    186047
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.752,
+  "entendu": "Cela concerne ce qui se garde longtemps, le blé, l'orge, les dates, les raisins secs ou les olives, pour leur huile."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Et pour les fruits et les légumes frais, comme les pommes ou les tomates, on ne donne rien.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.321,
+    "d": 0.2
+   },
+   {
+    "mot": "fruits",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.741,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.161,
+    "d": 0.2
+   },
+   {
+    "mot": "légumes",
+    "t": 1.281,
+    "d": 0.2
+   },
+   {
+    "mot": "frais,",
+    "t": 1.601,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 2.121,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.321,
+    "d": 0.2
+   },
+   {
+    "mot": "pommes",
+    "t": 2.461,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 2.801,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.001,
+    "d": 0.2
+   },
+   {
+    "mot": "tomates,",
+    "t": 3.121,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 3.801,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.101,
+    "d": 0.2
+   },
+   {
+    "mot": "donne",
+    "t": 4.221,
+    "d": 0.2
+   },
+   {
+    "mot": "rien.",
+    "t": 4.341,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    115769
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.824,
+  "entendu": "Et pour les fruits et les légumes frais, comme les pommes ou les tomates, on ne donne rien."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Si tu as un petit potager, tu peux dormir tranquille.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.207,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.457,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.457,
+    "d": 0.2
+   },
+   {
+    "mot": "petit",
+    "t": 0.547,
+    "d": 0.2
+   },
+   {
+    "mot": "potager,",
+    "t": 0.707,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.727,
+    "d": 0.2
+   },
+   {
+    "mot": "peux",
+    "t": 1.947,
+    "d": 0.2
+   },
+   {
+    "mot": "dormir",
+    "t": 2.087,
+    "d": 0.2
+   },
+   {
+    "mot": "tranquille.",
+    "t": 2.367,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    75414
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.142,
+  "entendu": "Si tu as un petit potager, tu peux dormir tranquille."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
   "texte": "Troisième partie. Celui qui a peu d'argent ne paie pas la zakat. Il faut avoir une quantité minimum.",
   "silence": 0.6,
   "mots": [
@@ -1166,8 +1377,8 @@
   "entendu": "Troisième partie, celui qui a peu d'argent ne paie pas la zacate. Il faut avoir une quantité minimum."
  },
  {
-  "id": "t05p1",
-  "scene": 5,
+  "id": "t07p1",
+  "scene": 7,
   "texte": "Pour l'or, c'est vingt dinars. Le dinar était une pièce en or.",
   "silence": 0.6,
   "mots": [
@@ -1254,8 +1465,8 @@
   "entendu": "Pour l'or, c'est 20 dinars. Le dinar était une pièce en or."
  },
  {
-  "id": "t05p2",
-  "scene": 5,
+  "id": "t07p2",
+  "scene": 7,
   "texte": "Aujourd'hui, on compte environ quatre-vingt-cinq grammes d'or. Ta mosquée peut te dire combien cela fait en argent, cette année.",
   "silence": 0.6,
   "mots": [
@@ -1387,8 +1598,8 @@
   "entendu": "Aujourd'hui, on compte environ 85 grammes d'or. Ta mosquée peut te dire combien cela fait en argent cette année."
  },
  {
-  "id": "t05p3",
-  "scene": 5,
+  "id": "t07p3",
+  "scene": 7,
   "texte": "Pour l'argent métal, c'était deux cents pièces, que l'on appelait des dirhams.",
   "silence": 0.9,
   "mots": [
@@ -1480,315 +1691,8 @@
   "entendu": "Pour l'argent métal, c'était 200 pièces que l'on appelait des dirhames."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Il y a une deuxième condition : le temps.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Il",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "y",
-    "t": 0.167,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 0.247,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 0.287,
-    "d": 0.2
-   },
-   {
-    "mot": "deuxième",
-    "t": 0.407,
-    "d": 0.2
-   },
-   {
-    "mot": "condition",
-    "t": 0.747,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.847,
-    "d": 0.2
-   },
-   {
-    "mot": "temps.",
-    "t": 2.047,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    58728
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.447,
-  "entendu": "il y a une deuxième condition, le temps."
- },
- {
-  "id": "t06p1",
-  "scene": 6,
-  "texte": "Tu as gardé cet argent pendant une année entière ? Alors tu donnes la zakat. Une fois par an, pas plus.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Tu",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "as",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "gardé",
-    "t": 0.262,
-    "d": 0.2
-   },
-   {
-    "mot": "cet",
-    "t": 0.622,
-    "d": 0.2
-   },
-   {
-    "mot": "argent",
-    "t": 0.762,
-    "d": 0.2
-   },
-   {
-    "mot": "pendant",
-    "t": 1.182,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 1.502,
-    "d": 0.2
-   },
-   {
-    "mot": "année",
-    "t": 1.702,
-    "d": 0.2
-   },
-   {
-    "mot": "entière",
-    "t": 1.902,
-    "d": 0.2
-   },
-   {
-    "mot": "Alors",
-    "t": 3.062,
-    "d": 0.2
-   },
-   {
-    "mot": "tu",
-    "t": 3.262,
-    "d": 0.2
-   },
-   {
-    "mot": "donnes",
-    "t": 3.522,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.842,
-    "d": 0.2
-   },
-   {
-    "mot": "zakat.",
-    "t": 4.092,
-    "d": 0.2
-   },
-   {
-    "mot": "Une",
-    "t": 5.002,
-    "d": 0.2
-   },
-   {
-    "mot": "fois",
-    "t": 5.202,
-    "d": 0.2
-   },
-   {
-    "mot": "par",
-    "t": 5.402,
-    "d": 0.2
-   },
-   {
-    "mot": "an,",
-    "t": 5.642,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 6.022,
-    "d": 0.2
-   },
-   {
-    "mot": "plus.",
-    "t": 6.162,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    160855
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.702,
-  "entendu": "Tu as gardé cet argent pendant une année entière, alors tu donnes la Zacate, une fois par an, pas plus."
- },
- {
-  "id": "t06p2",
-  "scene": 6,
-  "texte": "On compte l'année du calendrier musulman, celui de la lune.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "compte",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 0.461,
-    "d": 0.2
-   },
-   {
-    "mot": "année",
-    "t": 0.561,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 0.721,
-    "d": 0.2
-   },
-   {
-    "mot": "calendrier",
-    "t": 0.881,
-    "d": 0.2
-   },
-   {
-    "mot": "musulman,",
-    "t": 1.461,
-    "d": 0.2
-   },
-   {
-    "mot": "celui",
-    "t": 2.501,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.761,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.961,
-    "d": 0.2
-   },
-   {
-    "mot": "lune.",
-    "t": 3.101,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    84026
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.501,
-  "entendu": "On compte l'année du calendrier musulman, celui de la Lune."
- },
- {
-  "id": "t07p0",
-  "scene": 7,
-  "texte": "Quatrième partie. Combien donner ? Le quart du dixième.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Quatrième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.55,
-    "d": 0.2
-   },
-   {
-    "mot": "Combien",
-    "t": 1.87,
-    "d": 0.2
-   },
-   {
-    "mot": "donner",
-    "t": 2.27,
-    "d": 0.2
-   },
-   {
-    "mot": "Le",
-    "t": 2.61,
-    "d": 0.2
-   },
-   {
-    "mot": "quart",
-    "t": 3.67,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 3.95,
-    "d": 0.2
-   },
-   {
-    "mot": "dixième.",
-    "t": 4.17,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    120237
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 5.01,
-  "entendu": "Quatrième partie, combien donner le quart du dixième ?"
- },
- {
-  "id": "t07p1",
-  "scene": 7,
+  "id": "t08p1",
+  "scene": 8,
   "texte": "Cela fait un sur quarante. Ou, si tu préfères, deux et demi pour cent.",
   "silence": 0.6,
   "mots": [
@@ -1875,8 +1779,8 @@
   "entendu": "Cela fait 1 sur 40 ou, si tu préfères, 2 et demi pour 100."
  },
  {
-  "id": "t07p2",
-  "scene": 7,
+  "id": "t08p2",
+  "scene": 8,
   "texte": "Le plus simple : tu divises par quarante.",
   "silence": 0.6,
   "mots": [
@@ -1928,8 +1832,8 @@
   "entendu": "Le plus simple, tu divises par 40."
  },
  {
-  "id": "t07p3",
-  "scene": 7,
+  "id": "t08p3",
+  "scene": 8,
   "texte": "Un exemple, si tu dépasses le minimum. Tu as quatre mille euros : tu divises par quarante, et tu donnes cent euros.",
   "silence": 0.9,
   "mots": [
@@ -2051,8 +1955,199 @@
   "entendu": "Un exemple, si tu dépasses le minimum, tu as 4 000 euros, tu divises par 40 et tu donnes 100 euros."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Tu as gardé cet argent pendant une année entière ? Alors tu donnes la zakat. Une fois par an, pas plus.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Tu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "as",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "gardé",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "cet",
+    "t": 0.622,
+    "d": 0.2
+   },
+   {
+    "mot": "argent",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "pendant",
+    "t": 1.182,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.502,
+    "d": 0.2
+   },
+   {
+    "mot": "année",
+    "t": 1.702,
+    "d": 0.2
+   },
+   {
+    "mot": "entière",
+    "t": 1.902,
+    "d": 0.2
+   },
+   {
+    "mot": "Alors",
+    "t": 3.062,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.262,
+    "d": 0.2
+   },
+   {
+    "mot": "donnes",
+    "t": 3.522,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.842,
+    "d": 0.2
+   },
+   {
+    "mot": "zakat.",
+    "t": 4.092,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 5.002,
+    "d": 0.2
+   },
+   {
+    "mot": "fois",
+    "t": 5.202,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 5.402,
+    "d": 0.2
+   },
+   {
+    "mot": "an,",
+    "t": 5.642,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 6.022,
+    "d": 0.2
+   },
+   {
+    "mot": "plus.",
+    "t": 6.162,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    160855
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.702,
+  "entendu": "Tu as gardé cet argent pendant une année entière, alors tu donnes la Zacate, une fois par an, pas plus."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "On compte l'année du calendrier musulman, celui de la lune.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "compte",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "année",
+    "t": 0.561,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 0.721,
+    "d": 0.2
+   },
+   {
+    "mot": "calendrier",
+    "t": 0.881,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman,",
+    "t": 1.461,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 2.501,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.761,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.961,
+    "d": 0.2
+   },
+   {
+    "mot": "lune.",
+    "t": 3.101,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    84026
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.501,
+  "entendu": "On compte l'année du calendrier musulman, celui de la Lune."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
   "texte": "Tu as des dettes ? Tu les retires d'abord de ton argent.",
   "silence": 0.6,
   "mots": [
@@ -2129,8 +2224,8 @@
   "entendu": "Tu as des dettes, tu les retires d'abord de ton argent."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t11p1",
+  "scene": 11,
   "texte": "S'il ne te reste plus assez, tu n'as pas de zakat à payer.",
   "silence": 0.6,
   "mots": [
@@ -2222,8 +2317,8 @@
   "entendu": "S'il ne te reste plus assez, tu n'as pas de zakat à payer."
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t11p2",
+  "scene": 11,
   "texte": "Et si c'est quelqu'un d'autre qui te doit de l'argent, tu attends. Quand il te rembourse, tu donnes la zakat, pour une seule année.",
   "silence": 0.9,
   "mots": [
@@ -2380,8 +2475,8 @@
   "entendu": "Et si c'est quelqu'un d'autre qui te doit de l'argent, tu attends. Quand il te rembourse, tu donnes la Zacate pour une seule année."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Cinquième partie. Ta maison, ta voiture, tes meubles, tes habits : tu ne paies rien pour eux.",
   "silence": 0.6,
   "mots": [
@@ -2478,10 +2573,10 @@
   "entendu": "Cinquième partie. Ta maison, ta voiture, tes meubles, tes habits. Tu ne paies rien pour eux."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "Les bijoux qu'une femme porte ne comptent pas non plus. Il existe un autre avis : certaines écoles les comptent.",
-  "silence": 0.6,
+  "silence": 0.9,
   "mots": [
    {
     "mot": "Les",
@@ -2596,101 +2691,8 @@
   "entendu": "Les bijoux qu'une femme porte ne comptent pas non plus, il existe un autre avis. Certaines écoles les comptent."
  },
  {
-  "id": "t09p2",
-  "scene": 9,
-  "texte": "Mais les marchandises d'un commerçant, celles qu'il achète pour les revendre, elles, comptent.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Mais",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 0.159,
-    "d": 0.2
-   },
-   {
-    "mot": "marchandises",
-    "t": 0.279,
-    "d": 0.2
-   },
-   {
-    "mot": "d'",
-    "t": 0.799,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.899,
-    "d": 0.2
-   },
-   {
-    "mot": "commerçant,",
-    "t": 0.959,
-    "d": 0.2
-   },
-   {
-    "mot": "celles",
-    "t": 1.209,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 1.879,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 2.059,
-    "d": 0.2
-   },
-   {
-    "mot": "achète",
-    "t": 2.139,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 2.459,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.599,
-    "d": 0.2
-   },
-   {
-    "mot": "revendre,",
-    "t": 2.719,
-    "d": 0.2
-   },
-   {
-    "mot": "elles,",
-    "t": 3.519,
-    "d": 0.2
-   },
-   {
-    "mot": "comptent.",
-    "t": 3.699,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    107014
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.459,
-  "entendu": "Mais les marchandises d'un commerçant, celle qu'il achète pour les revendre, elles comptent."
- },
- {
-  "id": "t10p0",
-  "scene": 10,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "À qui la donner ? D'abord aux pauvres, et à ceux qui sont dans le besoin.",
   "silence": 0.6,
   "mots": [
@@ -2787,8 +2789,8 @@
   "entendu": "À qui l'a donnée ? D'abord aux pauvres et à ceux qui sont dans le besoin."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Le Coran donne la liste complète, dans la sourate neuf, au verset soixante.",
   "silence": 0.6,
   "mots": [
@@ -2870,8 +2872,8 @@
   "entendu": "Le courant donne la liste complète dans la sourate 9 au verset 60."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Tu peux la donner toi-même, ou passer par une mosquée ou une association sérieuse.",
   "silence": 0.6,
   "mots": [
@@ -2963,8 +2965,8 @@
   "entendu": "Tu peux la donner toi-même ou passer par une mosquée ou une association sérieuse."
  },
  {
-  "id": "t10p3",
-  "scene": 10,
+  "id": "t15p3",
+  "scene": 15,
   "texte": "Et on la donne avec discrétion, sans jamais humilier celui qui reçoit.",
   "silence": 0.9,
   "mots": [
@@ -3041,8 +3043,8 @@
   "entendu": "et on la donne avec discrétion sans jamais humilier celui qui reçoit."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3079,8 +3081,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "Première question. Pour payer la zakat, combien de temps faut-il avoir gardé l'argent ?",
   "silence": 4.0,
   "mots": [
@@ -3172,8 +3174,8 @@
   "entendu": "Première question, pour payer la ZAKAT, combien de temps faut-il avoir gardé l'argent ?"
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Un an.",
   "silence": 0.8,
   "mots": [
@@ -3200,8 +3202,8 @@
   "entendu": "Ano."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t16p3",
+  "scene": 16,
   "texte": "Deuxième question. Pour faire le calcul, par combien divise-t-on ?",
   "silence": 4.0,
   "mots": [
@@ -3273,8 +3275,8 @@
   "entendu": "Deuxième question. Pour faire le calcul, par combien divise-t-on ?"
  },
  {
-  "id": "t11p4",
-  "scene": 11,
+  "id": "t16p4",
+  "scene": 16,
   "texte": "Par quarante.",
   "silence": 0.8,
   "mots": [
@@ -3301,8 +3303,8 @@
   "entendu": "par 40."
  },
  {
-  "id": "t11p5",
-  "scene": 11,
+  "id": "t16p5",
+  "scene": 16,
   "texte": "Troisième question. Paie-t-on la zakat sur la maison que l'on habite ?",
   "silence": 4.0,
   "mots": [
@@ -3389,8 +3391,8 @@
   "entendu": "Troisième question, paye-t-on la Zacate sur la maison que l'on habite ?"
  },
  {
-  "id": "t11p6",
-  "scene": 11,
+  "id": "t16p6",
+  "scene": 16,
   "texte": "Non.",
   "silence": 0.8,
   "mots": [
@@ -3412,8 +3414,8 @@
   "entendu": "non"
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t17p0",
+  "scene": 17,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3465,8 +3467,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t17p1",
+  "scene": 17,
   "texte": "Entraîne-toi : calcule la zakat pour huit mille euros. La réponse est deux cents.",
   "silence": 0.6,
   "mots": [
@@ -3553,8 +3555,8 @@
   "entendu": "Entraîne-toi. Calcule la Zakat pour 8 000 euros. La réponse est 200."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t17p2",
+  "scene": 17,
   "texte": "Et si tu as assez d'argent, note la date, pour compter ton année.",
   "silence": 0.6,
   "mots": [
@@ -3641,121 +3643,8 @@
   "entendu": "Et si tu as assez d'argent, note la date pour compter ton année."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Dans la leçon vingt-huit, nous verrons les récoltes, les troupeaux, et le don de la fin du Ramadan.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.235,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.395,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.645,
-    "d": 0.2
-   },
-   {
-    "mot": "huit,",
-    "t": 0.895,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.895,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 1.975,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 2.315,
-    "d": 0.2
-   },
-   {
-    "mot": "récoltes,",
-    "t": 2.435,
-    "d": 0.2
-   },
-   {
-    "mot": "les",
-    "t": 3.395,
-    "d": 0.2
-   },
-   {
-    "mot": "troupeaux,",
-    "t": 3.495,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.015,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 4.435,
-    "d": 0.2
-   },
-   {
-    "mot": "don",
-    "t": 4.555,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.795,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 4.955,
-    "d": 0.2
-   },
-   {
-    "mot": "fin",
-    "t": 5.075,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 5.335,
-    "d": 0.2
-   },
-   {
-    "mot": "Ramadan.",
-    "t": 5.495,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    146762
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.115,
-  "entendu": "Dans la leçon 28, nous verrons les récoltes, les troupeaux et le don de la fin du ramadan."
- },
- {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t17p4",
+  "scene": 17,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

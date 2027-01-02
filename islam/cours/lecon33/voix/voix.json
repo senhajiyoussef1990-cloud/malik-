@@ -45,37 +45,37 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette trente-deuxième leçon.",
+  "texte": "Bienvenue dans cette trente-troisième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.0,
+    "t": 0.134,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.677,
+    "t": 0.574,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.857,
+    "t": 0.734,
     "d": 0.2
    },
    {
     "mot": "trente",
-    "t": 1.107,
+    "t": 0.914,
     "d": 0.2
    },
    {
-    "mot": "deuxième",
-    "t": 1.357,
+    "mot": "troisième",
+    "t": 1.164,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.857,
+    "t": 1.574,
     "d": 0.2
    }
   ],
@@ -83,12 +83,12 @@
    [
     false,
     0,
-    55132
+    46903
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.297,
-  "entendu": "Bienvenue dans cette 32ème leçon."
+  "duree": 1.954,
+  "entendu": "Bienvenue dans cette 33e leçon."
  },
  {
   "id": "t01p0",
@@ -2568,250 +2568,6 @@
  {
   "id": "t08p0",
   "scene": 8,
-  "texte": "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Imagine",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "en",
-    "t": 0.926,
-    "d": 0.2
-   },
-   {
-    "mot": "colère,",
-    "t": 1.006,
-    "d": 0.2
-   },
-   {
-    "mot": "quelqu'",
-    "t": 1.946,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 2.006,
-    "d": 0.2
-   },
-   {
-    "mot": "jure",
-    "t": 2.286,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 2.606,
-    "d": 0.2
-   },
-   {
-    "mot": "faire",
-    "t": 2.746,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 2.946,
-    "d": 0.2
-   },
-   {
-    "mot": "chose",
-    "t": 3.066,
-    "d": 0.2
-   },
-   {
-    "mot": "interdite.",
-    "t": 3.346,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    99028
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 4.126,
-  "entendu": "Imagine, en colère, quelqu'un jure de faire une chose interdite."
- },
- {
-  "id": "t08p1",
-  "scene": 8,
-  "texte": "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Doit",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 0.367,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.507,
-    "d": 0.2
-   },
-   {
-    "mot": "faire,",
-    "t": 0.687,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 1.087,
-    "d": 0.2
-   },
-   {
-    "mot": "tenir",
-    "t": 1.387,
-    "d": 0.2
-   },
-   {
-    "mot": "parole",
-    "t": 1.627,
-    "d": 0.2
-   },
-   {
-    "mot": "Non.",
-    "t": 2.727,
-    "d": 0.2
-   },
-   {
-    "mot": "Il",
-    "t": 3.707,
-    "d": 0.2
-   },
-   {
-    "mot": "ne",
-    "t": 3.827,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 3.967,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 4.067,
-    "d": 0.2
-   },
-   {
-    "mot": "pas,",
-    "t": 4.247,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 4.587,
-    "d": 0.2
-   },
-   {
-    "mot": "il",
-    "t": 5.047,
-    "d": 0.2
-   },
-   {
-    "mot": "répare",
-    "t": 5.187,
-    "d": 0.2
-   },
-   {
-    "mot": "son",
-    "t": 5.627,
-    "d": 0.2
-   },
-   {
-    "mot": "serment.",
-    "t": 5.787,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    153897
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.412,
-  "entendu": "Doit-il la faire pour tenir parole ? Non, il ne la fait pas et il répare son serment."
- },
- {
-  "id": "t08p2",
-  "scene": 8,
-  "texte": "La colère passe, et on a évité le mal.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "colère",
-    "t": 0.137,
-    "d": 0.2
-   },
-   {
-    "mot": "passe,",
-    "t": 0.497,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.817,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.257,
-    "d": 0.2
-   },
-   {
-    "mot": "a",
-    "t": 1.377,
-    "d": 0.2
-   },
-   {
-    "mot": "évité",
-    "t": 1.477,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.817,
-    "d": 0.2
-   },
-   {
-    "mot": "mal.",
-    "t": 1.937,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    54640
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.277,
-  "entendu": "La colère passe et on a évité le mal."
- },
- {
-  "id": "t09p0",
-  "scene": 9,
   "texte": "Cinquième partie. Un vœu, c'est une promesse que l'on fait à Dieu.",
   "silence": 0.6,
   "mots": [
@@ -2898,8 +2654,8 @@
   "entendu": "Cinquième partie, un vœu, c'est une promesse que l'on fête à Dieu."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t08p1",
+  "scene": 8,
   "texte": "Par exemple : je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire.",
   "silence": 0.6,
   "mots": [
@@ -3001,8 +2757,8 @@
   "entendu": "Par exemple, je promets de jeûner lundi. C'est une bonne action, alors tu dois le faire."
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t08p2",
+  "scene": 8,
   "texte": "Mais si l'on promet une chose interdite, on ne la fait pas, et on ne doit rien.",
   "silence": 0.6,
   "mots": [
@@ -3109,8 +2865,8 @@
   "entendu": "Mais si l'on promet une chose interdite, on ne la fait pas et on ne doit rien."
  },
  {
-  "id": "t09p3",
-  "scene": 9,
+  "id": "t08p3",
+  "scene": 8,
   "texte": "Alors, réfléchis bien avant de promettre.",
   "silence": 0.9,
   "mots": [
@@ -3159,6 +2915,250 @@
  {
   "id": "t10p0",
   "scene": 10,
+  "texte": "Imagine : en colère, quelqu'un jure de faire une chose interdite.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Imagine",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.926,
+    "d": 0.2
+   },
+   {
+    "mot": "colère,",
+    "t": 1.006,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 1.946,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.006,
+    "d": 0.2
+   },
+   {
+    "mot": "jure",
+    "t": 2.286,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.606,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 2.746,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 2.946,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 3.066,
+    "d": 0.2
+   },
+   {
+    "mot": "interdite.",
+    "t": 3.346,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99028
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.126,
+  "entendu": "Imagine, en colère, quelqu'un jure de faire une chose interdite."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "Doit-il la faire, pour tenir parole ? Non. Il ne la fait pas, et il répare son serment.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Doit",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.367,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.507,
+    "d": 0.2
+   },
+   {
+    "mot": "faire,",
+    "t": 0.687,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.087,
+    "d": 0.2
+   },
+   {
+    "mot": "tenir",
+    "t": 1.387,
+    "d": 0.2
+   },
+   {
+    "mot": "parole",
+    "t": 1.627,
+    "d": 0.2
+   },
+   {
+    "mot": "Non.",
+    "t": 2.727,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.707,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.827,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.967,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 4.067,
+    "d": 0.2
+   },
+   {
+    "mot": "pas,",
+    "t": 4.247,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.587,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.047,
+    "d": 0.2
+   },
+   {
+    "mot": "répare",
+    "t": 5.187,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 5.627,
+    "d": 0.2
+   },
+   {
+    "mot": "serment.",
+    "t": 5.787,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    153897
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.412,
+  "entendu": "Doit-il la faire pour tenir parole ? Non, il ne la fait pas et il répare son serment."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "La colère passe, et on a évité le mal.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "colère",
+    "t": 0.137,
+    "d": 0.2
+   },
+   {
+    "mot": "passe,",
+    "t": 0.497,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.817,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.257,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.377,
+    "d": 0.2
+   },
+   {
+    "mot": "évité",
+    "t": 1.477,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.817,
+    "d": 0.2
+   },
+   {
+    "mot": "mal.",
+    "t": 1.937,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54640
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.277,
+  "entendu": "La colère passe et on a évité le mal."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui ?",
   "silence": 0.6,
   "mots": [
@@ -3250,8 +3250,8 @@
   "entendu": "Et si quelqu'un promet d'aller prier dans une mosquée, loin de chez lui..."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "On ne doit faire le voyage que pour trois mosquées : celle de La Mecque, celle de Médine, et celle de Jérusalem.",
   "silence": 0.6,
   "mots": [
@@ -3373,8 +3373,8 @@
   "entendu": "On ne doit faire le voyage que pour trois mosquées, celle de La Mecque, celle de Médine et celle de Jérusalem."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "Pour toutes les autres, on prie là où l'on est. Dieu entend partout.",
   "silence": 0.9,
   "mots": [
@@ -3461,8 +3461,8 @@
   "entendu": "Pour toutes les autres, on prie là où l'on est. Dieu entend partout."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3499,8 +3499,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Première question. Quand on doit jurer, par qui jure-t-on ?",
   "silence": 4.0,
   "mots": [
@@ -3572,8 +3572,8 @@
   "entendu": "Première question. Quand on doit jurer par qui jure-t-on ?"
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "Par Dieu. Ou bien on se tait.",
   "silence": 0.8,
   "mots": [
@@ -3625,8 +3625,8 @@
   "entendu": "par Dieu ou bien on se tait."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t14p3",
+  "scene": 14,
   "texte": "Deuxième question. Pour réparer un serment, à combien de pauvres donne-t-on à manger ?",
   "silence": 4.0,
   "mots": [
@@ -3718,8 +3718,8 @@
   "entendu": "Deuxième question, pour réparer un serment, à combien de pauvres donne-t-on à manger ?"
  },
  {
-  "id": "t11p4",
-  "scene": 11,
+  "id": "t14p4",
+  "scene": 14,
   "texte": "À dix pauvres.",
   "silence": 0.8,
   "mots": [
@@ -3751,8 +3751,8 @@
   "entendu": "Adi pauvre."
  },
  {
-  "id": "t11p5",
-  "scene": 11,
+  "id": "t14p5",
+  "scene": 14,
   "texte": "Troisième question. On a promis une chose interdite. Faut-il la faire ?",
   "silence": 4.0,
   "mots": [
@@ -3829,8 +3829,8 @@
   "entendu": "Troisième question. On a promis une chose interdite, faut-il la faire ?"
  },
  {
-  "id": "t11p6",
-  "scene": 11,
+  "id": "t14p6",
+  "scene": 14,
   "texte": "Non, jamais.",
   "silence": 0.8,
   "mots": [
@@ -3857,8 +3857,8 @@
   "entendu": "Non. Jamais."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3910,8 +3910,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Cette semaine, essaie de ne pas jurer du tout.",
   "silence": 0.6,
   "mots": [
@@ -3973,8 +3973,8 @@
   "entendu": "Cette semaine essaie de ne pas jurer du tout."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Et quand tu parles d'un projet, ajoute : إِنْ شَاءَ اللَّهُ.",
   "silence": 0.6,
   "mots": [
@@ -4051,71 +4051,8 @@
   "entendu": "Et quand tu parles d'un projet, ajoute."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
-  "texte": "Dans la leçon trente-trois, nous parlerons du mariage.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.181,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.321,
-    "d": 0.2
-   },
-   {
-    "mot": "trente",
-    "t": 0.601,
-    "d": 0.2
-   },
-   {
-    "mot": "trois,",
-    "t": 0.851,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 1.721,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.221,
-    "d": 0.2
-   },
-   {
-    "mot": "mariage.",
-    "t": 2.341,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    71551
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.981,
-  "entendu": "Dans la leçon 33, nous parlerons du mariage."
- },
- {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

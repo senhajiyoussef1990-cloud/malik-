@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette vingt et unième leçon.",
+  "texte": "Bienvenue dans cette vingt-deuxième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,32 +55,27 @@
    },
    {
     "mot": "dans",
-    "t": 0.423,
+    "t": 0.535,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.583,
+    "t": 0.715,
     "d": 0.2
    },
    {
     "mot": "vingt",
-    "t": 0.763,
+    "t": 0.965,
     "d": 0.2
    },
    {
-    "mot": "et",
-    "t": 1.043,
-    "d": 0.2
-   },
-   {
-    "mot": "unième",
-    "t": 1.293,
+    "mot": "deuxième",
+    "t": 1.215,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.603,
+    "t": 1.675,
     "d": 0.2
    }
   ],
@@ -88,12 +83,12 @@
    [
     false,
     0,
-    49516
+    51603
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.063,
-  "entendu": "Bienvenue dans cette 21ème leçon."
+  "duree": 2.15,
+  "entendu": "Bienvenue dans cette 22e leçon."
  },
  {
   "id": "t01p0",
@@ -847,509 +842,8 @@
   "entendu": "الأضحة"
  },
  {
-  "id": "t04p0",
-  "scene": 4,
-  "texte": "Le matin de la fête, on se prépare.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Le",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "matin",
-    "t": 0.121,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.381,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.581,
-    "d": 0.2
-   },
-   {
-    "mot": "fête,",
-    "t": 0.721,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.181,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 1.321,
-    "d": 0.2
-   },
-   {
-    "mot": "prépare.",
-    "t": 1.461,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    48978
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.041,
-  "entendu": "Le matin de la fête, on se prépare."
- },
- {
   "id": "t04p1",
   "scene": 4,
-  "texte": "On fait le grand lavage. C'est bien, mais ce n'est pas obligatoire.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 0.141,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.381,
-    "d": 0.2
-   },
-   {
-    "mot": "grand",
-    "t": 0.541,
-    "d": 0.2
-   },
-   {
-    "mot": "lavage.",
-    "t": 0.721,
-    "d": 0.2
-   },
-   {
-    "mot": "C'",
-    "t": 1.521,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "bien,",
-    "t": 1.641,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 2.261,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 2.541,
-    "d": 0.2
-   },
-   {
-    "mot": "n'",
-    "t": 2.681,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.741,
-    "d": 0.2
-   },
-   {
-    "mot": "pas",
-    "t": 2.801,
-    "d": 0.2
-   },
-   {
-    "mot": "obligatoire.",
-    "t": 2.921,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    92732
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.864,
-  "entendu": "On fait le grand lavage. C'est bien, mais ce n'est pas obligatoire."
- },
- {
-  "id": "t04p2",
-  "scene": 4,
-  "texte": "On se parfume, et on met de beaux vêtements.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "se",
-    "t": 0.121,
-    "d": 0.2
-   },
-   {
-    "mot": "parfume,",
-    "t": 0.281,
-    "d": 0.2
-   },
-   {
-    "mot": "et",
-    "t": 0.761,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.261,
-    "d": 0.2
-   },
-   {
-    "mot": "met",
-    "t": 1.401,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.561,
-    "d": 0.2
-   },
-   {
-    "mot": "beaux",
-    "t": 1.661,
-    "d": 0.2
-   },
-   {
-    "mot": "vêtements.",
-    "t": 1.921,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    57146
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.381,
-  "entendu": "On se parfume et on met de beaux vêtements."
- },
- {
-  "id": "t05p0",
-  "scene": 5,
-  "texte": "En sortant de la maison, on dit à voix haute : اللَّهُ أَكْبَرُ.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "En",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "sortant",
-    "t": 0.122,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 0.542,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.642,
-    "d": 0.2
-   },
-   {
-    "mot": "maison,",
-    "t": 0.762,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.382,
-    "d": 0.2
-   },
-   {
-    "mot": "dit",
-    "t": 1.602,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 1.782,
-    "d": 0.2
-   },
-   {
-    "mot": "voix",
-    "t": 1.882,
-    "d": 0.2
-   },
-   {
-    "mot": "haute",
-    "t": 2.022,
-    "d": 0.2
-   },
-   {
-    "mot": "اللَّهُ",
-    "t": 2.741,
-    "d": 0.2
-   },
-   {
-    "mot": "أَكْبَرُ",
-    "t": 3.186,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    58596
-   ],
-   [
-    true,
-    65796,
-    87109
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.63,
-  "entendu": "En sortant de la maison, on dit à voix haute."
- },
- {
-  "id": "t05p1",
-  "scene": 5,
-  "texte": "On le répète jusqu'au lieu de la prière.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "On",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 0.142,
-    "d": 0.2
-   },
-   {
-    "mot": "répète",
-    "t": 0.262,
-    "d": 0.2
-   },
-   {
-    "mot": "jusqu'",
-    "t": 0.662,
-    "d": 0.2
-   },
-   {
-    "mot": "au",
-    "t": 0.842,
-    "d": 0.2
-   },
-   {
-    "mot": "lieu",
-    "t": 1.042,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 1.162,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.282,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 1.402,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    47559
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 1.982,
-  "entendu": "On le répète jusqu'au lieu de la prière."
- },
- {
-  "id": "t05p2",
-  "scene": 5,
-  "texte": "Et pour rentrer, on prend un autre chemin qu'à l'aller.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "pour",
-    "t": 0.129,
-    "d": 0.2
-   },
-   {
-    "mot": "rentrer,",
-    "t": 0.379,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 1.109,
-    "d": 0.2
-   },
-   {
-    "mot": "prend",
-    "t": 1.209,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 1.429,
-    "d": 0.2
-   },
-   {
-    "mot": "autre",
-    "t": 1.609,
-    "d": 0.2
-   },
-   {
-    "mot": "chemin",
-    "t": 1.849,
-    "d": 0.2
-   },
-   {
-    "mot": "qu'",
-    "t": 2.189,
-    "d": 0.2
-   },
-   {
-    "mot": "à",
-    "t": 2.349,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 2.429,
-    "d": 0.2
-   },
-   {
-    "mot": "aller.",
-    "t": 2.489,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    68207
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.842,
-  "entendu": "Et pour entrer, on prend un autre chemin qu'à l'aller."
- },
- {
-  "id": "t06p0",
-  "scene": 6,
-  "texte": "Troisième partie. Quand le soleil est levé, on prie ensemble.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Troisième",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "partie.",
-    "t": 0.421,
-    "d": 0.2
-   },
-   {
-    "mot": "Quand",
-    "t": 1.521,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 1.621,
-    "d": 0.2
-   },
-   {
-    "mot": "soleil",
-    "t": 1.781,
-    "d": 0.2
-   },
-   {
-    "mot": "est",
-    "t": 2.201,
-    "d": 0.2
-   },
-   {
-    "mot": "levé,",
-    "t": 2.281,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 2.821,
-    "d": 0.2
-   },
-   {
-    "mot": "prie",
-    "t": 3.081,
-    "d": 0.2
-   },
-   {
-    "mot": "ensemble.",
-    "t": 3.341,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    95059
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.961,
-  "entendu": "Troisième partie. Quand le soleil est levé, on prie ensemble."
- },
- {
-  "id": "t06p1",
-  "scene": 6,
   "texte": "Il n'y a pas d'appel, ni le premier, ni le second.",
   "silence": 0.6,
   "mots": [
@@ -1431,8 +925,8 @@
   "entendu": "Il n'y a pas d'appel, ni le premier, ni le second."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
+  "id": "t04p2",
+  "scene": 4,
   "texte": "L'imam fait deux tours, à voix haute.",
   "silence": 0.9,
   "mots": [
@@ -1489,8 +983,8 @@
   "entendu": "L'imam fait deux tours à voie haute."
  },
  {
-  "id": "t07p0",
-  "scene": 7,
+  "id": "t05p0",
+  "scene": 5,
   "texte": "Dans le premier tour, avant de réciter, on dit sept fois اللَّهُ أَكْبَرُ.",
   "silence": 0.6,
   "mots": [
@@ -1577,8 +1071,8 @@
   "entendu": "Dans le premier tour, avant de réciter, on dit sept fois, Allahu akbar."
  },
  {
-  "id": "t07p1",
-  "scene": 7,
+  "id": "t05p1",
+  "scene": 5,
   "texte": "Celui qui ouvre la prière est compté dans les sept.",
   "silence": 0.6,
   "mots": [
@@ -1645,8 +1139,8 @@
   "entendu": "Celui qui ouvre la prière est compté dans les sept."
  },
  {
-  "id": "t07p2",
-  "scene": 7,
+  "id": "t05p2",
+  "scene": 5,
   "texte": "Dans le second tour, on le dit cinq fois, sans compter celui que l'on dit en se levant.",
   "silence": 0.6,
   "mots": [
@@ -1758,8 +1252,8 @@
   "entendu": "Dans le second tour, on le dit cinq fois, sans compter celui que l'on dit en se levant."
  },
  {
-  "id": "t07p3",
-  "scene": 7,
+  "id": "t05p3",
+  "scene": 5,
   "texte": "Si tu es derrière l'imam, tu le suis, tout simplement. Après la prière, il fait un discours, et on l'écoute.",
   "silence": 0.9,
   "mots": [
@@ -1886,99 +1380,69 @@
   "entendu": "Si tu es derrière l'Immam, tu le suis, tout simplement. Après la prière, il fait un discours et on l'écoute."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
-  "texte": "Le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton.",
-  "silence": 0.6,
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Et pour rentrer, on prend un autre chemin qu'à l'aller.",
+  "silence": 0.9,
   "mots": [
    {
-    "mot": "Le",
+    "mot": "Et",
     "t": 0.0,
     "d": 0.2
    },
    {
-    "mot": "jour",
-    "t": 0.158,
+    "mot": "pour",
+    "t": 0.129,
     "d": 0.2
    },
    {
-    "mot": "de",
-    "t": 0.378,
+    "mot": "rentrer,",
+    "t": 0.379,
     "d": 0.2
    },
    {
-    "mot": "la",
-    "t": 0.538,
+    "mot": "on",
+    "t": 1.109,
     "d": 0.2
    },
    {
-    "mot": "fête",
-    "t": 0.658,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 0.878,
-    "d": 0.2
-   },
-   {
-    "mot": "sacrifice,",
-    "t": 1.018,
-    "d": 0.2
-   },
-   {
-    "mot": "chaque",
-    "t": 2.098,
-    "d": 0.2
-   },
-   {
-    "mot": "famille",
-    "t": 2.358,
-    "d": 0.2
-   },
-   {
-    "mot": "qui",
-    "t": 2.758,
-    "d": 0.2
-   },
-   {
-    "mot": "le",
-    "t": 2.998,
-    "d": 0.2
-   },
-   {
-    "mot": "peut",
-    "t": 3.158,
-    "d": 0.2
-   },
-   {
-    "mot": "offre",
-    "t": 3.318,
-    "d": 0.2
-   },
-   {
-    "mot": "une",
-    "t": 3.698,
-    "d": 0.2
-   },
-   {
-    "mot": "bête,",
-    "t": 3.798,
-    "d": 0.2
-   },
-   {
-    "mot": "souvent",
-    "t": 4.298,
+    "mot": "prend",
+    "t": 1.209,
     "d": 0.2
    },
    {
     "mot": "un",
-    "t": 4.618,
+    "t": 1.429,
     "d": 0.2
    },
    {
-    "mot": "mouton.",
-    "t": 4.858,
+    "mot": "autre",
+    "t": 1.609,
+    "d": 0.2
+   },
+   {
+    "mot": "chemin",
+    "t": 1.849,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.189,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.349,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.429,
+    "d": 0.2
+   },
+   {
+    "mot": "aller.",
+    "t": 2.489,
     "d": 0.2
    }
   ],
@@ -1986,16 +1450,16 @@
    [
     false,
     0,
-    127625
+    68207
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 5.318,
-  "entendu": "Le jour de la fête du sacrifice, chaque famille qui le peut offre une bête, souvent un mouton."
+  "duree": 2.842,
+  "entendu": "Et pour entrer, on prend un autre chemin qu'à l'aller."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t07p1",
+  "scene": 7,
   "texte": "On prie d'abord. L'imam fait son sacrifice, puis les gens font le leur.",
   "silence": 0.6,
   "mots": [
@@ -2087,8 +1551,8 @@
   "entendu": "ont pris d'abord l'Immam fait son sacrifice, puis les gens font le leur."
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t07p2",
+  "scene": 7,
   "texte": "Nous en parlerons dans une autre leçon.",
   "silence": 0.9,
   "mots": [
@@ -2630,8 +2094,159 @@
   "entendu": "On commence à midi, le premier jour, et on s'arrête à l'aube du quatrième."
  },
  {
-  "id": "t10p0",
+  "id": "t10p1",
   "scene": 10,
+  "texte": "On fait le grand lavage. C'est bien, mais ce n'est pas obligatoire.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.381,
+    "d": 0.2
+   },
+   {
+    "mot": "grand",
+    "t": 0.541,
+    "d": 0.2
+   },
+   {
+    "mot": "lavage.",
+    "t": 0.721,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 1.521,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "bien,",
+    "t": 1.641,
+    "d": 0.2
+   },
+   {
+    "mot": "mais",
+    "t": 2.261,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.541,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.681,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.741,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 2.801,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire.",
+    "t": 2.921,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    92732
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.864,
+  "entendu": "On fait le grand lavage. C'est bien, mais ce n'est pas obligatoire."
+ },
+ {
+  "id": "t10p2",
+  "scene": 10,
+  "texte": "On se parfume, et on met de beaux vêtements.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.121,
+    "d": 0.2
+   },
+   {
+    "mot": "parfume,",
+    "t": 0.281,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.761,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.261,
+    "d": 0.2
+   },
+   {
+    "mot": "met",
+    "t": 1.401,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "beaux",
+    "t": 1.661,
+    "d": 0.2
+   },
+   {
+    "mot": "vêtements.",
+    "t": 1.921,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57146
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.381,
+  "entendu": "On se parfume et on met de beaux vêtements."
+ },
+ {
+  "id": "t11p0",
+  "scene": 11,
   "texte": "Quatrième partie. En plein jour, le soleil disparaît peu à peu. C'est une éclipse.",
   "silence": 0.6,
   "mots": [
@@ -2723,8 +2338,8 @@
   "entendu": "Quatrième partie. En plein jour, le soleil disparaît peu à peu. C'est une eclipse."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t11p1",
+  "scene": 11,
   "texte": "On n'a pas peur, et on ne crie pas : on va prier.",
   "silence": 0.9,
   "mots": [
@@ -2806,8 +2421,8 @@
   "entendu": "On n'a pas peur et on ne crie pas, on va prier."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Elle a deux tours. Mais dans chaque tour, on récite et on s'incline deux fois, au lieu d'une.",
   "silence": 0.6,
   "mots": [
@@ -2924,8 +2539,8 @@
   "entendu": "Elle a deux tours, mais dans chaque tour, on récite et on s'incline deux fois au lieu d'une."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "Tout est très long, et l'imam récite à voix basse.",
   "silence": 0.6,
   "mots": [
@@ -2997,8 +2612,8 @@
   "entendu": "Tout est très long et l'Imam récite à voix basse."
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "On peut aussi la faire chez soi.",
   "silence": 0.6,
   "mots": [
@@ -3050,8 +2665,8 @@
   "entendu": "On peut aussi la faire chez soi."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t12p4",
+  "scene": 12,
   "texte": "Et si c'est la lune qui disparaît ? Alors, chacun prie seul, à voix haute.",
   "silence": 0.9,
   "mots": [
@@ -3143,8 +2758,8 @@
   "entendu": "Et si c'est la lune qui disparaît, alors chacun pris seul à voix haute."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t13p0",
+  "scene": 13,
   "texte": "Cinquième partie. Il ne pleut plus. Les plantes et les bêtes ont soif.",
   "silence": 0.6,
   "mots": [
@@ -3226,8 +2841,8 @@
   "entendu": "Cinquième partie. Il ne pleut plus. Les plantes et les bêtes ont soif."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t13p1",
+  "scene": 13,
   "texte": "Les gens sortent alors pour demander la pluie à Dieu. C'est الِاسْتِسْقَاء.",
   "silence": 0.7,
   "mots": [
@@ -3314,8 +2929,8 @@
   "entendu": "Les gens sortent à tout à l'heure pour demander la pluie à Dieu, c'est Alestesca."
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t13p2",
+  "scene": 13,
   "texte": "Comme pour les fêtes, l'imam sort le matin, et fait deux tours, à voix haute.",
   "silence": 0.6,
   "mots": [
@@ -3412,8 +3027,8 @@
   "entendu": "Comme pour les fêtes, l'imam sort le matin et fait deux tours à voix haute."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
+  "id": "t13p3",
+  "scene": 13,
   "texte": "Répète : الِاسْتِسْقَاء.",
   "silence": 3.0,
   "mots": [
@@ -3445,8 +3060,8 @@
   "entendu": "répète, à l'institut"
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "L'imam fait ensuite un discours. Puis il se tourne vers la qibla.",
   "silence": 0.6,
   "mots": [
@@ -3528,8 +3143,8 @@
   "entendu": "l'Immam fait ensuite un discours, puis il se tourne vers la quibla."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Il change son manteau de côté : ce qui était sur l'épaule droite passe sur la gauche.",
   "silence": 0.6,
   "mots": [
@@ -3631,8 +3246,8 @@
   "entendu": "Il change son manteau de côté, ce qui était sur l'épaule droite passe sur la gauche."
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "C'est comme pour dire : que notre situation change, elle aussi.",
   "silence": 0.6,
   "mots": [
@@ -3704,8 +3319,8 @@
   "entendu": "C'est comme pour dire que notre situation change, elle aussi."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
+  "id": "t14p3",
+  "scene": 14,
   "texte": "Les gens font comme lui, en restant assis, et l'imam demande la pluie à Dieu.",
   "silence": 0.9,
   "mots": [
@@ -3802,8 +3417,8 @@
   "entendu": "Les gens font comme lui, en restant assis, et l'Immam demande la pluie à Dieu."
  },
  {
-  "id": "t14p0",
-  "scene": 14,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3840,8 +3455,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t14p1",
-  "scene": 14,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Première question. Quelle fête vient après le Ramadan ?",
   "silence": 4.0,
   "mots": [
@@ -3898,8 +3513,8 @@
   "entendu": "Première question. Quel fête vient après le ramadan ?"
  },
  {
-  "id": "t14p2",
-  "scene": 14,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "C'est الفِطْر.",
   "silence": 0.8,
   "mots": [
@@ -3936,8 +3551,8 @@
   "entendu": "C'est Al Fattr."
  },
  {
-  "id": "t14p3",
-  "scene": 14,
+  "id": "t15p3",
+  "scene": 15,
   "texte": "Deuxième question. Y a-t-il un appel pour la prière de la fête ?",
   "silence": 4.0,
   "mots": [
@@ -4024,8 +3639,8 @@
   "entendu": "Deuxième question, y a-t-il un appel pour la prière de la fête ?"
  },
  {
-  "id": "t14p4",
-  "scene": 14,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Non, il n'y en a pas.",
   "silence": 0.8,
   "mots": [
@@ -4077,8 +3692,8 @@
   "entendu": "Non, il n'y en a pas."
  },
  {
-  "id": "t14p5",
-  "scene": 14,
+  "id": "t15p5",
+  "scene": 15,
   "texte": "Troisième question. Pendant une éclipse, que fait-on ?",
   "silence": 4.0,
   "mots": [
@@ -4135,8 +3750,8 @@
   "entendu": "Troisième question, pendant une eclipse, que fait-on ?"
  },
  {
-  "id": "t14p6",
-  "scene": 14,
+  "id": "t15p6",
+  "scene": 15,
   "texte": "On prie.",
   "silence": 0.8,
   "mots": [
@@ -4163,8 +3778,8 @@
   "entendu": "On prie."
  },
  {
-  "id": "t15p0",
-  "scene": 15,
+  "id": "t16p0",
+  "scene": 16,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -4216,8 +3831,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t15p1",
-  "scene": 15,
+  "id": "t16p1",
+  "scene": 16,
   "texte": "Réécoute la phrase des jours de fête, et apprends-la.",
   "silence": 0.6,
   "mots": [
@@ -4284,8 +3899,8 @@
   "entendu": "réécoute la phrase des jours de fête et apprend-la."
  },
  {
-  "id": "t15p2",
-  "scene": 15,
+  "id": "t16p2",
+  "scene": 16,
   "texte": "Et cherche la date de la prochaine fête.",
   "silence": 0.6,
   "mots": [
@@ -4342,136 +3957,8 @@
   "entendu": "et cherche la date de la prochaine fête."
  },
  {
-  "id": "t15p3",
-  "scene": 15,
-  "texte": "La leçon vingt-deux sera plus grave, mais très utile. Nous parlerons de ce que l'on fait quand quelqu'un meurt.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "La",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.137,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt",
-    "t": 0.387,
-    "d": 0.2
-   },
-   {
-    "mot": "deux",
-    "t": 0.637,
-    "d": 0.2
-   },
-   {
-    "mot": "sera",
-    "t": 0.877,
-    "d": 0.2
-   },
-   {
-    "mot": "plus",
-    "t": 1.157,
-    "d": 0.2
-   },
-   {
-    "mot": "grave,",
-    "t": 1.377,
-    "d": 0.2
-   },
-   {
-    "mot": "mais",
-    "t": 2.137,
-    "d": 0.2
-   },
-   {
-    "mot": "très",
-    "t": 2.417,
-    "d": 0.2
-   },
-   {
-    "mot": "utile.",
-    "t": 2.617,
-    "d": 0.2
-   },
-   {
-    "mot": "Nous",
-    "t": 3.837,
-    "d": 0.2
-   },
-   {
-    "mot": "parlerons",
-    "t": 3.977,
-    "d": 0.2
-   },
-   {
-    "mot": "de",
-    "t": 4.477,
-    "d": 0.2
-   },
-   {
-    "mot": "ce",
-    "t": 4.597,
-    "d": 0.2
-   },
-   {
-    "mot": "que",
-    "t": 4.697,
-    "d": 0.2
-   },
-   {
-    "mot": "l'",
-    "t": 4.797,
-    "d": 0.2
-   },
-   {
-    "mot": "on",
-    "t": 4.857,
-    "d": 0.2
-   },
-   {
-    "mot": "fait",
-    "t": 4.917,
-    "d": 0.2
-   },
-   {
-    "mot": "quand",
-    "t": 5.137,
-    "d": 0.2
-   },
-   {
-    "mot": "quelqu'",
-    "t": 5.277,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 5.457,
-    "d": 0.2
-   },
-   {
-    "mot": "meurt.",
-    "t": 5.677,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    144887
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 6.037,
-  "entendu": "La leçon 22 sera plus grave, mais très utile. Nous parlerons de ce que l'on fait quand quelqu'un meurt."
- },
- {
-  "id": "t15p4",
-  "scene": 15,
+  "id": "t16p4",
+  "scene": 16,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

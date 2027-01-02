@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette onzième leçon.",
+  "texte": "Bienvenue dans cette douzième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,22 +55,22 @@
    },
    {
     "mot": "dans",
-    "t": 0.612,
+    "t": 0.61,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.792,
+    "t": 0.79,
     "d": 0.2
    },
    {
-    "mot": "onzième",
-    "t": 0.992,
+    "mot": "douzième",
+    "t": 0.99,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.592,
+    "t": 1.51,
     "d": 0.2
    }
   ],
@@ -78,12 +78,12 @@
    [
     false,
     0,
-    48765
+    48719
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.032,
-  "entendu": "Bienvenue dans cette onzième leçon."
+  "duree": 2.03,
+  "entendu": "Bienvenue dans cette douzième leçon."
  },
  {
   "id": "t01p0",
@@ -2853,7 +2853,7 @@
   "entendu": "On le dit à voix basse quand on prit seul et aussi derrière un imam."
  },
  {
-  "id": "t10p4",
+  "id": "t10p5",
   "scene": 10,
   "texte": "À toi, tout bas : آمِينَ.",
   "silence": 3.0,
@@ -3539,69 +3539,6 @@
   "liaisons_absentes": [],
   "duree": 3.89,
   "entendu": "Ta tête reste dans la ligne du dos, ni levé, ni baissé."
- },
- {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Et tes bras sont un peu écartés du corps.",
-  "silence": 0.9,
-  "mots": [
-   {
-    "mot": "Et",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "tes",
-    "t": 0.158,
-    "d": 0.2
-   },
-   {
-    "mot": "bras",
-    "t": 0.238,
-    "d": 0.2
-   },
-   {
-    "mot": "sont",
-    "t": 0.478,
-    "d": 0.2
-   },
-   {
-    "mot": "un",
-    "t": 0.738,
-    "d": 0.2
-   },
-   {
-    "mot": "peu",
-    "t": 0.898,
-    "d": 0.2
-   },
-   {
-    "mot": "écartés",
-    "t": 1.078,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 1.578,
-    "d": 0.2
-   },
-   {
-    "mot": "corps.",
-    "t": 1.678,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    52033
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 2.168,
-  "entendu": "Et tes bras sont un peu écartés du corps."
  },
  {
   "id": "t14p0",
@@ -5529,64 +5466,6 @@
   "liaisons_absentes": [],
   "duree": 4.527,
   "entendu": "Entraîne-toi aussi au geste, debout, incliné, puis debout."
- },
- {
-  "id": "t21p3",
-  "scene": 21,
-  "texte": "Dans la leçon douze, nous apprendrons la prosternation.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.182,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.342,
-    "d": 0.2
-   },
-   {
-    "mot": "douze,",
-    "t": 0.592,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.382,
-    "d": 0.2
-   },
-   {
-    "mot": "apprendrons",
-    "t": 1.582,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.122,
-    "d": 0.2
-   },
-   {
-    "mot": "prosternation.",
-    "t": 2.242,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    75409
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.142,
-  "entendu": "Dans la leçon 12, nous apprendrons la prosternation."
  },
  {
   "id": "t21p4",

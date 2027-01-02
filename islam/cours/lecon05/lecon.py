@@ -109,7 +109,7 @@ tb(5, "Ne pas se disputer", C1 % 21, [
  ("Une faute fait-elle sortir de l'islam ?", "Non", "Une faute fait-elle sortir de l'islam ?", "Non. Il faut se repentir.")],
  [("Retenir le mot نِيَّة", "Retiens le mot نِيَّة."),
   ("Avant une bonne action, penser à son intention", "Et avant une bonne action, demande-toi : pour qui est-ce que je la fais ?")],
- ("Chapitres 2 et 3 : se préparer à prier", "Dans la leçon six, nous passons à la pratique : comment se préparer à prier."), "رِسَالَة, chapitres 2 et 3, p. 22-26")
+ ("Chapitres 2 et 3 : se préparer à prier", "Dans la leçon six, nous passons à la pratique : comment se préparer à prier."), "رِسَالَة, chapitres 2 et 3, p. 22-25")
 SOURCES = sources("chapitre 1", ['يَزِيدُ بِزِيَادَةِ الأَعْمَالِ وَيَنْقُصُ بِنَقْصِهَا', 'وَأَنَّ الإِيمَانَ قَوْلٌ بِاللِّسَانِ وَإِخْلَاصٌ بِالقَلْبِ وَعَمَلٌ بِالجَوَارِحِ', 'أَبُو بَكْرٍ ثُمَّ عُمَرُ ثُمَّ عُثْمَانُ ثُمَّ عَلِيٌّ']) + '''
 
 **Coran 14:27**

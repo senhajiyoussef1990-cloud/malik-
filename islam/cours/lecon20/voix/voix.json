@@ -45,7 +45,7 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette dix-neuvième leçon.",
+  "texte": "Bienvenue dans cette vingtième leçon.",
   "silence": 0.8,
   "mots": [
    {
@@ -55,27 +55,22 @@
    },
    {
     "mot": "dans",
-    "t": 0.522,
+    "t": 0.524,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.682,
+    "t": 0.704,
     "d": 0.2
    },
    {
-    "mot": "dix",
-    "t": 0.932,
-    "d": 0.2
-   },
-   {
-    "mot": "neuvième",
-    "t": 1.182,
+    "mot": "vingtième",
+    "t": 0.864,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.502,
+    "t": 1.304,
     "d": 0.2
    }
   ],
@@ -83,12 +78,12 @@
    [
     false,
     0,
-    45654
+    41846
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 1.902,
-  "entendu": "Bienvenue dans cette 19ème leçon."
+  "duree": 1.744,
+  "entendu": "Bienvenue dans cette vingtième leçon."
  },
  {
   "id": "t01p0",
@@ -1203,8 +1198,8 @@
   "entendu": "Alors, celui qui récite se prosterne aussi."
  },
  {
-  "id": "t05p0",
-  "scene": 5,
+  "id": "t06p0",
+  "scene": 6,
   "texte": "Troisième partie. Comment faire ?",
   "silence": 0.6,
   "mots": [
@@ -1241,8 +1236,8 @@
   "entendu": "Troisième partie. Comment faire ?"
  },
  {
-  "id": "t05p1",
-  "scene": 5,
+  "id": "t06p1",
+  "scene": 6,
   "texte": "Il faut avoir ses ablutions. Tu dis اللَّهُ أَكْبَرُ, et tu te prosternes une seule fois.",
   "silence": 0.6,
   "mots": [
@@ -1349,8 +1344,8 @@
   "entendu": "Il faut avoir ses ablutions, tu dis, et tu te prosternes une seule fois."
  },
  {
-  "id": "t05p2",
-  "scene": 5,
+  "id": "t06p2",
+  "scene": 6,
   "texte": "Tu te relèves en disant encore اللَّهُ أَكْبَرُ, c'est mieux. Et c'est fini : il n'y a pas de salut.",
   "silence": 0.9,
   "mots": [
@@ -1487,8 +1482,8 @@
   "entendu": "Tu te relèves en disant encore. Allahu akbar. C'est mieux. Et c'est fini. Il n'y a pas de salut."
  },
  {
-  "id": "t06p0",
-  "scene": 6,
+  "id": "t07p0",
+  "scene": 7,
   "texte": "Tu peux la faire pendant ta prière, si tu récites un de ces versets, ou en dehors.",
   "silence": 0.6,
   "mots": [
@@ -1590,8 +1585,8 @@
   "entendu": "Tu peux la faire pendant ta prière si tu récites un de ces versets ou en dehors."
  },
  {
-  "id": "t06p1",
-  "scene": 6,
+  "id": "t07p1",
+  "scene": 7,
   "texte": "Après la prière de l'aube, tu la fais tant qu'il ne fait pas encore clair.",
   "silence": 0.6,
   "mots": [
@@ -1693,8 +1688,8 @@
   "entendu": "Après la prière de l'aube, tu l'as fait tant qu'il ne fait pas encore clair."
  },
  {
-  "id": "t06p2",
-  "scene": 6,
+  "id": "t07p2",
+  "scene": 7,
   "texte": "Après celle de l'après-midi, tu la fais tant que le soleil n'a pas pâli.",
   "silence": 0.9,
   "mots": [
@@ -1796,8 +1791,8 @@
   "entendu": "Après celle de l'après-midi, tu l'as fait tant que le soleil n'a pas pali."
  },
  {
-  "id": "t07p0",
-  "scene": 7,
+  "id": "t08p0",
+  "scene": 8,
   "texte": "Quatrième partie. Tu pars loin de chez toi.",
   "silence": 0.6,
   "mots": [
@@ -1854,8 +1849,8 @@
   "entendu": "Quatrième partie. Tu parles loin de chez toi."
  },
  {
-  "id": "t07p1",
-  "scene": 7,
+  "id": "t08p1",
+  "scene": 8,
   "texte": "Les prières de quatre tours n'en ont plus que deux. C'est un allègement pour le voyageur.",
   "silence": 0.9,
   "mots": [
@@ -1962,8 +1957,8 @@
   "entendu": "Les prières de quatre tours n'en ont plus que deux. C'est un allègement pour le voyageur."
  },
  {
-  "id": "t08p0",
-  "scene": 8,
+  "id": "t09p0",
+  "scene": 9,
   "texte": "Midi, l'après-midi et la nuit : deux tours au lieu de quatre.",
   "silence": 0.6,
   "mots": [
@@ -2045,8 +2040,8 @@
   "entendu": "Midi, l'après-midi et la nuit, deux tours au lieu de quatre."
  },
  {
-  "id": "t08p1",
-  "scene": 8,
+  "id": "t09p1",
+  "scene": 9,
   "texte": "Le coucher du soleil garde ses trois tours.",
   "silence": 0.6,
   "mots": [
@@ -2103,8 +2098,8 @@
   "entendu": "Le coucher du soleil garde ses trois tours."
  },
  {
-  "id": "t08p2",
-  "scene": 8,
+  "id": "t09p2",
+  "scene": 9,
   "texte": "Et l'aube garde ses deux tours.",
   "silence": 0.9,
   "mots": [
@@ -2156,8 +2151,8 @@
   "entendu": "et l'aube garde ses deux tours."
  },
  {
-  "id": "t09p0",
-  "scene": 9,
+  "id": "t10p0",
+  "scene": 10,
   "texte": "Pas pour un petit trajet. Il faut un vrai voyage.",
   "silence": 0.6,
   "mots": [
@@ -2224,8 +2219,8 @@
   "entendu": "Pas pour un petit trajet, il faut un vrai voyage."
  },
  {
-  "id": "t09p1",
-  "scene": 9,
+  "id": "t10p1",
+  "scene": 10,
   "texte": "Autrefois, on comptait quarante-huit milles.",
   "silence": 0.6,
   "mots": [
@@ -2272,8 +2267,8 @@
   "entendu": "Autrefois, on comptait 48 000."
  },
  {
-  "id": "t09p2",
-  "scene": 9,
+  "id": "t10p2",
+  "scene": 10,
   "texte": "Aujourd'hui, on dit environ quatre-vingts kilomètres.",
   "silence": 0.9,
   "mots": [
@@ -2330,8 +2325,8 @@
   "entendu": "Aujourd'hui, on dit environ 80 km."
  },
  {
-  "id": "t10p0",
-  "scene": 10,
+  "id": "t11p0",
+  "scene": 11,
   "texte": "Cinquième partie. À partir de quand raccourcir ?",
   "silence": 0.6,
   "mots": [
@@ -2383,8 +2378,8 @@
   "entendu": "Cinquième partie. À partir de quand raccourcir..."
  },
  {
-  "id": "t10p1",
-  "scene": 10,
+  "id": "t11p1",
+  "scene": 11,
   "texte": "Pas à la maison. Tu commences quand tu as quitté ta ville, et que ses maisons sont derrière toi.",
   "silence": 0.6,
   "mots": [
@@ -2496,8 +2491,8 @@
   "entendu": "pas à la maison. Tu commences quand tu as quitté ta ville et que ces maisons sont derrière toi."
  },
  {
-  "id": "t10p2",
-  "scene": 10,
+  "id": "t11p2",
+  "scene": 11,
   "texte": "Et tu reprends la prière complète quand tu reviens, tout près de chez toi.",
   "silence": 0.9,
   "mots": [
@@ -2584,8 +2579,8 @@
   "entendu": "et tu reprends la prière complète quand tu reviens, tout près de chez toi."
  },
  {
-  "id": "t11p0",
-  "scene": 11,
+  "id": "t12p0",
+  "scene": 12,
   "texte": "Tu arrives, et tu as prévu de rester.",
   "silence": 0.6,
   "mots": [
@@ -2642,8 +2637,8 @@
   "entendu": "Tu arrives et tu as prévu de rester."
  },
  {
-  "id": "t11p1",
-  "scene": 11,
+  "id": "t12p1",
+  "scene": 12,
   "texte": "Si tu restes quatre jours ou plus au même endroit, tu pries comme chez toi, avec tous les tours.",
   "silence": 0.6,
   "mots": [
@@ -2755,8 +2750,8 @@
   "entendu": "Si tu restes 4 jours ou plus au même endroit, tu pries comme chez toi avec tous les tours."
  },
  {
-  "id": "t11p2",
-  "scene": 11,
+  "id": "t12p2",
+  "scene": 12,
   "texte": "Si tu restes moins, tu continues à raccourcir.",
   "silence": 0.6,
   "mots": [
@@ -2813,8 +2808,8 @@
   "entendu": "Si tu restes moins, tu continues à raccourcir."
  },
  {
-  "id": "t11p3",
-  "scene": 11,
+  "id": "t12p3",
+  "scene": 12,
   "texte": "Un exemple. Tu pars deux jours dans une ville lointaine : tu raccourcis. Tu pars dix jours : tu pries en entier sur place, et tu raccourcis seulement sur la route.",
   "silence": 0.9,
   "mots": [
@@ -2976,8 +2971,8 @@
   "entendu": "Un exemple, tu pars deux jours dans une ville lointaine, tu raccourcis, tu pars dix jours, tu pries en entier sur place et tu raccourcis seulement sur la route."
  },
  {
-  "id": "t12p0",
-  "scene": 12,
+  "id": "t14p0",
+  "scene": 14,
   "texte": "Terminons par trois questions.",
   "silence": 0.5,
   "mots": [
@@ -3014,8 +3009,8 @@
   "entendu": "Terminons par trois questions."
  },
  {
-  "id": "t12p1",
-  "scene": 12,
+  "id": "t14p1",
+  "scene": 14,
   "texte": "Première question. Après la prosternation du Coran, y a-t-il un salut ?",
   "silence": 4.0,
   "mots": [
@@ -3097,8 +3092,8 @@
   "entendu": "Première question. Après la prosternation du Coran, y a-t-il un salut ?"
  },
  {
-  "id": "t12p2",
-  "scene": 12,
+  "id": "t14p2",
+  "scene": 14,
   "texte": "Non, pas de salut.",
   "silence": 0.8,
   "mots": [
@@ -3135,8 +3130,8 @@
   "entendu": "Non, pas de salut."
  },
  {
-  "id": "t12p3",
-  "scene": 12,
+  "id": "t14p3",
+  "scene": 14,
   "texte": "Deuxième question. En voyage, combien de tours a la prière de midi ?",
   "silence": 4.0,
   "mots": [
@@ -3213,8 +3208,8 @@
   "entendu": "Deuxième question. En voyage, combien de tours à la prière de midi ?"
  },
  {
-  "id": "t12p4",
-  "scene": 12,
+  "id": "t14p4",
+  "scene": 14,
   "texte": "Deux tours.",
   "silence": 0.8,
   "mots": [
@@ -3241,8 +3236,8 @@
   "entendu": "deux tours."
  },
  {
-  "id": "t12p5",
-  "scene": 12,
+  "id": "t14p5",
+  "scene": 14,
   "texte": "Troisième question. Et celle du coucher du soleil ?",
   "silence": 4.0,
   "mots": [
@@ -3299,8 +3294,8 @@
   "entendu": "Troisième question. Et celle du coucher du soleil ?"
  },
  {
-  "id": "t12p6",
-  "scene": 12,
+  "id": "t14p6",
+  "scene": 14,
   "texte": "Trois tours, comme d'habitude.",
   "silence": 0.8,
   "mots": [
@@ -3342,8 +3337,8 @@
   "entendu": "Trois tours comme d'habitude."
  },
  {
-  "id": "t13p0",
-  "scene": 13,
+  "id": "t15p0",
+  "scene": 15,
   "texte": "Pour la prochaine fois, voici ton travail.",
   "silence": 0.4,
   "mots": [
@@ -3395,8 +3390,8 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
-  "id": "t13p1",
-  "scene": 13,
+  "id": "t15p1",
+  "scene": 15,
   "texte": "Ouvre un Coran, et cherche un signe de prosternation au bord d'une page.",
   "silence": 0.6,
   "mots": [
@@ -3483,8 +3478,8 @@
   "entendu": "ouvre un courant et cherche un signe de prosternation au bord d'une page."
  },
  {
-  "id": "t13p2",
-  "scene": 13,
+  "id": "t15p2",
+  "scene": 15,
   "texte": "Et retiens ceci : en voyage, quatre tours deviennent deux.",
   "silence": 0.6,
   "mots": [
@@ -3546,76 +3541,8 @@
   "entendu": "et retient ceci. En voyage, quatre tours deviennent deux."
  },
  {
-  "id": "t13p3",
-  "scene": 13,
-  "texte": "Dans la leçon vingt, nous verrons la prière du vendredi.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.215,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.375,
-    "d": 0.2
-   },
-   {
-    "mot": "vingt,",
-    "t": 0.625,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.495,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 1.575,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 1.935,
-    "d": 0.2
-   },
-   {
-    "mot": "prière",
-    "t": 2.035,
-    "d": 0.2
-   },
-   {
-    "mot": "du",
-    "t": 2.515,
-    "d": 0.2
-   },
-   {
-    "mot": "vendredi.",
-    "t": 2.635,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    79373
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.307,
-  "entendu": "Dans la leçon 20, nous verrons la prière du vendredi."
- },
- {
-  "id": "t13p4",
-  "scene": 13,
+  "id": "t15p4",
+  "scene": 15,
   "texte": "Merci pour ton attention, et prends soin de toi. السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ.",
   "silence": 2.0,
   "mots": [

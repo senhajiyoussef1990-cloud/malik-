@@ -45,32 +45,32 @@
  {
   "id": "t00p1",
   "scene": 0,
-  "texte": "Bienvenue dans cette douzième leçon.",
+  "texte": "Bienvenue dans cette treizième leçon.",
   "silence": 0.8,
   "mots": [
    {
     "mot": "Bienvenue",
-    "t": 0.0,
+    "t": 0.154,
     "d": 0.2
    },
    {
     "mot": "dans",
-    "t": 0.61,
+    "t": 0.594,
     "d": 0.2
    },
    {
     "mot": "cette",
-    "t": 0.79,
+    "t": 0.754,
     "d": 0.2
    },
    {
-    "mot": "douzième",
-    "t": 0.99,
+    "mot": "treizième",
+    "t": 1.004,
     "d": 0.2
    },
    {
     "mot": "leçon.",
-    "t": 1.51,
+    "t": 1.474,
     "d": 0.2
    }
   ],
@@ -78,12 +78,12 @@
    [
     false,
     0,
-    48719
+    44978
    ]
   ],
   "liaisons_absentes": [],
-  "duree": 2.03,
-  "entendu": "Bienvenue dans cette douzième leçon."
+  "duree": 1.874,
+  "entendu": "Bienvenue dans cette 13ème leçon."
  },
  {
   "id": "t01p0",
@@ -5083,74 +5083,6 @@
   "liaisons_absentes": [],
   "duree": 2.12,
   "entendu": "et apprend le début de l'invocation de l'aube."
- },
- {
-  "id": "t20p3",
-  "scene": 20,
-  "texte": "Dans la leçon treize, nous verrons comment terminer la prière.",
-  "silence": 0.6,
-  "mots": [
-   {
-    "mot": "Dans",
-    "t": 0.0,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 0.182,
-    "d": 0.2
-   },
-   {
-    "mot": "leçon",
-    "t": 0.342,
-    "d": 0.2
-   },
-   {
-    "mot": "treize,",
-    "t": 0.592,
-    "d": 0.2
-   },
-   {
-    "mot": "nous",
-    "t": 1.522,
-    "d": 0.2
-   },
-   {
-    "mot": "verrons",
-    "t": 1.722,
-    "d": 0.2
-   },
-   {
-    "mot": "comment",
-    "t": 2.102,
-    "d": 0.2
-   },
-   {
-    "mot": "terminer",
-    "t": 2.342,
-    "d": 0.2
-   },
-   {
-    "mot": "la",
-    "t": 2.942,
-    "d": 0.2
-   },
-   {
-    "mot": "prière.",
-    "t": 3.062,
-    "d": 0.2
-   }
-  ],
-  "coupes": [
-   [
-    false,
-    0,
-    90609
-   ]
-  ],
-  "liaisons_absentes": [],
-  "duree": 3.775,
-  "entendu": "Dans la leçon 13, nous verrons comment terminer la prière."
  },
  {
   "id": "t20p4",
