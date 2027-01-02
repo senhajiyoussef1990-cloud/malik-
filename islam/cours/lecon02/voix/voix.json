@@ -154,6 +154,459 @@
   "entendu": "Aujourd'hui, nous commençons par le plus important, la foi."
  },
  {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "À la fin de cette leçon, tu sauras ce que le musulman croit au sujet de Dieu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "fin",
+    "t": 0.203,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.383,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.523,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 0.703,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "sauras",
+    "t": 1.523,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.923,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.083,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.203,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 2.303,
+    "d": 0.2
+   },
+   {
+    "mot": "croit",
+    "t": 2.823,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 3.073,
+    "d": 0.2
+   },
+   {
+    "mot": "sujet",
+    "t": 3.443,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.783,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 4.003,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    105184
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.383,
+  "entendu": "À la fin de cette leçon, tu sauras ce que le musulman croit tôt sujet de Dieu."
+ },
+ {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "D'abord, deux questions sur la leçon précédente.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "D'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "abord,",
+    "t": 0.143,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.743,
+    "d": 0.2
+   },
+   {
+    "mot": "questions",
+    "t": 1.023,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.383,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.603,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 1.723,
+    "d": 0.2
+   },
+   {
+    "mot": "précédente.",
+    "t": 1.983,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65681
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.737,
+  "entendu": "D'abord, deux questions sur la leçon précédente."
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Que veut dire le mot السُّنَّة ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Que",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 0.134,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 0.274,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.434,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.554,
+    "d": 0.2
+   },
+   {
+    "mot": "السُّنَّة",
+    "t": 0.982,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22364
+   ],
+   [
+    true,
+    23564,
+    40078
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.67,
+  "entendu": "Que veut dire le mot ? ASSON"
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "C'est ce que faisait le Prophète, et que nous suivons.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.132,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.232,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.332,
+    "d": 0.2
+   },
+   {
+    "mot": "faisait",
+    "t": 0.472,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.732,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète,",
+    "t": 0.872,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.392,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.912,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 2.032,
+    "d": 0.2
+   },
+   {
+    "mot": "suivons.",
+    "t": 2.172,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66097
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.754,
+  "entendu": "C'est ce que faisait le prophète et que nous suivons."
+ },
+ {
+  "id": "t02p3",
+  "scene": 2,
+  "texte": "Et quelles sont les trois sortes de choses à apprendre ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "quelles",
+    "t": 0.126,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.426,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.566,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.706,
+    "d": 0.2
+   },
+   {
+    "mot": "sortes",
+    "t": 0.946,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.386,
+    "d": 0.2
+   },
+   {
+    "mot": "choses",
+    "t": 1.466,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.726,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre",
+    "t": 1.926,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58710
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.446,
+  "entendu": "Et quelles sont les trois sortes de choses à apprendre ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Ce que l'on dit, ce que l'on croit, et ce que l'on fait.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.342,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.442,
+    "d": 0.2
+   },
+   {
+    "mot": "dit,",
+    "t": 0.482,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.002,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.082,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.222,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.322,
+    "d": 0.2
+   },
+   {
+    "mot": "croit,",
+    "t": 1.362,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.022,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.162,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.322,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.422,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "fait.",
+    "t": 2.562,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    72104
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.004,
+  "entendu": "ce que l'on dit, ce que l'on croit et ce que l'on fait."
+ },
+ {
   "id": "t03p0",
   "scene": 3,
   "texte": "La foi, où est-elle ?",
@@ -2801,6 +3254,210 @@
   "entendu": "mais comprendre comment Dieu étant lui-même, non, notre esprit ne le peut pas."
  },
  {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Son Trône s'étend sur les cieux et sur la terre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Son",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Trône",
+    "t": 0.204,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.644,
+    "d": 0.2
+   },
+   {
+    "mot": "étend",
+    "t": 0.764,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.024,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.164,
+    "d": 0.2
+   },
+   {
+    "mot": "cieux",
+    "t": 1.304,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.664,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.764,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.924,
+    "d": 0.2
+   },
+   {
+    "mot": "terre.",
+    "t": 2.044,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    61107
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.546,
+  "entendu": "son trône s'étend sur les cieux et sur la terre."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Il les garde, et cela ne le fatigue jamais.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.152,
+    "d": 0.2
+   },
+   {
+    "mot": "garde,",
+    "t": 0.292,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 0.612,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 1.252,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.472,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.652,
+    "d": 0.2
+   },
+   {
+    "mot": "fatigue",
+    "t": 1.752,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais.",
+    "t": 2.032,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66047
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.752,
+  "entendu": "Il les garde et cela ne le fatigue jamais."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Comment connaître Dieu, alors ? Par ses noms. En voici trois.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Comment",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "connaître",
+    "t": 0.22,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 0.66,
+    "d": 0.2
+   },
+   {
+    "mot": "alors",
+    "t": 0.88,
+    "d": 0.2
+   },
+   {
+    "mot": "Par",
+    "t": 1.58,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.86,
+    "d": 0.2
+   },
+   {
+    "mot": "noms.",
+    "t": 2.06,
+    "d": 0.2
+   },
+   {
+    "mot": "En",
+    "t": 2.7,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 2.78,
+    "d": 0.2
+   },
+   {
+    "mot": "trois.",
+    "t": 3.04,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    86409
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.6,
+  "entendu": "Comment connaître Dieu alors ? Par ses noms, en voici trois."
+ },
+ {
   "id": "t12p1",
   "scene": 12,
   "texte": "القَدِير. Le Tout-Puissant.",
@@ -2915,6 +3572,235 @@
   ],
   "duree": 1.941,
   "entendu": "Le voyant"
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Dieu est sur son Trône. Et par sa science, il est partout : rien ne lui échappe.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.338,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.658,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.818,
+    "d": 0.2
+   },
+   {
+    "mot": "Trône.",
+    "t": 0.998,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.498,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.998,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.178,
+    "d": 0.2
+   },
+   {
+    "mot": "science,",
+    "t": 2.358,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.018,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.238,
+    "d": 0.2
+   },
+   {
+    "mot": "partout",
+    "t": 3.338,
+    "d": 0.2
+   },
+   {
+    "mot": "rien",
+    "t": 4.318,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 4.538,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 4.718,
+    "d": 0.2
+   },
+   {
+    "mot": "échappe.",
+    "t": 4.838,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    129545
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.398,
+  "entendu": "Dieu est sur son trône, et par sa science, il est partout, rien ne lui échappe."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Mais comment est-il sur son Trône ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "comment",
+    "t": 0.199,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.519,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.779,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 0.959,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.139,
+    "d": 0.2
+   },
+   {
+    "mot": "Trône",
+    "t": 1.299,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    41732
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.739,
+  "entendu": "Mais comment est-il sur son trône ?"
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "On ne cherche pas à l'imaginer. On y croit, tout simplement.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "cherche",
+    "t": 0.222,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.382,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.622,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.682,
+    "d": 0.2
+   },
+   {
+    "mot": "imaginer.",
+    "t": 0.722,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 1.722,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 1.802,
+    "d": 0.2
+   },
+   {
+    "mot": "croit,",
+    "t": 1.902,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 2.262,
+    "d": 0.2
+   },
+   {
+    "mot": "simplement.",
+    "t": 2.362,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    70598
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.942,
+  "entendu": "On ne cherche pas à l'imaginer, on y croit tout simplement."
  },
  {
   "id": "t14p0",
@@ -3519,6 +4405,142 @@
   "entendu": "Il sait tout, même les plus petites choses."
  },
  {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "À Dieu appartiennent les noms les plus beaux.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 0.153,
+    "d": 0.2
+   },
+   {
+    "mot": "appartiennent",
+    "t": 0.373,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.993,
+    "d": 0.2
+   },
+   {
+    "mot": "noms",
+    "t": 1.133,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.333,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.433,
+    "d": 0.2
+   },
+   {
+    "mot": "beaux.",
+    "t": 1.593,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47836
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.993,
+  "entendu": "À Dieu appartiennent les noms les plus beaux."
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Ces noms, personne ne les a inventés. Il les a depuis toujours.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ces",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "noms,",
+    "t": 0.226,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 0.586,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.866,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.146,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.266,
+    "d": 0.2
+   },
+   {
+    "mot": "inventés.",
+    "t": 1.426,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.676,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.506,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.666,
+    "d": 0.2
+   },
+   {
+    "mot": "depuis",
+    "t": 2.826,
+    "d": 0.2
+   },
+   {
+    "mot": "toujours.",
+    "t": 3.026,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88458
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.686,
+  "entendu": "C'est non, personne ne les a inventés, il les a depuis toujours."
+ },
+ {
   "id": "t17p0",
   "scene": 17,
   "texte": "Terminons par trois questions.",
@@ -3939,6 +4961,79 @@
   "entendu": "Pour la prochaine fois, voici ton travail."
  },
  {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Répète le mot وَاحِد, en pensant à son sens.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.465,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.565,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاحِد",
+    "t": 1.002,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.166,
+    "d": 0.2
+   },
+   {
+    "mot": "pensant",
+    "t": 2.295,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.635,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 2.735,
+    "d": 0.2
+   },
+   {
+    "mot": "sens.",
+    "t": 2.835,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22839
+   ],
+   [
+    true,
+    24039,
+    44776
+   ],
+   [
+    false,
+    51976,
+    80035
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.335,
+  "entendu": "répète le mot en pensant à son sens"
+ },
+ {
   "id": "t18p2",
   "scene": 18,
   "texte": "Et réécoute la sourate cent douze, plusieurs fois.",
@@ -3994,6 +5089,114 @@
   ],
   "duree": 2.956,
   "entendu": "et réécoute la sourate 112 plusieurs fois."
+ },
+ {
+  "id": "t18p3",
+  "scene": 18,
+  "texte": "Dans la leçon trois, nous continuerons ce chapitre avec la parole de Dieu, le destin et les prophètes.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.181,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.321,
+    "d": 0.2
+   },
+   {
+    "mot": "trois,",
+    "t": 0.571,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.141,
+    "d": 0.2
+   },
+   {
+    "mot": "continuerons",
+    "t": 1.201,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.921,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre",
+    "t": 2.041,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.521,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.681,
+    "d": 0.2
+   },
+   {
+    "mot": "parole",
+    "t": 2.841,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.121,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 3.341,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.241,
+    "d": 0.2
+   },
+   {
+    "mot": "destin",
+    "t": 4.501,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.921,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 5.241,
+    "d": 0.2
+   },
+   {
+    "mot": "prophètes.",
+    "t": 5.361,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    144513
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.021,
+  "entendu": "Dans la Leçon III, nous continuerons ce chapitre avec la parole de Dieu, le destin et les prophètes."
  },
  {
   "id": "t18p4",

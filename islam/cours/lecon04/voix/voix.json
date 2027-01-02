@@ -86,6 +86,197 @@
   "entendu": "Bienvenue dans cette quatrième leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Que se passe-t-il après la mort ? Tout le monde se pose un jour cette question.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Que",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "passe",
+    "t": 0.301,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.641,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 0.741,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.941,
+    "d": 0.2
+   },
+   {
+    "mot": "mort",
+    "t": 1.121,
+    "d": 0.2
+   },
+   {
+    "mot": "Tout",
+    "t": 2.281,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.461,
+    "d": 0.2
+   },
+   {
+    "mot": "monde",
+    "t": 2.561,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 2.761,
+    "d": 0.2
+   },
+   {
+    "mot": "pose",
+    "t": 2.961,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.221,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 3.381,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 3.581,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 3.741,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101776
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.241,
+  "entendu": "Que se passe-t-il après la mort ? Tout le monde se pose un jour cette question."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Aujourd'hui, nous allons voir ce que nous promet اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.209,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 0.949,
+    "d": 0.2
+   },
+   {
+    "mot": "allons",
+    "t": 0.969,
+    "d": 0.2
+   },
+   {
+    "mot": "voir",
+    "t": 1.209,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.509,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.769,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.909,
+    "d": 0.2
+   },
+   {
+    "mot": "promet",
+    "t": 2.009,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 2.599,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 3.151,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 3.965,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    61174
+   ],
+   [
+    true,
+    62374,
+    74432
+   ],
+   [
+    true,
+    75632,
+    114677
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.778,
+  "entendu": "Aujourd'hui, nous allons voir ce que nous promets. Allah subhanahu wa ta'al."
+ },
+ {
   "id": "t02p0",
   "scene": 2,
   "texte": "D'abord, deux questions sur la leçon précédente.",
@@ -779,6 +970,104 @@
   "entendu": "est-ce difficile à croire ? Il nous a créé une première fois. Il nous fera revenir."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie : le pardon. Et si j'ai mal agi ? Est-ce que tout est perdu ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.307,
+    "d": 0.2
+   },
+   {
+    "mot": "pardon.",
+    "t": 1.367,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.187,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 2.247,
+    "d": 0.2
+   },
+   {
+    "mot": "j'",
+    "t": 2.427,
+    "d": 0.2
+   },
+   {
+    "mot": "ai",
+    "t": 2.567,
+    "d": 0.2
+   },
+   {
+    "mot": "mal",
+    "t": 2.627,
+    "d": 0.2
+   },
+   {
+    "mot": "agi",
+    "t": 2.767,
+    "d": 0.2
+   },
+   {
+    "mot": "Est",
+    "t": 3.527,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.587,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.707,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 3.767,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.947,
+    "d": 0.2
+   },
+   {
+    "mot": "perdu",
+    "t": 4.107,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    110565
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.607,
+  "entendu": "Troisième partie, le pardon, et si j'ai mal agi, est-ce que tout est perdu ?"
+ },
+ {
   "id": "t05p1",
   "scene": 5,
   "texte": "Non. Dieu multiplie le bien que font les croyants.",
@@ -1119,6 +1408,938 @@
   "entendu": "Encore une fois, à ta haute."
  },
  {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Celui qui évite les fautes graves, Dieu lui pardonne aussi les petites.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.382,
+    "d": 0.2
+   },
+   {
+    "mot": "évite",
+    "t": 0.522,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.882,
+    "d": 0.2
+   },
+   {
+    "mot": "fautes",
+    "t": 1.022,
+    "d": 0.2
+   },
+   {
+    "mot": "graves,",
+    "t": 1.262,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.062,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 2.362,
+    "d": 0.2
+   },
+   {
+    "mot": "pardonne",
+    "t": 2.522,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 3.082,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.322,
+    "d": 0.2
+   },
+   {
+    "mot": "petites.",
+    "t": 3.502,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    97958
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.082,
+  "entendu": "Celui qui évite les fautes graves, Dieu lui pardonne aussi les petites."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Et celui qui meurt sans s'être repenti d'une faute grave ? C'est Dieu qui décide.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "celui",
+    "t": 0.125,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.305,
+    "d": 0.2
+   },
+   {
+    "mot": "meurt",
+    "t": 0.525,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 0.825,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 1.075,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 1.075,
+    "d": 0.2
+   },
+   {
+    "mot": "repenti",
+    "t": 1.245,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.825,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.885,
+    "d": 0.2
+   },
+   {
+    "mot": "faute",
+    "t": 1.965,
+    "d": 0.2
+   },
+   {
+    "mot": "grave",
+    "t": 2.245,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 2.865,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.285,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 3.365,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.645,
+    "d": 0.2
+   },
+   {
+    "mot": "décide.",
+    "t": 3.865,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    107646
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.485,
+  "entendu": "et celui qui meurt sans être repenti d'une faute grave, c'est Dieu qui décide."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Mais Dieu ne pardonne pas qu'on adore un autre avec lui. Le reste, il le pardonne à qui il veut.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 0.177,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 0.357,
+    "d": 0.2
+   },
+   {
+    "mot": "pardonne",
+    "t": 0.537,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.997,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.137,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.317,
+    "d": 0.2
+   },
+   {
+    "mot": "adore",
+    "t": 1.397,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.677,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 1.877,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 2.117,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 2.317,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 3.477,
+    "d": 0.2
+   },
+   {
+    "mot": "reste,",
+    "t": 3.657,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 4.517,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.617,
+    "d": 0.2
+   },
+   {
+    "mot": "pardonne",
+    "t": 4.777,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.257,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 5.277,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 5.477,
+    "d": 0.2
+   },
+   {
+    "mot": "veut.",
+    "t": 5.597,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    141518
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.897,
+  "entendu": "Mais Dieu ne pardonne pas qu'on adore un autre avec lui. Le reste, il le pardonne à qui il veut."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Un croyant peut être puni par le Feu pour ses fautes. Mais Dieu l'en fera sortir, grâce à sa foi.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Un",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "croyant",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 0.642,
+    "d": 0.2
+   },
+   {
+    "mot": "être",
+    "t": 0.822,
+    "d": 0.2
+   },
+   {
+    "mot": "puni",
+    "t": 1.022,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 1.562,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.742,
+    "d": 0.2
+   },
+   {
+    "mot": "Feu",
+    "t": 1.882,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.082,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.282,
+    "d": 0.2
+   },
+   {
+    "mot": "fautes.",
+    "t": 2.442,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 3.502,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 3.702,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.982,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 4.122,
+    "d": 0.2
+   },
+   {
+    "mot": "fera",
+    "t": 4.182,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir,",
+    "t": 4.342,
+    "d": 0.2
+   },
+   {
+    "mot": "grâce",
+    "t": 4.802,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 5.242,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 5.442,
+    "d": 0.2
+   },
+   {
+    "mot": "foi.",
+    "t": 5.542,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    143857
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.994,
+  "entendu": "Un croyant peut être puni par le feu pour ses fautes, mais Dieu l'en fera sortir grâce à sa foi."
+ },
+ {
+  "id": "t08p1",
+  "scene": 8,
+  "texte": "Et il le fera entrer dans son Paradis.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.156,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.376,
+    "d": 0.2
+   },
+   {
+    "mot": "fera",
+    "t": 0.556,
+    "d": 0.2
+   },
+   {
+    "mot": "entrer",
+    "t": 0.836,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.376,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 1.456,
+    "d": 0.2
+   },
+   {
+    "mot": "Paradis.",
+    "t": 1.596,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49350
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.056,
+  "entendu": "et il le fera entrer dans son paradis."
+ },
+ {
+  "id": "t08p2",
+  "scene": 8,
+  "texte": "Car aucun bien n'est perdu. Écoute ce verset de la sourate quatre-vingt-dix-neuf.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Car",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "aucun",
+    "t": 0.15,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 0.47,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.83,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.01,
+    "d": 0.2
+   },
+   {
+    "mot": "perdu.",
+    "t": 1.07,
+    "d": 0.2
+   },
+   {
+    "mot": "Écoute",
+    "t": 2.07,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.43,
+    "d": 0.2
+   },
+   {
+    "mot": "verset",
+    "t": 2.71,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.07,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.17,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 3.27,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 3.52,
+    "d": 0.2
+   },
+   {
+    "mot": "vingt",
+    "t": 3.77,
+    "d": 0.2
+   },
+   {
+    "mot": "dix",
+    "t": 4.02,
+    "d": 0.2
+   },
+   {
+    "mot": "neuf.",
+    "t": 4.27,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    117180
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.883,
+  "entendu": "car aucun bien n'est perdu. Écoute ce verset de la sourate 99."
+ },
+ {
+  "id": "t08p3",
+  "scene": 8,
+  "texte": "En voici le sens : « Quiconque fait un bien, fût-ce du poids d'un atome, le verra. » Un atome, c'est une chose minuscule.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "voici",
+    "t": 0.145,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.485,
+    "d": 0.2
+   },
+   {
+    "mot": "sens",
+    "t": 0.605,
+    "d": 0.2
+   },
+   {
+    "mot": "Quiconque",
+    "t": 0.855,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 1.825,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.025,
+    "d": 0.2
+   },
+   {
+    "mot": "bien,",
+    "t": 2.145,
+    "d": 0.2
+   },
+   {
+    "mot": "fût",
+    "t": 2.395,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.645,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 3.125,
+    "d": 0.2
+   },
+   {
+    "mot": "poids",
+    "t": 3.305,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 3.605,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 3.665,
+    "d": 0.2
+   },
+   {
+    "mot": "atome,",
+    "t": 3.725,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.545,
+    "d": 0.2
+   },
+   {
+    "mot": "verra.",
+    "t": 4.645,
+    "d": 0.2
+   },
+   {
+    "mot": "Un",
+    "t": 5.645,
+    "d": 0.2
+   },
+   {
+    "mot": "atome,",
+    "t": 5.845,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 6.525,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 6.765,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 6.805,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 6.965,
+    "d": 0.2
+   },
+   {
+    "mot": "minuscule.",
+    "t": 7.185,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    191159
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.965,
+  "entendu": "En voici le sens, quiconque fait un bien fuce du poids d'un atome le verra. Un atome, c'est une chose minuscule."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Le Prophète, lui aussi, aidera les siens. Il demandera pour eux le pardon de Dieu. Cela s'appelle l'intercession.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète,",
+    "t": 0.193,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.793,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi,",
+    "t": 1.093,
+    "d": 0.2
+   },
+   {
+    "mot": "aidera",
+    "t": 1.553,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.093,
+    "d": 0.2
+   },
+   {
+    "mot": "siens.",
+    "t": 2.253,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 3.313,
+    "d": 0.2
+   },
+   {
+    "mot": "demandera",
+    "t": 3.433,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.953,
+    "d": 0.2
+   },
+   {
+    "mot": "eux",
+    "t": 4.213,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.353,
+    "d": 0.2
+   },
+   {
+    "mot": "pardon",
+    "t": 4.513,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.833,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 5.053,
+    "d": 0.2
+   },
+   {
+    "mot": "Cela",
+    "t": 5.953,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 6.293,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 6.493,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.773,
+    "d": 0.2
+   },
+   {
+    "mot": "intercession.",
+    "t": 7.073,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    189529
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.897,
+  "entendu": "Le prophète, lui aussi, aidera les siens. Il demandera pour eux le pardon de Dieu. Cela s'appelle l'intercession."
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Grâce à elle, des musulmans qui avaient fait des fautes graves sortiront de l'Enfer.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Grâce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.406,
+    "d": 0.2
+   },
+   {
+    "mot": "elle,",
+    "t": 0.546,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 1.206,
+    "d": 0.2
+   },
+   {
+    "mot": "musulmans",
+    "t": 1.306,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.846,
+    "d": 0.2
+   },
+   {
+    "mot": "avaient",
+    "t": 1.986,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.166,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 2.386,
+    "d": 0.2
+   },
+   {
+    "mot": "fautes",
+    "t": 2.526,
+    "d": 0.2
+   },
+   {
+    "mot": "graves",
+    "t": 2.926,
+    "d": 0.2
+   },
+   {
+    "mot": "sortiront",
+    "t": 3.286,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.166,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.266,
+    "d": 0.2
+   },
+   {
+    "mot": "Enfer.",
+    "t": 4.386,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    116791
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.866,
+  "entendu": "Grâce à elle, des musulmans qui avaient fait des fautes graves sortiront de l'enfer."
+ },
+ {
   "id": "t10p0",
   "scene": 10,
   "texte": "Quatrième partie. Où va-t-on ensuite ? D'abord, le Paradis.",
@@ -1373,6 +2594,220 @@
   "entendu": "En arabe, on dit al-jen, c'est une maison où l'on reste pour toujours."
  },
  {
+  "id": "t11p0",
+  "scene": 11,
+  "texte": "Et quelle est la plus belle récompense du Paradis ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "quelle",
+    "t": 0.123,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.343,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.483,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.603,
+    "d": 0.2
+   },
+   {
+    "mot": "belle",
+    "t": 0.783,
+    "d": 0.2
+   },
+   {
+    "mot": "récompense",
+    "t": 1.103,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 1.743,
+    "d": 0.2
+   },
+   {
+    "mot": "Paradis",
+    "t": 1.863,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56711
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.363,
+  "entendu": "et quelle est la plus belle récompense du paradis."
+ },
+ {
+  "id": "t11p1",
+  "scene": 11,
+  "texte": "Ses habitants verront Dieu.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ses",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "habitants",
+    "t": 0.237,
+    "d": 0.2
+   },
+   {
+    "mot": "verront",
+    "t": 0.837,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 1.237,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    40990
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.708,
+  "entendu": "Ces habitants verront Dieu."
+ },
+ {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "C'est aussi de ce Paradis qu'Adam, que la paix soit sur lui, est descendu sur la terre.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "C'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.148,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.268,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.528,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.748,
+    "d": 0.2
+   },
+   {
+    "mot": "Paradis",
+    "t": 0.908,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.158,
+    "d": 0.2
+   },
+   {
+    "mot": "Adam,",
+    "t": 1.408,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.828,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.328,
+    "d": 0.2
+   },
+   {
+    "mot": "paix",
+    "t": 2.468,
+    "d": 0.2
+   },
+   {
+    "mot": "soit",
+    "t": 2.708,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.928,
+    "d": 0.2
+   },
+   {
+    "mot": "lui,",
+    "t": 3.148,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.398,
+    "d": 0.2
+   },
+   {
+    "mot": "descendu",
+    "t": 3.868,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 4.368,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.528,
+    "d": 0.2
+   },
+   {
+    "mot": "terre.",
+    "t": 4.688,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    126598
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.275,
+  "entendu": "C'est aussi de ce paradis cadent que la paix soit sur lui et descendu sur la terre."
+ },
+ {
   "id": "t12p0",
   "scene": 12,
   "texte": "Il y a aussi l'Enfer.",
@@ -1612,6 +3047,245 @@
   "entendu": "Mais le juge, c'est Dieu. Ce n'est pas nous."
  },
  {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Cinquième partie : le jugement.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.498,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.318,
+    "d": 0.2
+   },
+   {
+    "mot": "jugement.",
+    "t": 1.418,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48442
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.018,
+  "entendu": "Cinquième partie, le jugement."
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Ce jour-là, Dieu viendra, avec les anges, en rangs. Et chacun rendra ses comptes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 0.194,
+    "d": 0.2
+   },
+   {
+    "mot": "là,",
+    "t": 0.414,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 0.954,
+    "d": 0.2
+   },
+   {
+    "mot": "viendra,",
+    "t": 1.194,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.774,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.234,
+    "d": 0.2
+   },
+   {
+    "mot": "anges,",
+    "t": 2.494,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.894,
+    "d": 0.2
+   },
+   {
+    "mot": "rangs.",
+    "t": 3.144,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 3.574,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun",
+    "t": 4.354,
+    "d": 0.2
+   },
+   {
+    "mot": "rendra",
+    "t": 4.674,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 5.114,
+    "d": 0.2
+   },
+   {
+    "mot": "comptes.",
+    "t": 5.294,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    138096
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.754,
+  "entendu": "Ce jour-là, Dieu viendra avec les anges en rang et chacun rendra ses comptes."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Au marché, on pèse les fruits avec une balance. Et ce jour-là, que va-t-on peser ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Au",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "marché,",
+    "t": 0.109,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.809,
+    "d": 0.2
+   },
+   {
+    "mot": "pèse",
+    "t": 0.869,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.129,
+    "d": 0.2
+   },
+   {
+    "mot": "fruits",
+    "t": 1.269,
+    "d": 0.2
+   },
+   {
+    "mot": "avec",
+    "t": 1.509,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.709,
+    "d": 0.2
+   },
+   {
+    "mot": "balance.",
+    "t": 1.949,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.249,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.009,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 3.169,
+    "d": 0.2
+   },
+   {
+    "mot": "là,",
+    "t": 3.349,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.989,
+    "d": 0.2
+   },
+   {
+    "mot": "va",
+    "t": 4.209,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 4.349,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 4.429,
+    "d": 0.2
+   },
+   {
+    "mot": "peser",
+    "t": 4.489,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    120698
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.029,
+  "entendu": "Au marché, on pèse les fruits avec une balance, et ce jour-là, que va-t-on peser ?"
+ },
+ {
   "id": "t14p1",
   "scene": 14,
   "texte": "Nos actions. Tout ce que nous avons fait sera pesé.",
@@ -1678,6 +3352,64 @@
   "liaisons_absentes": [],
   "duree": 3.637,
   "entendu": "Nos actions, tout ce que nous avons fait sera pesé."
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Si le bien pèse lourd, on a réussi.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Si",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.174,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 0.274,
+    "d": 0.2
+   },
+   {
+    "mot": "pèse",
+    "t": 0.454,
+    "d": 0.2
+   },
+   {
+    "mot": "lourd,",
+    "t": 0.754,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.514,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.715,
+    "d": 0.2
+   },
+   {
+    "mot": "réussi.",
+    "t": 1.815,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    55548
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.314,
+  "entendu": "Si le bien pèse lourd, on a réussi."
  },
  {
   "id": "t15p0",
@@ -2057,6 +3789,122 @@
   "entendu": "En voici le sens, celui qui recevra son livre en sa main droite sera soumis à un jugement facile et retournera réjoui auprès de sa famille."
  },
  {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Et les autres ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.234,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 0.434,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    23255
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.969,
+  "entendu": "et les autres."
+ },
+ {
+  "id": "t17p1",
+  "scene": 17,
+  "texte": "Certains recevront leur livre derrière leur dos. Ceux-là iront dans le Feu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Certains",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "recevront",
+    "t": 0.437,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 0.687,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 0.937,
+    "d": 0.2
+   },
+   {
+    "mot": "derrière",
+    "t": 1.257,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 1.507,
+    "d": 0.2
+   },
+   {
+    "mot": "dos.",
+    "t": 1.797,
+    "d": 0.2
+   },
+   {
+    "mot": "Ceux",
+    "t": 2.047,
+    "d": 0.2
+   },
+   {
+    "mot": "là",
+    "t": 2.297,
+    "d": 0.2
+   },
+   {
+    "mot": "iront",
+    "t": 2.837,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 3.317,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.437,
+    "d": 0.2
+   },
+   {
+    "mot": "Feu.",
+    "t": 3.577,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94009
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.917,
+  "entendu": "Certains recevront leurs livres derrière leurs dos. Cela iront dans le feu."
+ },
+ {
   "id": "t18p0",
   "scene": 18,
   "texte": "Il y a enfin un pont que chacun devra franchir. En arabe : الصِّرَاط.",
@@ -2203,6 +4051,303 @@
   "entendu": "chacun passera selon ce qu'il a fait."
  },
  {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Les uns passeront vite, et seront sauvés. D'autres tomberont, à cause de leurs fautes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "uns",
+    "t": 0.178,
+    "d": 0.2
+   },
+   {
+    "mot": "passeront",
+    "t": 0.418,
+    "d": 0.2
+   },
+   {
+    "mot": "vite,",
+    "t": 0.798,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.018,
+    "d": 0.2
+   },
+   {
+    "mot": "seront",
+    "t": 1.738,
+    "d": 0.2
+   },
+   {
+    "mot": "sauvés.",
+    "t": 1.998,
+    "d": 0.2
+   },
+   {
+    "mot": "D'",
+    "t": 3.338,
+    "d": 0.2
+   },
+   {
+    "mot": "autres",
+    "t": 3.398,
+    "d": 0.2
+   },
+   {
+    "mot": "tomberont,",
+    "t": 3.598,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 4.278,
+    "d": 0.2
+   },
+   {
+    "mot": "cause",
+    "t": 4.818,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 5.018,
+    "d": 0.2
+   },
+   {
+    "mot": "leurs",
+    "t": 5.178,
+    "d": 0.2
+   },
+   {
+    "mot": "fautes.",
+    "t": 5.278,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    139145
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.798,
+  "entendu": "Les uns passeront vite et seront sauvés, d'autres tomberont à cause de leurs fautes."
+ },
+ {
+  "id": "t19p0",
+  "scene": 19,
+  "texte": "Et le Prophète aura un bassin, où viendra sa communauté.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.128,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "aura",
+    "t": 0.808,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.128,
+    "d": 0.2
+   },
+   {
+    "mot": "bassin,",
+    "t": 1.328,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 1.828,
+    "d": 0.2
+   },
+   {
+    "mot": "viendra",
+    "t": 2.368,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.828,
+    "d": 0.2
+   },
+   {
+    "mot": "communauté.",
+    "t": 2.988,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87563
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.648,
+  "entendu": "et le prophète aura un bassin où viendra sa communauté."
+ },
+ {
+  "id": "t19p1",
+  "scene": 19,
+  "texte": "Celui qui en boit n'aura plus jamais soif.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Celui",
+    "t": 0.013,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.393,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 0.513,
+    "d": 0.2
+   },
+   {
+    "mot": "boit",
+    "t": 0.763,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.873,
+    "d": 0.2
+   },
+   {
+    "mot": "aura",
+    "t": 1.053,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 1.253,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais",
+    "t": 1.373,
+    "d": 0.2
+   },
+   {
+    "mot": "soif.",
+    "t": 1.573,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    51662
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.153,
+  "entendu": "celui qui en bois n'aura plus jamais soif."
+ },
+ {
+  "id": "t19p2",
+  "scene": 19,
+  "texte": "Ceux qui ont abandonné ou changé la religion en seront écartés.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ceux",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.284,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 0.484,
+    "d": 0.2
+   },
+   {
+    "mot": "abandonné",
+    "t": 0.624,
+    "d": 0.2
+   },
+   {
+    "mot": "ou",
+    "t": 1.364,
+    "d": 0.2
+   },
+   {
+    "mot": "changé",
+    "t": 1.524,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.984,
+    "d": 0.2
+   },
+   {
+    "mot": "religion",
+    "t": 2.084,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.584,
+    "d": 0.2
+   },
+   {
+    "mot": "seront",
+    "t": 2.824,
+    "d": 0.2
+   },
+   {
+    "mot": "écartés.",
+    "t": 3.084,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    91768
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.824,
+  "entendu": "ceux qui ont abandonné ou changé la religion en seront écartés."
+ },
+ {
   "id": "t20p0",
   "scene": 20,
   "texte": "Terminons par trois questions.",
@@ -2241,6 +4386,69 @@
   "entendu": "Terminons par trois questions."
  },
  {
+  "id": "t20p1",
+  "scene": 20,
+  "texte": "Première question. Que veut dire le mot التَّوْبَة ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Première",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.311,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.171,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 1.271,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.411,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.611,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 1.731,
+    "d": 0.2
+   },
+   {
+    "mot": "التَّوْبَة",
+    "t": 2.144,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    50261
+   ],
+   [
+    true,
+    51461,
+    67266
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.803,
+  "entendu": "Première question, que veut dire le mot à ta haute ?"
+ },
+ {
   "id": "t20p2",
   "scene": 20,
   "texte": "Le repentir.",
@@ -2267,6 +4475,69 @@
   "liaisons_absentes": [],
   "duree": 1.08,
   "entendu": "le repentir."
+ },
+ {
+  "id": "t20p3",
+  "scene": 20,
+  "texte": "Deuxième question. Que pèseront les balances, au Jour Dernier ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.544,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.424,
+    "d": 0.2
+   },
+   {
+    "mot": "pèseront",
+    "t": 1.604,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.104,
+    "d": 0.2
+   },
+   {
+    "mot": "balances,",
+    "t": 2.224,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.724,
+    "d": 0.2
+   },
+   {
+    "mot": "Jour",
+    "t": 3.204,
+    "d": 0.2
+   },
+   {
+    "mot": "Dernier",
+    "t": 3.464,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    101282
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.22,
+  "entendu": "Deuxième question, que pèseront les balances au jour dernier ?"
  },
  {
   "id": "t20p4",
@@ -2305,6 +4576,102 @@
   "liaisons_absentes": [],
   "duree": 1.079,
   "entendu": "les actions des hommes."
+ },
+ {
+  "id": "t20p5",
+  "scene": 20,
+  "texte": "Troisième question. Comment s'appelle le pont que chacun devra franchir ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.421,
+    "d": 0.2
+   },
+   {
+    "mot": "Comment",
+    "t": 1.801,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 2.001,
+    "d": 0.2
+   },
+   {
+    "mot": "appelle",
+    "t": 2.201,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.401,
+    "d": 0.2
+   },
+   {
+    "mot": "pont",
+    "t": 2.641,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.881,
+    "d": 0.2
+   },
+   {
+    "mot": "chacun",
+    "t": 3.061,
+    "d": 0.2
+   },
+   {
+    "mot": "devra",
+    "t": 3.321,
+    "d": 0.2
+   },
+   {
+    "mot": "franchir",
+    "t": 3.681,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    102739
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.281,
+  "entendu": "Troisième question. Comment s'appelle le pont que chacun devra franchir ?"
+ },
+ {
+  "id": "t20p6",
+  "scene": 20,
+  "texte": "الصِّرَاط.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "الصِّرَاط",
+    "t": 0.0,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    true,
+    0,
+    17299
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 0.721,
+  "entendu": "أسراط"
  },
  {
   "id": "t21p0",
@@ -2358,6 +4725,210 @@
   "liaisons_absentes": [],
   "duree": 2.729,
   "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t21p1",
+  "scene": 21,
+  "texte": "Répète le mot التَّوْبَة.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.435,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.555,
+    "d": 0.2
+   },
+   {
+    "mot": "التَّوْبَة",
+    "t": 0.963,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    21910
+   ],
+   [
+    true,
+    23110,
+    38915
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.621,
+  "entendu": "Répète le mot. Attends."
+ },
+ {
+  "id": "t21p2",
+  "scene": 21,
+  "texte": "Et réécoute le verset de l'atome. Il est très court.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "réécoute",
+    "t": 0.175,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.695,
+    "d": 0.2
+   },
+   {
+    "mot": "verset",
+    "t": 0.835,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.175,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.275,
+    "d": 0.2
+   },
+   {
+    "mot": "atome.",
+    "t": 1.375,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 2.135,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.375,
+    "d": 0.2
+   },
+   {
+    "mot": "très",
+    "t": 2.475,
+    "d": 0.2
+   },
+   {
+    "mot": "court.",
+    "t": 2.675,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76682
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.195,
+  "entendu": "et réécoute le verset de l'atome. Il est très court."
+ },
+ {
+  "id": "t21p3",
+  "scene": 21,
+  "texte": "Dans la leçon cinq, nous terminerons ce chapitre : qu'est-ce que la foi ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.222,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon",
+    "t": 0.382,
+    "d": 0.2
+   },
+   {
+    "mot": "cinq,",
+    "t": 0.632,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.482,
+    "d": 0.2
+   },
+   {
+    "mot": "terminerons",
+    "t": 1.542,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.122,
+    "d": 0.2
+   },
+   {
+    "mot": "chapitre",
+    "t": 2.282,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 3.182,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.362,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.442,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.582,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.662,
+    "d": 0.2
+   },
+   {
+    "mot": "foi",
+    "t": 3.782,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    100358
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.182,
+  "entendu": "Dans la leçon 5, nous terminerons ce chapitre. Qu'est-ce que la foi ?"
  },
  {
   "id": "t21p4",

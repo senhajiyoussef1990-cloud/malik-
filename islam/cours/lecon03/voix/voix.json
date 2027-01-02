@@ -86,6 +86,147 @@
   "entendu": "Bienvenue dans cette troisième leçon."
  },
  {
+  "id": "t01p0",
+  "scene": 1,
+  "texte": "Nous continuons à découvrir اللَّه, سُبْحَانَهُ وَتَعَالَى.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Nous",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "continuons",
+    "t": 0.172,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.952,
+    "d": 0.2
+   },
+   {
+    "mot": "découvrir",
+    "t": 1.072,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 2.074,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 2.626,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 3.44,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    48572
+   ],
+   [
+    true,
+    49772,
+    61830
+   ],
+   [
+    true,
+    63030,
+    102075
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.253,
+  "entendu": "Nous continuons à découvrir. Allah subhanahu wa ta'al."
+ },
+ {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "Aujourd'hui, nous parlons de sa parole, du destin et des prophètes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Aujourd'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "hui,",
+    "t": 0.189,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 0.849,
+    "d": 0.2
+   },
+   {
+    "mot": "parlons",
+    "t": 0.909,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.329,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 1.449,
+    "d": 0.2
+   },
+   {
+    "mot": "parole,",
+    "t": 1.589,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.249,
+    "d": 0.2
+   },
+   {
+    "mot": "destin",
+    "t": 2.409,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.829,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.149,
+    "d": 0.2
+   },
+   {
+    "mot": "prophètes.",
+    "t": 3.309,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93827
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.909,
+  "entendu": "Aujourd'hui, nous parlons de sa parole du destin et des prophètes."
+ },
+ {
   "id": "t02p0",
   "scene": 2,
   "texte": "D'abord, deux questions sur la leçon précédente.",
@@ -141,6 +282,87 @@
   ],
   "duree": 2.737,
   "entendu": "D'abord, deux questions sur la leçon précédente."
+ },
+ {
+  "id": "t02p1",
+  "scene": 2,
+  "texte": "Que veut dire le mot وَاحِد ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Que",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 0.134,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 0.274,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.434,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.554,
+    "d": 0.2
+   },
+   {
+    "mot": "وَاحِد",
+    "t": 0.982,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22364
+   ],
+   [
+    true,
+    23564,
+    44301
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.846,
+  "entendu": "Que veut dire le mot ? WAHD !"
+ },
+ {
+  "id": "t02p2",
+  "scene": 2,
+  "texte": "Un, unique.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Un,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "unique.",
+    "t": 0.262,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    32678
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.362,
+  "entendu": "Un unique."
  },
  {
   "id": "t02p3",
@@ -199,6 +421,94 @@
   "liaisons_absentes": [],
   "duree": 1.887,
   "entendu": "Et à combien de choses faut-il croire ?"
+ },
+ {
+  "id": "t02p4",
+  "scene": 2,
+  "texte": "Six. Dieu, ses anges, ses livres, ses messagers, le Jour Dernier et la prédestination.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Six.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 0.959,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 1.539,
+    "d": 0.2
+   },
+   {
+    "mot": "anges,",
+    "t": 1.639,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 2.399,
+    "d": 0.2
+   },
+   {
+    "mot": "livres,",
+    "t": 2.499,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 3.179,
+    "d": 0.2
+   },
+   {
+    "mot": "messagers,",
+    "t": 3.259,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.159,
+    "d": 0.2
+   },
+   {
+    "mot": "Jour",
+    "t": 4.239,
+    "d": 0.2
+   },
+   {
+    "mot": "Dernier",
+    "t": 4.459,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.839,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 5.079,
+    "d": 0.2
+   },
+   {
+    "mot": "prédestination.",
+    "t": 5.199,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    145905
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.079,
+  "entendu": "6. Dieu, ses anges, ses livres, ses messagers, le jour dernier et la prédestination."
  },
  {
   "id": "t03p0",
@@ -453,6 +763,109 @@
   "liaisons_absentes": [],
   "duree": 3.259,
   "entendu": "Moïse est un prophète, c'est-à-dire un homme envoyé par Dieu."
+ },
+ {
+  "id": "t03p3",
+  "scene": 3,
+  "texte": "Dieu s'est aussi montré à une montagne. Et la montagne s'est écroulée, devant sa grandeur.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.324,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.504,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.564,
+    "d": 0.2
+   },
+   {
+    "mot": "montré",
+    "t": 0.784,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.224,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 1.324,
+    "d": 0.2
+   },
+   {
+    "mot": "montagne.",
+    "t": 1.444,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.044,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.844,
+    "d": 0.2
+   },
+   {
+    "mot": "montagne",
+    "t": 2.984,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 3.464,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.714,
+    "d": 0.2
+   },
+   {
+    "mot": "écroulée,",
+    "t": 3.964,
+    "d": 0.2
+   },
+   {
+    "mot": "devant",
+    "t": 4.244,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 4.944,
+    "d": 0.2
+   },
+   {
+    "mot": "grandeur.",
+    "t": 5.204,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    140149
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.84,
+  "entendu": "Dieu s'est aussi montré à une montagne et la montagne s'était croulée devant sa grandeur."
  },
  {
   "id": "t04p0",
@@ -794,6 +1207,710 @@
   ],
   "duree": 5.36,
   "entendu": "C'est pourquoi le musulman lit le Coran avec tant de respect. Ce n'est pas la parole d'un homme."
+ },
+ {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Troisième partie : le destin. Dans la vie, il y a des jours doux, et des jours amers.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.247,
+    "d": 0.2
+   },
+   {
+    "mot": "destin.",
+    "t": 1.327,
+    "d": 0.2
+   },
+   {
+    "mot": "Dans",
+    "t": 2.447,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.547,
+    "d": 0.2
+   },
+   {
+    "mot": "vie,",
+    "t": 2.727,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.227,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.247,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.367,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.467,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 3.587,
+    "d": 0.2
+   },
+   {
+    "mot": "doux,",
+    "t": 3.827,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.407,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 4.547,
+    "d": 0.2
+   },
+   {
+    "mot": "jours",
+    "t": 4.707,
+    "d": 0.2
+   },
+   {
+    "mot": "amers.",
+    "t": 4.927,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    133168
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.549,
+  "entendu": "Troisième partie, le destin. Dans la vie, il y a des jours doux et des jours amer."
+ },
+ {
+  "id": "t05p1",
+  "scene": 5,
+  "texte": "Le musulman croit que tout cela, c'est Dieu qui l'a décidé : le bien et le mal, le doux et l'amer.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 0.139,
+    "d": 0.2
+   },
+   {
+    "mot": "croit",
+    "t": 0.599,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.939,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 1.019,
+    "d": 0.2
+   },
+   {
+    "mot": "cela,",
+    "t": 1.179,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.879,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.119,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.219,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.479,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.679,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 2.779,
+    "d": 0.2
+   },
+   {
+    "mot": "décidé",
+    "t": 2.799,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.679,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 3.759,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 4.099,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 4.439,
+    "d": 0.2
+   },
+   {
+    "mot": "mal,",
+    "t": 4.539,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 5.299,
+    "d": 0.2
+   },
+   {
+    "mot": "doux",
+    "t": 5.359,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 5.799,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 6.049,
+    "d": 0.2
+   },
+   {
+    "mot": "amer.",
+    "t": 6.299,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    156451
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.519,
+  "entendu": "Le musulman croit que tout cela, c'est Dieu qui l'a décidé, le bien et le mal, le doux et la mer."
+ },
+ {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Dieu connaît chaque chose avant qu'elle arrive.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dieu",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "connaît",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "chaque",
+    "t": 0.718,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 0.918,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 1.318,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.538,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 1.698,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive.",
+    "t": 1.778,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    55821
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.326,
+  "entendu": "Dieu connaît chaque chose avant qu'elle arrive."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Nos paroles, nos actes : il les connaissait déjà, et il les avait décidés.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Nos",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "paroles,",
+    "t": 0.197,
+    "d": 0.2
+   },
+   {
+    "mot": "nos",
+    "t": 0.737,
+    "d": 0.2
+   },
+   {
+    "mot": "actes",
+    "t": 0.797,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.047,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.517,
+    "d": 0.2
+   },
+   {
+    "mot": "connaissait",
+    "t": 1.767,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà,",
+    "t": 2.077,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.317,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.567,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.837,
+    "d": 0.2
+   },
+   {
+    "mot": "avait",
+    "t": 3.087,
+    "d": 0.2
+   },
+   {
+    "mot": "décidés.",
+    "t": 3.157,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90170
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.757,
+  "entendu": "Nos paroles, nos actes, ils les connaissaient déjà et ils les avaient décidés."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Par sa grâce, Dieu guide qui il veut, et il l'aide.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Par",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 0.163,
+    "d": 0.2
+   },
+   {
+    "mot": "grâce,",
+    "t": 0.323,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.123,
+    "d": 0.2
+   },
+   {
+    "mot": "guide",
+    "t": 1.243,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.543,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.763,
+    "d": 0.2
+   },
+   {
+    "mot": "veut,",
+    "t": 1.923,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.183,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.803,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.943,
+    "d": 0.2
+   },
+   {
+    "mot": "aide.",
+    "t": 3.063,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    81192
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.383,
+  "entendu": "par sa grâce, Dieu guide qui il veut et il l'aide."
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Et dans sa justice, il égare qui il veut.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.128,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 0.248,
+    "d": 0.2
+   },
+   {
+    "mot": "justice,",
+    "t": 0.408,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.308,
+    "d": 0.2
+   },
+   {
+    "mot": "égare",
+    "t": 1.408,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.688,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.888,
+    "d": 0.2
+   },
+   {
+    "mot": "veut.",
+    "t": 2.008,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    54919
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.288,
+  "entendu": "Et dans sa justice, il égare qui il veut."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Rien n'arrive dans son royaume sans qu'il le veuille. Et personne ne peut se passer de lui.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Rien",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.306,
+    "d": 0.2
+   },
+   {
+    "mot": "arrive",
+    "t": 0.386,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 0.566,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 0.746,
+    "d": 0.2
+   },
+   {
+    "mot": "royaume",
+    "t": 0.906,
+    "d": 0.2
+   },
+   {
+    "mot": "sans",
+    "t": 1.386,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.586,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.746,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.786,
+    "d": 0.2
+   },
+   {
+    "mot": "veuille.",
+    "t": 1.946,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.346,
+    "d": 0.2
+   },
+   {
+    "mot": "personne",
+    "t": 3.066,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 3.406,
+    "d": 0.2
+   },
+   {
+    "mot": "peut",
+    "t": 3.686,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 3.806,
+    "d": 0.2
+   },
+   {
+    "mot": "passer",
+    "t": 3.926,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 4.166,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 4.326,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    109097
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.546,
+  "entendu": "Rien n'arrive dans son royaume sans qu'il le veuille et personne ne peut se passer de lui."
+ },
+ {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Quatrième partie : les envoyés. Pourquoi Dieu envoie-t-il des prophètes ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.466,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.366,
+    "d": 0.2
+   },
+   {
+    "mot": "envoyés.",
+    "t": 1.616,
+    "d": 0.2
+   },
+   {
+    "mot": "Pourquoi",
+    "t": 2.546,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.766,
+    "d": 0.2
+   },
+   {
+    "mot": "envoie",
+    "t": 3.086,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 3.446,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 3.526,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 3.606,
+    "d": 0.2
+   },
+   {
+    "mot": "prophètes",
+    "t": 3.726,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    104993
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.375,
+  "entendu": "Quatrième partie, les envoyer. Pourquoi Dieu envoie-t-il des prophètes ?"
  },
  {
   "id": "t08p1",
@@ -1268,6 +2385,59 @@
   ],
   "duree": 7.19,
   "entendu": "Tu entends la ressemblance avec le titre de notre livre ? Arressale. C'est le message, la lettre que l'on envoie."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Qui est le dernier de ces envoyés ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Qui",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.185,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.345,
+    "d": 0.2
+   },
+   {
+    "mot": "dernier",
+    "t": 0.465,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.965,
+    "d": 0.2
+   },
+   {
+    "mot": "ces",
+    "t": 1.215,
+    "d": 0.2
+   },
+   {
+    "mot": "envoyés",
+    "t": 1.365,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49549
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.065,
+  "entendu": "qui est le dernier de ses envoyés."
  },
  {
   "id": "t10p1",
@@ -2788,6 +3958,79 @@
   "entendu": "envoyer, messager."
  },
  {
+  "id": "t14p5",
+  "scene": 14,
+  "texte": "Troisième question. Y a-t-il un prophète après مُحَمَّد ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.401,
+    "d": 0.2
+   },
+   {
+    "mot": "Y",
+    "t": 1.361,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.441,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 1.501,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.581,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.661,
+    "d": 0.2
+   },
+   {
+    "mot": "prophète",
+    "t": 1.761,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 2.161,
+    "d": 0.2
+   },
+   {
+    "mot": "مُحَمَّد",
+    "t": 2.767,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65210
+   ],
+   [
+    true,
+    66410,
+    86046
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.585,
+  "entendu": "Troisième question. Y a-t-il un prophète après ? Mohamed."
+ },
+ {
   "id": "t14p6",
   "scene": 14,
   "texte": "Non. Il est le dernier.",
@@ -2880,6 +4123,112 @@
   ],
   "duree": 2.729,
   "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Répète le mot رَسُول.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.435,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.555,
+    "d": 0.2
+   },
+   {
+    "mot": "رَسُول",
+    "t": 0.963,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    21910
+   ],
+   [
+    true,
+    23110,
+    39996
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.667,
+  "entendu": "Répète le mot. Rassoule !"
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Et réécoute le verset de la sourate trente-trois.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "réécoute",
+    "t": 0.175,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.715,
+    "d": 0.2
+   },
+   {
+    "mot": "verset",
+    "t": 0.855,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.255,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.375,
+    "d": 0.2
+   },
+   {
+    "mot": "sourate",
+    "t": 1.515,
+    "d": 0.2
+   },
+   {
+    "mot": "trente",
+    "t": 1.895,
+    "d": 0.2
+   },
+   {
+    "mot": "trois.",
+    "t": 2.155,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    66416
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.767,
+  "entendu": "et réécoute le verset de la sourate 33."
  },
  {
   "id": "t15p3",

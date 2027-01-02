@@ -169,6 +169,104 @@
   "entendu": "Avec cette leçon, nous terminons la première partie de notre cours, la foi."
  },
  {
+  "id": "t01p1",
+  "scene": 1,
+  "texte": "À la fin, tu sauras ce qu'est la foi, et ce qui la fait grandir.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.133,
+    "d": 0.2
+   },
+   {
+    "mot": "fin,",
+    "t": 0.213,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.913,
+    "d": 0.2
+   },
+   {
+    "mot": "sauras",
+    "t": 0.973,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.353,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.513,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.653,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.693,
+    "d": 0.2
+   },
+   {
+    "mot": "foi,",
+    "t": 1.813,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.053,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.653,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.903,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.153,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 3.153,
+    "d": 0.2
+   },
+   {
+    "mot": "grandir.",
+    "t": 3.173,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94437
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.935,
+  "entendu": "À la fin, tu sauras ce qu'est la foi et ce qu'il a fait grandir."
+ },
+ {
   "id": "t02p0",
   "scene": 2,
   "texte": "D'abord, deux questions sur la leçon précédente.",
@@ -1015,6 +1113,89 @@
   "entendu": "Quand on fait le bien, la foi grandit. Quand on le fait moins, elle baisse. Ne t'étonne donc pas de la sentir changée."
  },
  {
+  "id": "t05p0",
+  "scene": 5,
+  "texte": "Dire que l'on croit, c'est bien. Mais il faut aussi agir.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dire",
+    "t": 0.018,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.338,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.538,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.638,
+    "d": 0.2
+   },
+   {
+    "mot": "croit,",
+    "t": 0.698,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 1.178,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 1.338,
+    "d": 0.2
+   },
+   {
+    "mot": "bien.",
+    "t": 1.458,
+    "d": 0.2
+   },
+   {
+    "mot": "Mais",
+    "t": 2.298,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.638,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 2.778,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.918,
+    "d": 0.2
+   },
+   {
+    "mot": "agir.",
+    "t": 3.218,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88758
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.698,
+  "entendu": "dire que l'on croit, c'est bien, mais il faut aussi agir."
+ },
+ {
   "id": "t05p1",
   "scene": 5,
   "texte": "Ce que tu dis et ce que tu fais ne valent que par ton intention.",
@@ -1189,6 +1370,89 @@
   "liaisons_absentes": [],
   "duree": 3.402,
   "entendu": "L'intention, c'est ce que tu veux vraiment au fond de toi."
+ },
+ {
+  "id": "t05p3",
+  "scene": 5,
+  "texte": "Et tout cela doit suivre la سُنَّة, l'exemple du Prophète.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 0.127,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 0.247,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "suivre",
+    "t": 0.587,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.887,
+    "d": 0.2
+   },
+   {
+    "mot": "سُنَّة",
+    "t": 1.354,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.316,
+    "d": 0.2
+   },
+   {
+    "mot": "exemple",
+    "t": 2.467,
+    "d": 0.2
+   },
+   {
+    "mot": "du",
+    "t": 2.887,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète.",
+    "t": 3.007,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    31287
+   ],
+   [
+    true,
+    32487,
+    48372
+   ],
+   [
+    false,
+    55572,
+    86560
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.607,
+  "entendu": "Et tout cela doit suivre la son, l'exemple du prophète."
  },
  {
   "id": "t06p0",
@@ -1591,6 +1855,64 @@
   "entendu": "Encore une fois ? Oui."
  },
  {
+  "id": "t08p0",
+  "scene": 8,
+  "texte": "Voici une chose qui rassure beaucoup de monde.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.442,
+    "d": 0.2
+   },
+   {
+    "mot": "chose",
+    "t": 0.582,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "rassure",
+    "t": 1.042,
+    "d": 0.2
+   },
+   {
+    "mot": "beaucoup",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.662,
+    "d": 0.2
+   },
+   {
+    "mot": "monde.",
+    "t": 1.822,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    57175
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.382,
+  "entendu": "Voici une chose qui rassure beaucoup de monde."
+ },
+ {
   "id": "t08p1",
   "scene": 8,
   "texte": "Un musulman fait un péché, c'est-à-dire une faute. Est-il encore musulman ? Oui.",
@@ -1780,6 +2102,494 @@
   "liaisons_absentes": [],
   "duree": 3.808,
   "entendu": "Il lui reste à se repentir, comme nous l'avons vu dans la Leçon 4."
+ },
+ {
+  "id": "t09p0",
+  "scene": 9,
+  "texte": "Troisième partie : après la mort, avant le Jour Dernier. Que deviennent les âmes ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.447,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.807,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.827,
+    "d": 0.2
+   },
+   {
+    "mot": "mort,",
+    "t": 2.007,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 2.727,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.987,
+    "d": 0.2
+   },
+   {
+    "mot": "Jour",
+    "t": 3.167,
+    "d": 0.2
+   },
+   {
+    "mot": "Dernier.",
+    "t": 3.347,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 4.367,
+    "d": 0.2
+   },
+   {
+    "mot": "deviennent",
+    "t": 4.527,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.887,
+    "d": 0.2
+   },
+   {
+    "mot": "âmes",
+    "t": 5.067,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    133605
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 5.567,
+  "entendu": "Troisième partie. Après la mort, avant le jour dernier. Que deviennent les âmes ?"
+ },
+ {
+  "id": "t09p1",
+  "scene": 9,
+  "texte": "Les martyrs, ceux qui sont morts pour Dieu, sont vivants auprès de leur Seigneur.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "martyrs,",
+    "t": 0.166,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 0.866,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.986,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.166,
+    "d": 0.2
+   },
+   {
+    "mot": "morts",
+    "t": 1.346,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.626,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 1.786,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 2.446,
+    "d": 0.2
+   },
+   {
+    "mot": "vivants",
+    "t": 2.626,
+    "d": 0.2
+   },
+   {
+    "mot": "auprès",
+    "t": 3.046,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.286,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 3.536,
+    "d": 0.2
+   },
+   {
+    "mot": "Seigneur.",
+    "t": 3.786,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    102874
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.286,
+  "entendu": "Les martyrs, ceux qui sont morts pour Dieu, sont vivants auprès de leurs Seigneurs."
+ },
+ {
+  "id": "t09p2",
+  "scene": 9,
+  "texte": "Les âmes des croyants sont heureuses, jusqu'au jour où ils reviendront à la vie.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "âmes",
+    "t": 0.174,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.424,
+    "d": 0.2
+   },
+   {
+    "mot": "croyants",
+    "t": 0.674,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 1.114,
+    "d": 0.2
+   },
+   {
+    "mot": "heureuses,",
+    "t": 1.274,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 1.814,
+    "d": 0.2
+   },
+   {
+    "mot": "au",
+    "t": 2.314,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 2.554,
+    "d": 0.2
+   },
+   {
+    "mot": "où",
+    "t": 2.714,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 2.894,
+    "d": 0.2
+   },
+   {
+    "mot": "reviendront",
+    "t": 2.994,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.574,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.694,
+    "d": 0.2
+   },
+   {
+    "mot": "vie.",
+    "t": 3.794,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    96820
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.034,
+  "entendu": "Les âmes des croyances sont heureuses jusqu'au jour où ils reviendront à la vie."
+ },
+ {
+  "id": "t09p3",
+  "scene": 9,
+  "texte": "Les âmes de ceux qui ont refusé Dieu souffrent, jusqu'à ce jour.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Les",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "âmes",
+    "t": 0.174,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 0.534,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 0.635,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.814,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 0.994,
+    "d": 0.2
+   },
+   {
+    "mot": "refusé",
+    "t": 1.114,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.634,
+    "d": 0.2
+   },
+   {
+    "mot": "souffrent,",
+    "t": 1.894,
+    "d": 0.2
+   },
+   {
+    "mot": "jusqu'",
+    "t": 2.634,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.094,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.274,
+    "d": 0.2
+   },
+   {
+    "mot": "jour.",
+    "t": 3.394,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    94908
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.954,
+  "entendu": "Les âmes de ceux qui ont refusé Dieu souffrent jusqu'à ce jour."
+ },
+ {
+  "id": "t10p0",
+  "scene": 10,
+  "texte": "Dans sa tombe, le croyant sera interrogé.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 0.182,
+    "d": 0.2
+   },
+   {
+    "mot": "tombe,",
+    "t": 0.402,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.282,
+    "d": 0.2
+   },
+   {
+    "mot": "croyant",
+    "t": 1.442,
+    "d": 0.2
+   },
+   {
+    "mot": "sera",
+    "t": 1.882,
+    "d": 0.2
+   },
+   {
+    "mot": "interrogé.",
+    "t": 2.082,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    65809
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.742,
+  "entendu": "Dans sa tombe, le croyant sera interrogé."
+ },
+ {
+  "id": "t10p1",
+  "scene": 10,
+  "texte": "On lui posera des questions sur Dieu, sur sa religion et sur son prophète.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "On",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "posera",
+    "t": 0.262,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.622,
+    "d": 0.2
+   },
+   {
+    "mot": "questions",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.102,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu,",
+    "t": 1.402,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 2.102,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 2.422,
+    "d": 0.2
+   },
+   {
+    "mot": "religion",
+    "t": 2.582,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.982,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 3.382,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 3.562,
+    "d": 0.2
+   },
+   {
+    "mot": "prophète.",
+    "t": 3.702,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    104420
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.351,
+  "entendu": "On lui posera des questions sur Dieu, sur sa religion et sur son prophète."
  },
  {
   "id": "t11p0",
@@ -2013,6 +2823,202 @@
   "entendu": "En voici le sens, Allah a fermi les croyants par une parole ferme dans la vie présente et dans l'au-delà."
  },
  {
+  "id": "t11p2",
+  "scene": 11,
+  "texte": "Affermir, c'est rendre solide. Et quelle est cette parole ferme ? Il n'y a d'autre divinité que Dieu.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Affermir,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.5,
+    "d": 0.2
+   },
+   {
+    "mot": "rendre",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "solide.",
+    "t": 1.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 2.679,
+    "d": 0.2
+   },
+   {
+    "mot": "quelle",
+    "t": 2.739,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.959,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 3.099,
+    "d": 0.2
+   },
+   {
+    "mot": "parole",
+    "t": 3.279,
+    "d": 0.2
+   },
+   {
+    "mot": "ferme",
+    "t": 3.579,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 4.799,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 4.899,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 5.039,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 5.079,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 5.119,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 5.369,
+    "d": 0.2
+   },
+   {
+    "mot": "divinité",
+    "t": 5.619,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 6.079,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 6.239,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    161398
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.725,
+  "entendu": "à fermir ses rendres solides. Et quelle est cette parole ferme ? Il n'y a d'autres divinités que Dieu."
+ },
+ {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Quatrième partie. Le croyant sait aussi qu'il n'est jamais seul.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.034,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "Le",
+    "t": 1.454,
+    "d": 0.2
+   },
+   {
+    "mot": "croyant",
+    "t": 1.654,
+    "d": 0.2
+   },
+   {
+    "mot": "sait",
+    "t": 2.074,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 2.294,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.514,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.694,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.754,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.834,
+    "d": 0.2
+   },
+   {
+    "mot": "jamais",
+    "t": 2.914,
+    "d": 0.2
+   },
+   {
+    "mot": "seul.",
+    "t": 3.054,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87659
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.652,
+  "entendu": "Quatrième partie. Le Croyant sait aussi qu'il n'est jamais seul."
+ },
+ {
   "id": "t12p1",
   "scene": 12,
   "texte": "Chacun a des anges gardiens, qui écrivent ce qu'il fait.",
@@ -2172,6 +3178,406 @@
   "liaisons_absentes": [],
   "duree": 3.834,
   "entendu": "Ce qu'ils écrivent, c'est le livre que chacun recevra au jour dernier."
+ },
+ {
+  "id": "t12p3",
+  "scene": 12,
+  "texte": "Et un autre ange prend les âmes, sur l'ordre de Dieu. C'est l'ange de la mort.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.149,
+    "d": 0.2
+   },
+   {
+    "mot": "autre",
+    "t": 0.269,
+    "d": 0.2
+   },
+   {
+    "mot": "ange",
+    "t": 0.529,
+    "d": 0.2
+   },
+   {
+    "mot": "prend",
+    "t": 0.809,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.069,
+    "d": 0.2
+   },
+   {
+    "mot": "âmes,",
+    "t": 1.229,
+    "d": 0.2
+   },
+   {
+    "mot": "sur",
+    "t": 1.609,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.909,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre",
+    "t": 2.049,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.249,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu.",
+    "t": 2.409,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.349,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.589,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.669,
+    "d": 0.2
+   },
+   {
+    "mot": "ange",
+    "t": 3.789,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.909,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.049,
+    "d": 0.2
+   },
+   {
+    "mot": "mort.",
+    "t": 4.169,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108700
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.529,
+  "entendu": "Et un autre ange prend les âmes sur l'ordre de Dieu. C'est l'ange de la mort."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Quels sont les meilleurs des musulmans ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quels",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.206,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.366,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleurs",
+    "t": 0.506,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 0.926,
+    "d": 0.2
+   },
+   {
+    "mot": "musulmans",
+    "t": 1.106,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    42383
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.766,
+  "entendu": "Quels sont les meilleurs des musulmans ?"
+ },
+ {
+  "id": "t13p1",
+  "scene": 13,
+  "texte": "Ceux qui ont vu le Prophète et ont cru en lui. Ce sont les compagnons.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ceux",
+    "t": 0.024,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.384,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 0.464,
+    "d": 0.2
+   },
+   {
+    "mot": "vu",
+    "t": 0.604,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.744,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 0.864,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.444,
+    "d": 0.2
+   },
+   {
+    "mot": "ont",
+    "t": 1.664,
+    "d": 0.2
+   },
+   {
+    "mot": "cru",
+    "t": 1.784,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.064,
+    "d": 0.2
+   },
+   {
+    "mot": "lui.",
+    "t": 2.204,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.124,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 3.284,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.484,
+    "d": 0.2
+   },
+   {
+    "mot": "compagnons.",
+    "t": 3.604,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99455
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.144,
+  "entendu": "ceux qui ont vu le prophète et ont cru en lui, ce sont les compagnons."
+ },
+ {
+  "id": "t13p2",
+  "scene": 13,
+  "texte": "Puis ceux qui sont venus après eux. Puis ceux qui sont venus encore après.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 0.21,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.57,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 0.75,
+    "d": 0.2
+   },
+   {
+    "mot": "venus",
+    "t": 0.93,
+    "d": 0.2
+   },
+   {
+    "mot": "après",
+    "t": 1.31,
+    "d": 0.2
+   },
+   {
+    "mot": "eux.",
+    "t": 1.51,
+    "d": 0.2
+   },
+   {
+    "mot": "Puis",
+    "t": 2.23,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 2.59,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "sont",
+    "t": 3.05,
+    "d": 0.2
+   },
+   {
+    "mot": "venus",
+    "t": 3.23,
+    "d": 0.2
+   },
+   {
+    "mot": "encore",
+    "t": 3.61,
+    "d": 0.2
+   },
+   {
+    "mot": "après.",
+    "t": 3.87,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    108711
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.53,
+  "entendu": "puis ceux qui sont venus après eux, puis ceux qui sont venus encore après."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Voici les quatre meilleurs compagnons, dans l'ordre.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Voici",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.542,
+    "d": 0.2
+   },
+   {
+    "mot": "quatre",
+    "t": 0.682,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleurs",
+    "t": 0.862,
+    "d": 0.2
+   },
+   {
+    "mot": "compagnons,",
+    "t": 1.322,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 1.922,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 2.402,
+    "d": 0.2
+   },
+   {
+    "mot": "ordre.",
+    "t": 2.562,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    72686
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.029,
+  "entendu": "Voici les quatre meilleurs compagnons dans l'ordre."
  },
  {
   "id": "t14p1",
@@ -2475,6 +3881,562 @@
   "liaisons_absentes": [],
   "duree": 3.241,
   "entendu": "Des compagnons, on ne parle qu'en bien et avec respect."
+ },
+ {
+  "id": "t14p7",
+  "scene": 14,
+  "texte": "Et s'ils n'étaient pas d'accord entre eux, on n'en parle pas.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 0.158,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "étaient",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 0.738,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 0.838,
+    "d": 0.2
+   },
+   {
+    "mot": "accord",
+    "t": 0.938,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 1.158,
+    "d": 0.2
+   },
+   {
+    "mot": "eux,",
+    "t": 1.418,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.178,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.298,
+    "d": 0.2
+   },
+   {
+    "mot": "en",
+    "t": 2.358,
+    "d": 0.2
+   },
+   {
+    "mot": "parle",
+    "t": 2.398,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 2.598,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    71950
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.998,
+  "entendu": "Et s'ils n'étaient pas d'accord entre eux, on n'en parle pas."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "Cinquième partie. Qui faut-il suivre ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Cinquième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.462,
+    "d": 0.2
+   },
+   {
+    "mot": "Qui",
+    "t": 1.382,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 1.462,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.622,
+    "d": 0.2
+   },
+   {
+    "mot": "suivre",
+    "t": 1.782,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    56203
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.342,
+  "entendu": "Cinquième partie. Qui faut-il suivre ?"
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "Le musulman obéit à ceux qui dirigent les musulmans, et à leurs savants.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Le",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "musulman",
+    "t": 0.14,
+    "d": 0.2
+   },
+   {
+    "mot": "obéit",
+    "t": 0.64,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.1,
+    "d": 0.2
+   },
+   {
+    "mot": "ceux",
+    "t": 1.22,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 1.4,
+    "d": 0.2
+   },
+   {
+    "mot": "dirigent",
+    "t": 1.56,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 2.0,
+    "d": 0.2
+   },
+   {
+    "mot": "musulmans,",
+    "t": 2.1,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.6,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 3.08,
+    "d": 0.2
+   },
+   {
+    "mot": "leurs",
+    "t": 3.18,
+    "d": 0.2
+   },
+   {
+    "mot": "savants.",
+    "t": 3.28,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    89289
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.72,
+  "entendu": "Le musulman obéit à ceux qui dirigent les musulmans et à leurs savants."
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Mais si quelqu'un lui demande de faire un péché, il n'obéit pas.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Mais",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.159,
+    "d": 0.2
+   },
+   {
+    "mot": "quelqu'",
+    "t": 0.319,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 0.499,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.759,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.859,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.139,
+    "d": 0.2
+   },
+   {
+    "mot": "faire",
+    "t": 1.339,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 1.519,
+    "d": 0.2
+   },
+   {
+    "mot": "péché,",
+    "t": 1.679,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.599,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 2.699,
+    "d": 0.2
+   },
+   {
+    "mot": "obéit",
+    "t": 2.819,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 3.099,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    81862
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.411,
+  "entendu": "Mais si quelqu'un lui demande de faire un péché, il n'obéit pas."
+ },
+ {
+  "id": "t15p3",
+  "scene": 15,
+  "texte": "Il suit aussi les premiers musulmans, et il demande à Dieu de leur pardonner.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Il",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "suit",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 0.518,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.618,
+    "d": 0.2
+   },
+   {
+    "mot": "premiers",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "musulmans,",
+    "t": 1.058,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.618,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.868,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 2.118,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 2.878,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 2.938,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.158,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 3.358,
+    "d": 0.2
+   },
+   {
+    "mot": "pardonner.",
+    "t": 3.478,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99849
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.16,
+  "entendu": "Ils suivent aussi les premiers musulmans et ils demandent à Dieu de leur pardonner."
+ },
+ {
+  "id": "t16p0",
+  "scene": 16,
+  "texte": "En religion, on ne se dispute pas pour avoir raison.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "En",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "religion,",
+    "t": 0.168,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.188,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.288,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.448,
+    "d": 0.2
+   },
+   {
+    "mot": "dispute",
+    "t": 1.568,
+    "d": 0.2
+   },
+   {
+    "mot": "pas",
+    "t": 1.868,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.188,
+    "d": 0.2
+   },
+   {
+    "mot": "avoir",
+    "t": 2.428,
+    "d": 0.2
+   },
+   {
+    "mot": "raison.",
+    "t": 2.608,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74115
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.088,
+  "entendu": "En religion, on ne se dispute pas pour avoir raison."
+ },
+ {
+  "id": "t16p1",
+  "scene": 16,
+  "texte": "Et on n'invente rien. On garde ce que le Prophète nous a appris.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.15,
+    "d": 0.2
+   },
+   {
+    "mot": "n'",
+    "t": 0.31,
+    "d": 0.2
+   },
+   {
+    "mot": "invente",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "rien.",
+    "t": 0.77,
+    "d": 0.2
+   },
+   {
+    "mot": "On",
+    "t": 2.01,
+    "d": 0.2
+   },
+   {
+    "mot": "garde",
+    "t": 2.11,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.41,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 2.63,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 2.77,
+    "d": 0.2
+   },
+   {
+    "mot": "Prophète",
+    "t": 2.89,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 3.35,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 3.51,
+    "d": 0.2
+   },
+   {
+    "mot": "appris.",
+    "t": 3.69,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    99112
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.13,
+  "entendu": "et on n'invente rien. On garde ce que le prophète nous a appris."
  },
  {
   "id": "t16p2",
@@ -2790,6 +4752,117 @@
   "entendu": "l'intention."
  },
  {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Une faute fait-elle sortir de l'islam ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.42,
+    "d": 0.2
+   },
+   {
+    "mot": "Une",
+    "t": 1.5,
+    "d": 0.2
+   },
+   {
+    "mot": "faute",
+    "t": 1.62,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 2.02,
+    "d": 0.2
+   },
+   {
+    "mot": "elle",
+    "t": 2.22,
+    "d": 0.2
+   },
+   {
+    "mot": "sortir",
+    "t": 2.44,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 2.78,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 3.04,
+    "d": 0.2
+   },
+   {
+    "mot": "islam",
+    "t": 3.12,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    87373
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.641,
+  "entendu": "Troisième question. Une faute fait-elle sortir de l'islam ?"
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "Non. Il faut se repentir.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "Non.",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 1.037,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 1.217,
+    "d": 0.2
+   },
+   {
+    "mot": "se",
+    "t": 1.437,
+    "d": 0.2
+   },
+   {
+    "mot": "repentir.",
+    "t": 1.617,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    62014
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.584,
+  "entendu": "Non. Il faut se repentir."
+ },
+ {
   "id": "t18p0",
   "scene": 18,
   "texte": "Pour la prochaine fois, voici ton travail.",
@@ -2841,6 +4914,142 @@
   "liaisons_absentes": [],
   "duree": 2.729,
   "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Retiens le mot نِيَّة.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Retiens",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 0.45,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 0.55,
+    "d": 0.2
+   },
+   {
+    "mot": "نِيَّة",
+    "t": 0.979,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22292
+   ],
+   [
+    true,
+    23492,
+    34943
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.456,
+  "entendu": "Retiens le mot. Mais..."
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et avant une bonne action, demande-toi : pour qui est-ce que je la fais ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "avant",
+    "t": 0.154,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 0.394,
+    "d": 0.2
+   },
+   {
+    "mot": "bonne",
+    "t": 0.594,
+    "d": 0.2
+   },
+   {
+    "mot": "action,",
+    "t": 0.734,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 1.534,
+    "d": 0.2
+   },
+   {
+    "mot": "toi",
+    "t": 1.714,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.494,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 2.734,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.934,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 3.074,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 3.154,
+    "d": 0.2
+   },
+   {
+    "mot": "je",
+    "t": 3.234,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.314,
+    "d": 0.2
+   },
+   {
+    "mot": "fais",
+    "t": 3.434,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    90102
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.754,
+  "entendu": "et avant une bonne action, demande-toi, pour qui est-ce que je la fais ?"
  },
  {
   "id": "t18p3",

@@ -513,6 +513,109 @@
   "entendu": "À chaque leçon je t'explique une chose avec des mots simples, puis on s'entraîne ensemble."
  },
  {
+  "id": "t02p0",
+  "scene": 2,
+  "texte": "Dans cette première leçon, nous découvrons notre livre : الرِّسَالَة. Et nous lisons ses premières pages.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Dans",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "cette",
+    "t": 0.144,
+    "d": 0.2
+   },
+   {
+    "mot": "première",
+    "t": 0.324,
+    "d": 0.2
+   },
+   {
+    "mot": "leçon,",
+    "t": 0.624,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 1.544,
+    "d": 0.2
+   },
+   {
+    "mot": "découvrons",
+    "t": 1.744,
+    "d": 0.2
+   },
+   {
+    "mot": "notre",
+    "t": 2.304,
+    "d": 0.2
+   },
+   {
+    "mot": "livre",
+    "t": 2.504,
+    "d": 0.2
+   },
+   {
+    "mot": "الرِّسَالَة",
+    "t": 3.484,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 4.643,
+    "d": 0.2
+   },
+   {
+    "mot": "nous",
+    "t": 4.784,
+    "d": 0.2
+   },
+   {
+    "mot": "lisons",
+    "t": 4.884,
+    "d": 0.2
+   },
+   {
+    "mot": "ses",
+    "t": 5.134,
+    "d": 0.2
+   },
+   {
+    "mot": "premières",
+    "t": 5.364,
+    "d": 0.2
+   },
+   {
+    "mot": "pages.",
+    "t": 5.784,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    76406
+   ],
+   [
+    true,
+    83606,
+    104237
+   ],
+   [
+    false,
+    111437,
+    148886
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.204,
+  "entendu": "Dans cette première leçon, nous découvrons notre livre. Arréselle. Et nous lisons ces premières pages."
+ },
+ {
   "id": "t03p0",
   "scene": 3,
   "texte": "Première partie. Avant de commencer, je te présente celui que nous allons suivre. Il s'appelle ابْنُ أَبِي زَيْدٍ القَيْرَوَانِيّ.",
@@ -2199,6 +2302,640 @@
   "entendu": "tu entendras ces mots dans nos leçons."
  },
  {
+  "id": "t06p0",
+  "scene": 6,
+  "texte": "Deuxième partie. Par quoi commence-t-on ? Par un merci.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Deuxième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie.",
+    "t": 0.413,
+    "d": 0.2
+   },
+   {
+    "mot": "Par",
+    "t": 1.313,
+    "d": 0.2
+   },
+   {
+    "mot": "quoi",
+    "t": 1.493,
+    "d": 0.2
+   },
+   {
+    "mot": "commence",
+    "t": 1.743,
+    "d": 0.2
+   },
+   {
+    "mot": "t",
+    "t": 1.993,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.243,
+    "d": 0.2
+   },
+   {
+    "mot": "Par",
+    "t": 2.243,
+    "d": 0.2
+   },
+   {
+    "mot": "un",
+    "t": 2.993,
+    "d": 0.2
+   },
+   {
+    "mot": "merci.",
+    "t": 3.213,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    88159
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.673,
+  "entendu": "deuxième parti. Par quoi commençons-t-on ? Par un merci."
+ },
+ {
+  "id": "t06p1",
+  "scene": 6,
+  "texte": "Louange à اللَّه, سُبْحَانَهُ وَتَعَالَى. C'est lui qui a créé l'homme. Il l'a formé dans le ventre de sa mère.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Louange",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.48,
+    "d": 0.2
+   },
+   {
+    "mot": "اللَّه",
+    "t": 0.997,
+    "d": 0.2
+   },
+   {
+    "mot": "سُبْحَانَهُ",
+    "t": 1.55,
+    "d": 0.2
+   },
+   {
+    "mot": "وَتَعَالَى",
+    "t": 2.363,
+    "d": 0.2
+   },
+   {
+    "mot": "C'",
+    "t": 3.477,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.649,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 3.709,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.849,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 4.089,
+    "d": 0.2
+   },
+   {
+    "mot": "créé",
+    "t": 4.229,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 4.569,
+    "d": 0.2
+   },
+   {
+    "mot": "homme.",
+    "t": 4.649,
+    "d": 0.2
+   },
+   {
+    "mot": "Il",
+    "t": 5.529,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 5.689,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 5.829,
+    "d": 0.2
+   },
+   {
+    "mot": "formé",
+    "t": 5.869,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 6.289,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 6.449,
+    "d": 0.2
+   },
+   {
+    "mot": "ventre",
+    "t": 6.589,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 7.009,
+    "d": 0.2
+   },
+   {
+    "mot": "sa",
+    "t": 7.129,
+    "d": 0.2
+   },
+   {
+    "mot": "mère.",
+    "t": 7.289,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    22738
+   ],
+   [
+    true,
+    23938,
+    35996
+   ],
+   [
+    true,
+    37196,
+    76241
+   ],
+   [
+    false,
+    83441,
+    186933
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 7.789,
+  "entendu": "louange à Allah subhanahu wa ta'al C'est lui qui a créé l'homme. Il l'a formé dans le ventre de sa mère."
+ },
+ {
+  "id": "t06p2",
+  "scene": 6,
+  "texte": "Puis il l'a fait naître, et il lui a donné tout ce qu'il faut pour vivre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Puis",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.21,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.59,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.73,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 0.77,
+    "d": 0.2
+   },
+   {
+    "mot": "naître,",
+    "t": 0.93,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.29,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.73,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.85,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.95,
+    "d": 0.2
+   },
+   {
+    "mot": "donné",
+    "t": 2.05,
+    "d": 0.2
+   },
+   {
+    "mot": "tout",
+    "t": 2.27,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.57,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.75,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.87,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 2.93,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 3.13,
+    "d": 0.2
+   },
+   {
+    "mot": "vivre.",
+    "t": 3.33,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    93351
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.89,
+  "entendu": "Puis il la fait naître et il lui a donné tout ce qu'il faut pour vivre."
+ },
+ {
+  "id": "t06p3",
+  "scene": 6,
+  "texte": "Et il lui a appris ce qu'il ne savait pas.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.174,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 0.354,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 0.474,
+    "d": 0.2
+   },
+   {
+    "mot": "appris",
+    "t": 0.634,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 1.054,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.254,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.394,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 1.474,
+    "d": 0.2
+   },
+   {
+    "mot": "savait",
+    "t": 1.634,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 2.014,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    55536
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.314,
+  "entendu": "et il lui a appris ce qu'il ne savait pas."
+ },
+ {
+  "id": "t07p0",
+  "scene": 7,
+  "texte": "Que font les croyants ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Que",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "font",
+    "t": 0.141,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.341,
+    "d": 0.2
+   },
+   {
+    "mot": "croyants",
+    "t": 0.461,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    24183
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.008,
+  "entendu": "Que font les croyants ?"
+ },
+ {
+  "id": "t07p1",
+  "scene": 7,
+  "texte": "Ils apprennent ce que Dieu leur a enseigné.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ils",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "apprennent",
+    "t": 0.142,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.762,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 0.902,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 1.122,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.302,
+    "d": 0.2
+   },
+   {
+    "mot": "enseigné.",
+    "t": 1.442,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    47083
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.962,
+  "entendu": "ils apprennent ce que Dieu leur a enseigné."
+ },
+ {
+  "id": "t07p2",
+  "scene": 7,
+  "texte": "Ils respectent les limites que Dieu a fixées.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Ils",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "respectent",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.74,
+    "d": 0.2
+   },
+   {
+    "mot": "limites",
+    "t": 0.84,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.24,
+    "d": 0.2
+   },
+   {
+    "mot": "Dieu",
+    "t": 1.36,
+    "d": 0.2
+   },
+   {
+    "mot": "a",
+    "t": 1.56,
+    "d": 0.2
+   },
+   {
+    "mot": "fixées.",
+    "t": 1.7,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52809
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.2,
+  "entendu": "Il respecte les limites que Dieu a fixées."
+ },
+ {
+  "id": "t07p3",
+  "scene": 7,
+  "texte": "Ce qui est permis leur suffit. Et ils laissent ce qui est interdit.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 0.201,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 0.341,
+    "d": 0.2
+   },
+   {
+    "mot": "permis",
+    "t": 0.441,
+    "d": 0.2
+   },
+   {
+    "mot": "leur",
+    "t": 0.721,
+    "d": 0.2
+   },
+   {
+    "mot": "suffit.",
+    "t": 0.921,
+    "d": 0.2
+   },
+   {
+    "mot": "Et",
+    "t": 1.381,
+    "d": 0.2
+   },
+   {
+    "mot": "ils",
+    "t": 1.631,
+    "d": 0.2
+   },
+   {
+    "mot": "laissent",
+    "t": 1.881,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 2.501,
+    "d": 0.2
+   },
+   {
+    "mot": "qui",
+    "t": 3.061,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.261,
+    "d": 0.2
+   },
+   {
+    "mot": "interdit.",
+    "t": 3.381,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    96015
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.001,
+  "entendu": "ce qui est permis leur suffit et ils laissent ce qui est interdit."
+ },
+ {
   "id": "t08p0",
   "scene": 8,
   "texte": "Troisième partie : qu'allons-nous apprendre ? Il y a trois sortes de choses.",
@@ -3338,6 +4075,160 @@
   "entendu": "Alors, nous le faisons aussi pour suivre son exemple."
  },
  {
+  "id": "t12p0",
+  "scene": 12,
+  "texte": "Écoute, puis répète : الوَاجِب.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Écoute,",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "puis",
+    "t": 0.727,
+    "d": 0.2
+   },
+   {
+    "mot": "répète",
+    "t": 1.007,
+    "d": 0.2
+   },
+   {
+    "mot": "الوَاجِب",
+    "t": 1.947,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    39528
+   ],
+   [
+    true,
+    46728,
+    69856
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.911,
+  "entendu": "Écoute, puis répète. A l'watching."
+ },
+ {
+  "id": "t12p1",
+  "scene": 12,
+  "texte": "Et maintenant : السُّنَّة.",
+  "silence": 3.0,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "maintenant",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "السُّنَّة",
+    "t": 1.198,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    21564
+   ],
+   [
+    true,
+    28764,
+    45278
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.887,
+  "entendu": "Et maintenant, As Sun."
+ },
+ {
+  "id": "t13p0",
+  "scene": 13,
+  "texte": "Quatrième partie : apprendre. Sais-tu quel est le meilleur des cœurs ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quatrième",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "partie",
+    "t": 0.467,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre.",
+    "t": 1.687,
+    "d": 0.2
+   },
+   {
+    "mot": "Sais",
+    "t": 1.937,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 3.427,
+    "d": 0.2
+   },
+   {
+    "mot": "quel",
+    "t": 3.567,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.727,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 3.847,
+    "d": 0.2
+   },
+   {
+    "mot": "meilleur",
+    "t": 3.987,
+    "d": 0.2
+   },
+   {
+    "mot": "des",
+    "t": 4.287,
+    "d": 0.2
+   },
+   {
+    "mot": "cœurs",
+    "t": 4.507,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    119927
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.997,
+  "entendu": "Quatrième partie, apprendre. C'est-tu quel est le meilleur des coeurs ?"
+ },
+ {
   "id": "t13p1",
   "scene": 13,
   "texte": "C'est celui qui contient le plus de bien. Alors, remplis le tien !",
@@ -3419,6 +4310,539 @@
   "liaisons_absentes": [],
   "duree": 3.832,
   "entendu": "C'est celui qui contient le plus de bien. Alors, remplis le tien."
+ },
+ {
+  "id": "t14p0",
+  "scene": 14,
+  "texte": "Quand faut-il commencer à apprendre ?",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Quand",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "faut",
+    "t": 0.118,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 0.278,
+    "d": 0.2
+   },
+   {
+    "mot": "commencer",
+    "t": 0.398,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 0.778,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre",
+    "t": 0.958,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    34511
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.438,
+  "entendu": "Quand faut-il commencer à apprendre ?"
+ },
+ {
+  "id": "t14p1",
+  "scene": 14,
+  "texte": "Dès l'enfance. Ce qu'on apprend quand on est petit, c'est comme une gravure dans la pierre : cela ne s'efface pas.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Dès",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 0.295,
+    "d": 0.2
+   },
+   {
+    "mot": "enfance.",
+    "t": 0.415,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 1.435,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 1.535,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.615,
+    "d": 0.2
+   },
+   {
+    "mot": "apprend",
+    "t": 1.695,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 2.015,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 2.175,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.335,
+    "d": 0.2
+   },
+   {
+    "mot": "petit,",
+    "t": 2.435,
+    "d": 0.2
+   },
+   {
+    "mot": "c'",
+    "t": 3.135,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.275,
+    "d": 0.2
+   },
+   {
+    "mot": "comme",
+    "t": 3.355,
+    "d": 0.2
+   },
+   {
+    "mot": "une",
+    "t": 3.495,
+    "d": 0.2
+   },
+   {
+    "mot": "gravure",
+    "t": 3.635,
+    "d": 0.2
+   },
+   {
+    "mot": "dans",
+    "t": 4.095,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 4.215,
+    "d": 0.2
+   },
+   {
+    "mot": "pierre",
+    "t": 4.335,
+    "d": 0.2
+   },
+   {
+    "mot": "cela",
+    "t": 5.175,
+    "d": 0.2
+   },
+   {
+    "mot": "ne",
+    "t": 5.435,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 5.655,
+    "d": 0.2
+   },
+   {
+    "mot": "efface",
+    "t": 5.795,
+    "d": 0.2
+   },
+   {
+    "mot": "pas.",
+    "t": 6.035,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    154278
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 6.428,
+  "entendu": "Dès l'enfance, ce qu'on apprend quand on est petit, c'est comme une gravure dans la pierre. Cela ne s'efface pas."
+ },
+ {
+  "id": "t14p2",
+  "scene": 14,
+  "texte": "Et si tu commences plus tard ? Commence aujourd'hui. Ce cours est aussi fait pour les adultes.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "si",
+    "t": 0.122,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 0.242,
+    "d": 0.2
+   },
+   {
+    "mot": "commences",
+    "t": 0.342,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.662,
+    "d": 0.2
+   },
+   {
+    "mot": "tard",
+    "t": 0.802,
+    "d": 0.2
+   },
+   {
+    "mot": "Commence",
+    "t": 1.582,
+    "d": 0.2
+   },
+   {
+    "mot": "aujourd'",
+    "t": 1.882,
+    "d": 0.2
+   },
+   {
+    "mot": "hui.",
+    "t": 2.162,
+    "d": 0.2
+   },
+   {
+    "mot": "Ce",
+    "t": 3.182,
+    "d": 0.2
+   },
+   {
+    "mot": "cours",
+    "t": 3.322,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.542,
+    "d": 0.2
+   },
+   {
+    "mot": "aussi",
+    "t": 3.682,
+    "d": 0.2
+   },
+   {
+    "mot": "fait",
+    "t": 3.862,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 4.122,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 4.282,
+    "d": 0.2
+   },
+   {
+    "mot": "adultes.",
+    "t": 4.402,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    118125
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.922,
+  "entendu": "Et si tu commences plus tard, commence aujourd'hui. Ce cours est aussi fait pour les adultes."
+ },
+ {
+  "id": "t15p0",
+  "scene": 15,
+  "texte": "À sept ans, on demande à l'enfant de prier, pour qu'il s'habitue.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "À",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "sept",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "ans,",
+    "t": 0.313,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 0.853,
+    "d": 0.2
+   },
+   {
+    "mot": "demande",
+    "t": 0.873,
+    "d": 0.2
+   },
+   {
+    "mot": "à",
+    "t": 1.133,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.273,
+    "d": 0.2
+   },
+   {
+    "mot": "enfant",
+    "t": 1.333,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 1.573,
+    "d": 0.2
+   },
+   {
+    "mot": "prier,",
+    "t": 1.653,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 2.133,
+    "d": 0.2
+   },
+   {
+    "mot": "qu'",
+    "t": 2.373,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.473,
+    "d": 0.2
+   },
+   {
+    "mot": "s'",
+    "t": 2.533,
+    "d": 0.2
+   },
+   {
+    "mot": "habitue.",
+    "t": 2.673,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    74710
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.113,
+  "entendu": "À 7 ans, on demande à l'enfant de prier pour qu'il s'habitue."
+ },
+ {
+  "id": "t15p1",
+  "scene": 15,
+  "texte": "La prière devient obligatoire pour lui quand il est pubère.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "La",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "prière",
+    "t": 0.135,
+    "d": 0.2
+   },
+   {
+    "mot": "devient",
+    "t": 0.555,
+    "d": 0.2
+   },
+   {
+    "mot": "obligatoire",
+    "t": 0.815,
+    "d": 0.2
+   },
+   {
+    "mot": "pour",
+    "t": 1.595,
+    "d": 0.2
+   },
+   {
+    "mot": "lui",
+    "t": 1.855,
+    "d": 0.2
+   },
+   {
+    "mot": "quand",
+    "t": 2.055,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 2.275,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 2.455,
+    "d": 0.2
+   },
+   {
+    "mot": "pubère.",
+    "t": 2.555,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    75720
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.155,
+  "entendu": "La prière devient obligatoire pour lui quand il est pubère."
+ },
+ {
+  "id": "t15p2",
+  "scene": 15,
+  "texte": "Ce jour-là, il la connaît déjà, et son cœur y est habitué.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Ce",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "jour",
+    "t": 0.192,
+    "d": 0.2
+   },
+   {
+    "mot": "là,",
+    "t": 0.412,
+    "d": 0.2
+   },
+   {
+    "mot": "il",
+    "t": 1.112,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 1.192,
+    "d": 0.2
+   },
+   {
+    "mot": "connaît",
+    "t": 1.352,
+    "d": 0.2
+   },
+   {
+    "mot": "déjà,",
+    "t": 1.692,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 1.952,
+    "d": 0.2
+   },
+   {
+    "mot": "son",
+    "t": 2.632,
+    "d": 0.2
+   },
+   {
+    "mot": "cœur",
+    "t": 2.772,
+    "d": 0.2
+   },
+   {
+    "mot": "y",
+    "t": 3.092,
+    "d": 0.2
+   },
+   {
+    "mot": "est",
+    "t": 3.272,
+    "d": 0.2
+   },
+   {
+    "mot": "habitué.",
+    "t": 3.352,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    97735
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.072,
+  "entendu": "Ce jour-là, il la connaît déjà et son cœur y est habitué."
  },
  {
   "id": "t16p0",
@@ -3796,6 +5220,142 @@
   "entendu": "Puis le jeûne, l'homone obligatoire, c'est-à-dire ce que l'on donne aux pauvres et le pèlerinage."
  },
  {
+  "id": "t16p5",
+  "scene": 16,
+  "texte": "Et plus loin, la famille, l'argent, la justice et la vie de tous les jours.",
+  "silence": 0.9,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "plus",
+    "t": 0.118,
+    "d": 0.2
+   },
+   {
+    "mot": "loin,",
+    "t": 0.298,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.798,
+    "d": 0.2
+   },
+   {
+    "mot": "famille,",
+    "t": 0.858,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.518,
+    "d": 0.2
+   },
+   {
+    "mot": "argent,",
+    "t": 1.558,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 2.098,
+    "d": 0.2
+   },
+   {
+    "mot": "justice",
+    "t": 2.158,
+    "d": 0.2
+   },
+   {
+    "mot": "et",
+    "t": 2.458,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 3.058,
+    "d": 0.2
+   },
+   {
+    "mot": "vie",
+    "t": 3.158,
+    "d": 0.2
+   },
+   {
+    "mot": "de",
+    "t": 3.298,
+    "d": 0.2
+   },
+   {
+    "mot": "tous",
+    "t": 3.418,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 3.578,
+    "d": 0.2
+   },
+   {
+    "mot": "jours.",
+    "t": 3.718,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    100310
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 4.18,
+  "entendu": "et plus loin, la famille, l'argent, la justice et la vie de tous les jours."
+ },
+ {
+  "id": "t17p0",
+  "scene": 17,
+  "texte": "Terminons par trois questions.",
+  "silence": 0.5,
+  "mots": [
+   {
+    "mot": "Terminons",
+    "t": 0.05,
+    "d": 0.2
+   },
+   {
+    "mot": "par",
+    "t": 0.49,
+    "d": 0.2
+   },
+   {
+    "mot": "trois",
+    "t": 0.67,
+    "d": 0.2
+   },
+   {
+    "mot": "questions.",
+    "t": 0.89,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    33836
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.41,
+  "entendu": "Terminons par trois questions."
+ },
+ {
   "id": "t17p1",
   "scene": 17,
   "texte": "Première question. Quel livre étudions-nous ?",
@@ -4016,6 +5576,127 @@
   "entendu": "la langue, le coeur et les membres."
  },
  {
+  "id": "t17p5",
+  "scene": 17,
+  "texte": "Troisième question. Que veut dire le mot الوَاجِب ?",
+  "silence": 4.0,
+  "mots": [
+   {
+    "mot": "Troisième",
+    "t": 0.101,
+    "d": 0.2
+   },
+   {
+    "mot": "question.",
+    "t": 0.461,
+    "d": 0.2
+   },
+   {
+    "mot": "Que",
+    "t": 1.461,
+    "d": 0.2
+   },
+   {
+    "mot": "veut",
+    "t": 1.561,
+    "d": 0.2
+   },
+   {
+    "mot": "dire",
+    "t": 1.701,
+    "d": 0.2
+   },
+   {
+    "mot": "le",
+    "t": 1.881,
+    "d": 0.2
+   },
+   {
+    "mot": "mot",
+    "t": 2.001,
+    "d": 0.2
+   },
+   {
+    "mot": "الوَاجِب",
+    "t": 2.496,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    58697
+   ],
+   [
+    true,
+    59897,
+    83025
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 3.459,
+  "entendu": "Troisième question. Que veut dire le mot ? Al-Wajib."
+ },
+ {
+  "id": "t17p6",
+  "scene": 17,
+  "texte": "L'obligation : ce que l'on doit faire.",
+  "silence": 0.8,
+  "mots": [
+   {
+    "mot": "L'",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "obligation",
+    "t": 0.113,
+    "d": 0.2
+   },
+   {
+    "mot": "ce",
+    "t": 0.893,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 1.053,
+    "d": 0.2
+   },
+   {
+    "mot": "l'",
+    "t": 1.173,
+    "d": 0.2
+   },
+   {
+    "mot": "on",
+    "t": 1.233,
+    "d": 0.2
+   },
+   {
+    "mot": "doit",
+    "t": 1.313,
+    "d": 0.2
+   },
+   {
+    "mot": "faire.",
+    "t": 1.453,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    44946
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 1.873,
+  "entendu": "l'obligation, ce que l'on doit faire."
+ },
+ {
   "id": "t18p0",
   "scene": 18,
   "texte": "Pour la prochaine fois, voici ton travail.",
@@ -4066,6 +5747,127 @@
   ],
   "duree": 2.729,
   "entendu": "Pour la prochaine fois, voici ton travail."
+ },
+ {
+  "id": "t18p1",
+  "scene": 18,
+  "texte": "Répète les deux mots que tu viens d'apprendre.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Répète",
+    "t": 0.104,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 0.444,
+    "d": 0.2
+   },
+   {
+    "mot": "deux",
+    "t": 0.564,
+    "d": 0.2
+   },
+   {
+    "mot": "mots",
+    "t": 0.744,
+    "d": 0.2
+   },
+   {
+    "mot": "que",
+    "t": 0.944,
+    "d": 0.2
+   },
+   {
+    "mot": "tu",
+    "t": 1.084,
+    "d": 0.2
+   },
+   {
+    "mot": "viens",
+    "t": 1.224,
+    "d": 0.2
+   },
+   {
+    "mot": "d'",
+    "t": 1.384,
+    "d": 0.2
+   },
+   {
+    "mot": "apprendre.",
+    "t": 1.504,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    49510
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.063,
+  "entendu": "Répète les deux mots que tu viens d'apprendre."
+ },
+ {
+  "id": "t18p2",
+  "scene": 18,
+  "texte": "Et retiens bien la différence entre les deux.",
+  "silence": 0.6,
+  "mots": [
+   {
+    "mot": "Et",
+    "t": 0.0,
+    "d": 0.2
+   },
+   {
+    "mot": "retiens",
+    "t": 0.25,
+    "d": 0.2
+   },
+   {
+    "mot": "bien",
+    "t": 0.587,
+    "d": 0.2
+   },
+   {
+    "mot": "la",
+    "t": 0.767,
+    "d": 0.2
+   },
+   {
+    "mot": "différence",
+    "t": 0.927,
+    "d": 0.2
+   },
+   {
+    "mot": "entre",
+    "t": 1.447,
+    "d": 0.2
+   },
+   {
+    "mot": "les",
+    "t": 1.747,
+    "d": 0.2
+   },
+   {
+    "mot": "deux.",
+    "t": 1.947,
+    "d": 0.2
+   }
+  ],
+  "coupes": [
+   [
+    false,
+    0,
+    52974
+   ]
+  ],
+  "liaisons_absentes": [],
+  "duree": 2.207,
+  "entendu": "et retient bien la différence entre les deux."
  },
  {
   "id": "t18p3",
